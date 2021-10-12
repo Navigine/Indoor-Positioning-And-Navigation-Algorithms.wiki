@@ -1,8 +1,3 @@
----
-title: navigine::navigation_core::PositionPostprocessor
-
----
-
 # navigine::navigation_core::PositionPostprocessor
 
 
@@ -16,13 +11,13 @@ title: navigine::navigation_core::PositionPostprocessor
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[~PositionPostprocessor](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_position_postprocessor#function-~positionpostprocessor)**() |
-| | **[PositionPostprocessor](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_position_postprocessor#function-positionpostprocessor)**(const NavigationSettings & navProps) |
-| [Position](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_position) | **[getProcessedPosition](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_position_postprocessor#function-getprocessedposition)**(const [Position](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_position) & fusedPos, long long ts, const MotionInfo & motionInfo, const Level & level) |
-| [Position](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_position) | **[fusePositions](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_position_postprocessor#function-fusepositions)**(long long curTs, const [Position](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_position) & indoorPos, const [Position](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_position) & outdoorPos, const NavigationStatus & navStatus) |
-| void | **[fillIndoorOutdoorPositionStates](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_position_postprocessor#function-fillindooroutdoorpositionstates)**(const [Position](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_position) & indoorPos, const [Position](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_position) & outdoorPos) |
-| const [Position](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_position) | **[getIndoorPosition](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_position_postprocessor#function-getindoorposition)**() |
-| const [Position](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_position) | **[getOutdoorPosition](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_position_postprocessor#function-getoutdoorposition)**() |
+| | **[~PositionPostprocessor](./classnavigine_1_1navigation__core_1_1_position_postprocessor#function-~positionpostprocessor)**() |
+| | **[PositionPostprocessor](./classnavigine_1_1navigation__core_1_1_position_postprocessor#function-positionpostprocessor)**(const [NavigationSettings](./structnavigine_1_1navigation__core_1_1_navigation_settings) & navProps) |
+| [Position](./structnavigine_1_1navigation__core_1_1_position) | **[getProcessedPosition](./classnavigine_1_1navigation__core_1_1_position_postprocessor#function-getprocessedposition)**(const [Position](./structnavigine_1_1navigation__core_1_1_position) & fusedPos, long long ts, const [MotionInfo](./structnavigine_1_1navigation__core_1_1_motion_info) & motionInfo, const [Level](./classnavigine_1_1navigation__core_1_1_level) & level) |
+| [Position](./structnavigine_1_1navigation__core_1_1_position) | **[fusePositions](./classnavigine_1_1navigation__core_1_1_position_postprocessor#function-fusepositions)**(long long curTs, const [Position](./structnavigine_1_1navigation__core_1_1_position) & indoorPos, const [Position](./structnavigine_1_1navigation__core_1_1_position) & outdoorPos, const [NavigationStatus](./namespacenavigine_1_1navigation__core#enum-navigationstatus) & navStatus) |
+| void | **[fillIndoorOutdoorPositionStates](./classnavigine_1_1navigation__core_1_1_position_postprocessor#function-fillindooroutdoorpositionstates)**(const [Position](./structnavigine_1_1navigation__core_1_1_position) & indoorPos, const [Position](./structnavigine_1_1navigation__core_1_1_position) & outdoorPos) |
+| const [Position](./structnavigine_1_1navigation__core_1_1_position) | **[getIndoorPosition](./classnavigine_1_1navigation__core_1_1_position_postprocessor#function-getindoorposition)**() |
+| const [Position](./structnavigine_1_1navigation__core_1_1_position) | **[getOutdoorPosition](./classnavigine_1_1navigation__core_1_1_position_postprocessor#function-getoutdoorposition)**() |
 
 ## Public Functions Documentation
 
@@ -92,4 +87,4 @@ inline const Position getOutdoorPosition()
 
 -------------------------------
 
-Updated on 2021-10-12 at 18:34:40 +0300
+Updated on 2021-10-12 at 20:55:12 +0300

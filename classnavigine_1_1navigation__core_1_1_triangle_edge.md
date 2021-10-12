@@ -1,8 +1,3 @@
----
-title: navigine::navigation_core::TriangleEdge
-
----
-
 # navigine::navigation_core::TriangleEdge
 
 
@@ -16,16 +11,16 @@ title: navigine::navigation_core::TriangleEdge
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[TriangleEdge](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_triangle_edge#function-triangleedge)**(const [TriangleVertex](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_triangle_vertex) & a, const [TriangleVertex](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_triangle_vertex) & b) |
-| [TriangleVertex](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_triangle_vertex) | **[begin](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_triangle_edge#function-begin)**() const |
-| [TriangleVertex](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_triangle_vertex) | **[end](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_triangle_edge#function-end)**() const |
-| double | **[length](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_triangle_edge#function-length)**() const |
-| bool | **[operator==](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_triangle_edge#function-operator==)**(const [TriangleEdge](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_triangle_edge) & e) const |
-| bool | **[operator!=](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_triangle_edge#function-operator!=)**(const [TriangleEdge](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_triangle_edge) & e) const |
-| bool | **[operator<](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_triangle_edge#function-operator<)**(const [TriangleEdge](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_triangle_edge) & e) const |
-| bool | **[operator>](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_triangle_edge#function-operator>)**(const [TriangleEdge](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_triangle_edge) & e) const |
-| bool | **[operator<=](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_triangle_edge#function-operator<=)**(const [TriangleEdge](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_triangle_edge) & e) const |
-| bool | **[operator>=](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_triangle_edge#function-operator>=)**(const [TriangleEdge](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_triangle_edge) & e) const |
+| | **[TriangleEdge](./classnavigine_1_1navigation__core_1_1_triangle_edge#function-triangleedge)**(const [TriangleVertex](./structnavigine_1_1navigation__core_1_1_triangle_vertex) & a, const [TriangleVertex](./structnavigine_1_1navigation__core_1_1_triangle_vertex) & b) |
+| [TriangleVertex](./structnavigine_1_1navigation__core_1_1_triangle_vertex) | **[begin](./classnavigine_1_1navigation__core_1_1_triangle_edge#function-begin)**() const |
+| [TriangleVertex](./structnavigine_1_1navigation__core_1_1_triangle_vertex) | **[end](./classnavigine_1_1navigation__core_1_1_triangle_edge#function-end)**() const |
+| double | **[length](./classnavigine_1_1navigation__core_1_1_triangle_edge#function-length)**() const |
+| bool | **[operator==](./classnavigine_1_1navigation__core_1_1_triangle_edge#function-operator==)**(const [TriangleEdge](./classnavigine_1_1navigation__core_1_1_triangle_edge) & e) const |
+| bool | **[operator!=](./classnavigine_1_1navigation__core_1_1_triangle_edge#function-operator!=)**(const [TriangleEdge](./classnavigine_1_1navigation__core_1_1_triangle_edge) & e) const |
+| bool | **[operator<](./classnavigine_1_1navigation__core_1_1_triangle_edge#function-operator<)**(const [TriangleEdge](./classnavigine_1_1navigation__core_1_1_triangle_edge) & e) const |
+| bool | **[operator>](./classnavigine_1_1navigation__core_1_1_triangle_edge#function-operator>)**(const [TriangleEdge](./classnavigine_1_1navigation__core_1_1_triangle_edge) & e) const |
+| bool | **[operator<=](./classnavigine_1_1navigation__core_1_1_triangle_edge#function-operator<=)**(const [TriangleEdge](./classnavigine_1_1navigation__core_1_1_triangle_edge) & e) const |
+| bool | **[operator>=](./classnavigine_1_1navigation__core_1_1_triangle_edge#function-operator>=)**(const [TriangleEdge](./classnavigine_1_1navigation__core_1_1_triangle_edge) & e) const |
 
 ## Public Functions Documentation
 
@@ -116,4 +111,4 @@ inline bool operator>=(
 
 -------------------------------
 
-Updated on 2021-10-12 at 18:34:40 +0300
+Updated on 2021-10-12 at 20:55:12 +0300

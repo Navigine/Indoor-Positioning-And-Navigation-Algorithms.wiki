@@ -1,8 +1,3 @@
----
-title: navigine::navigation_core::Orientation
-
----
-
 # navigine::navigation_core::Orientation
 
 
@@ -16,18 +11,31 @@ title: navigine::navigation_core::Orientation
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[Orientation](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_orientation#function-orientation)**(double roll_, double pitch_, double yaw_, long long ts_) |
+| | **[Orientation](./structnavigine_1_1navigation__core_1_1_orientation#function-orientation)**(double roll_, double pitch_, double yaw_, long long ts_) |
+| | **[Orientation](./structnavigine_1_1navigation__core_1_1_orientation#function-orientation)**(double roll_, double pitch_, double yaw_, long long ts_) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| double | **[roll](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_orientation#variable-roll)**  |
-| double | **[pitch](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_orientation#variable-pitch)**  |
-| double | **[yaw](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_orientation#variable-yaw)**  |
-| long long | **[ts](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_orientation#variable-ts)**  |
+| double | **[roll](./structnavigine_1_1navigation__core_1_1_orientation#variable-roll)**  |
+| double | **[pitch](./structnavigine_1_1navigation__core_1_1_orientation#variable-pitch)**  |
+| double | **[yaw](./structnavigine_1_1navigation__core_1_1_orientation#variable-yaw)**  |
+| long long | **[ts](./structnavigine_1_1navigation__core_1_1_orientation#variable-ts)**  |
 
 ## Public Functions Documentation
+
+### function Orientation
+
+```cpp
+inline Orientation(
+    double roll_,
+    double pitch_,
+    double yaw_,
+    long long ts_
+)
+```
+
 
 ### function Orientation
 
@@ -73,4 +81,4 @@ long long ts = 0;
 
 -------------------------------
 
-Updated on 2021-10-12 at 18:34:40 +0300
+Updated on 2021-10-12 at 20:55:12 +0300

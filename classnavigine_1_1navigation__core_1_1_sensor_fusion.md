@@ -1,8 +1,3 @@
----
-title: navigine::navigation_core::SensorFusion
-
----
-
 # navigine::navigation_core::SensorFusion
 
 
@@ -16,8 +11,8 @@ title: navigine::navigation_core::SensorFusion
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[SensorFusion](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_sensor_fusion#function-sensorfusion)**(const NavigationSettings & navProps) |
-| MotionInfo | **[calculateDisplacement](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_sensor_fusion#function-calculatedisplacement)**(const [SensorMeasurement](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/namespacenavigine_1_1navigation__core#using-sensormeasurement) & msr, long long tsMs) |
+| | **[SensorFusion](./classnavigine_1_1navigation__core_1_1_sensor_fusion#function-sensorfusion)**(const [NavigationSettings](./structnavigine_1_1navigation__core_1_1_navigation_settings) & navProps) |
+| [MotionInfo](./structnavigine_1_1navigation__core_1_1_motion_info) | **[calculateDisplacement](./classnavigine_1_1navigation__core_1_1_sensor_fusion#function-calculatedisplacement)**(const [SensorMeasurement](./structnavigine_1_1navigation__core_1_1_sensor_measurement) & msr, long long tsMs) |
 
 ## Public Functions Documentation
 
@@ -42,4 +37,4 @@ MotionInfo calculateDisplacement(
 
 -------------------------------
 
-Updated on 2021-10-12 at 18:34:40 +0300
+Updated on 2021-10-12 at 20:55:12 +0300

@@ -1,8 +1,3 @@
----
-title: navigine::navigation_core::PositionEstimatorOutdoor
-
----
-
 # navigine::navigation_core::PositionEstimatorOutdoor
 
 
@@ -16,8 +11,8 @@ title: navigine::navigation_core::PositionEstimatorOutdoor
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[PositionEstimatorOutdoor](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_position_estimator_outdoor#function-positionestimatoroutdoor)**(const std::shared_ptr< LevelCollector > & levelCollector, const NavigationSettings & navProps) |
-| [Position](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_position) | **[calculatePosition](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_position_estimator_outdoor#function-calculateposition)**(long long ts, const [SensorMeasurement](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/namespacenavigine_1_1navigation__core#using-sensormeasurement) & sensorMsr, const [NmeaMeasurement](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/namespacenavigine_1_1navigation__core#using-nmeameasurement) & nmeaMsr, const bool flagIndoorPos) |
+| | **[PositionEstimatorOutdoor](./classnavigine_1_1navigation__core_1_1_position_estimator_outdoor#function-positionestimatoroutdoor)**(const std::shared_ptr< [LevelCollector](./classnavigine_1_1navigation__core_1_1_level_collector) > & levelCollector, const [NavigationSettings](./structnavigine_1_1navigation__core_1_1_navigation_settings) & navProps) |
+| [Position](./structnavigine_1_1navigation__core_1_1_position) | **[calculatePosition](./classnavigine_1_1navigation__core_1_1_position_estimator_outdoor#function-calculateposition)**(long long ts, const [SensorMeasurement](./structnavigine_1_1navigation__core_1_1_sensor_measurement) & sensorMsr, const [NmeaMeasurement](./namespacenavigine_1_1navigation__core#using-nmeameasurement) & nmeaMsr, const bool flagIndoorPos) |
 
 ## Public Functions Documentation
 
@@ -45,4 +40,4 @@ Position calculatePosition(
 
 -------------------------------
 
-Updated on 2021-10-12 at 18:34:40 +0300
+Updated on 2021-10-12 at 20:55:12 +0300

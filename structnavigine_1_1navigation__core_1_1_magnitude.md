@@ -1,8 +1,3 @@
----
-title: navigine::navigation_core::Magnitude
-
----
-
 # navigine::navigation_core::Magnitude
 
 
@@ -16,17 +11,36 @@ title: navigine::navigation_core::Magnitude
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[Magnitude](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_magnitude#function-magnitude)**() |
-| | **[Magnitude](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_magnitude#function-magnitude)**(long long msrTs, double magnitudeValue) |
+| | **[Magnitude](./structnavigine_1_1navigation__core_1_1_magnitude#function-magnitude)**() |
+| | **[Magnitude](./structnavigine_1_1navigation__core_1_1_magnitude#function-magnitude)**(long long msrTs, double magnitudeValue) |
+| | **[Magnitude](./structnavigine_1_1navigation__core_1_1_magnitude#function-magnitude)**() |
+| | **[Magnitude](./structnavigine_1_1navigation__core_1_1_magnitude#function-magnitude)**(long long msrTs, double magnitudeValue) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| long long | **[ts](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_magnitude#variable-ts)**  |
-| double | **[value](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_magnitude#variable-value)**  |
+| long long | **[ts](./structnavigine_1_1navigation__core_1_1_magnitude#variable-ts)**  |
+| double | **[value](./structnavigine_1_1navigation__core_1_1_magnitude#variable-value)**  |
 
 ## Public Functions Documentation
+
+### function Magnitude
+
+```cpp
+inline Magnitude()
+```
+
+
+### function Magnitude
+
+```cpp
+inline Magnitude(
+    long long msrTs,
+    double magnitudeValue
+)
+```
+
 
 ### function Magnitude
 
@@ -63,4 +77,4 @@ double value {};
 
 -------------------------------
 
-Updated on 2021-10-12 at 18:34:40 +0300
+Updated on 2021-10-12 at 20:55:12 +0300

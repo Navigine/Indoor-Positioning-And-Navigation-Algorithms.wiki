@@ -1,8 +1,3 @@
----
-title: navigine::navigation_core::GpsPosition
-
----
-
 # navigine::navigation_core::GpsPosition
 
 
@@ -16,19 +11,19 @@ title: navigine::navigation_core::GpsPosition
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[GpsPosition](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_gps_position#function-gpsposition)**(double _latitude, double _longitude, double _deviation, long long _ts) |
-| | **[GpsPosition](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_gps_position#function-gpsposition)**() |
+| | **[GpsPosition](./structnavigine_1_1navigation__core_1_1_gps_position#function-gpsposition)**(double _latitude, double _longitude, double _deviation, long long _ts) |
+| | **[GpsPosition](./structnavigine_1_1navigation__core_1_1_gps_position#function-gpsposition)**() |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| double | **[latitude](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_gps_position#variable-latitude)**  |
-| double | **[longitude](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_gps_position#variable-longitude)**  |
-| double | **[altitude](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_gps_position#variable-altitude)**  |
-| double | **[deviation](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_gps_position#variable-deviation)**  |
-| long long | **[ts](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_gps_position#variable-ts)**  |
-| bool | **[isEmpty](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_gps_position#variable-isempty)**  |
+| double | **[latitude](./structnavigine_1_1navigation__core_1_1_gps_position#variable-latitude)**  |
+| double | **[longitude](./structnavigine_1_1navigation__core_1_1_gps_position#variable-longitude)**  |
+| double | **[altitude](./structnavigine_1_1navigation__core_1_1_gps_position#variable-altitude)**  |
+| double | **[deviation](./structnavigine_1_1navigation__core_1_1_gps_position#variable-deviation)**  |
+| long long | **[ts](./structnavigine_1_1navigation__core_1_1_gps_position#variable-ts)**  |
+| bool | **[isEmpty](./structnavigine_1_1navigation__core_1_1_gps_position#variable-isempty)**  |
 
 ## Public Functions Documentation
 
@@ -97,4 +92,4 @@ bool isEmpty = true;
 
 -------------------------------
 
-Updated on 2021-10-12 at 18:34:40 +0300
+Updated on 2021-10-12 at 20:55:12 +0300

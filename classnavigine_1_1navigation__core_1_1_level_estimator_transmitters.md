@@ -1,8 +1,3 @@
----
-title: navigine::navigation_core::LevelEstimatorTransmitters
-
----
-
 # navigine::navigation_core::LevelEstimatorTransmitters
 
 
@@ -12,29 +7,29 @@ title: navigine::navigation_core::LevelEstimatorTransmitters
 
 `#include <level_estimator_transmitters.h>`
 
-Inherits from [navigine::navigation_core::LevelEstimator](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_level_estimator)
+Inherits from [navigine::navigation_core::LevelEstimator](./classnavigine_1_1navigation__core_1_1_level_estimator)
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[LevelEstimatorTransmitters](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_level_estimator_transmitters#function-levelestimatortransmitters)**(const std::shared_ptr< LevelCollector > & levelCollector, const NavigationSettings & navProps) |
-| LevelId | **[calculateLevel](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_level_estimator_transmitters#function-calculatelevel)**(const RadioMeasurementsData & radioMsr, const [SensorMeasurement](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/namespacenavigine_1_1navigation__core#using-sensormeasurement) & sensorMsr) |
+| | **[LevelEstimatorTransmitters](./classnavigine_1_1navigation__core_1_1_level_estimator_transmitters#function-levelestimatortransmitters)**(const std::shared_ptr< [LevelCollector](./classnavigine_1_1navigation__core_1_1_level_collector) > & levelCollector, const [NavigationSettings](./structnavigine_1_1navigation__core_1_1_navigation_settings) & navProps) |
+| LevelId | **[calculateLevel](./classnavigine_1_1navigation__core_1_1_level_estimator_transmitters#function-calculatelevel)**(const [RadioMeasurementsData](./namespacenavigine_1_1navigation__core#using-radiomeasurementsdata) & radioMsr, const [SensorMeasurement](./structnavigine_1_1navigation__core_1_1_sensor_measurement) & sensorMsr) |
 
 ## Protected Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| virtual LevelId | **[detectCurrentLevel](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_level_estimator_transmitters#function-detectcurrentlevel)**(const RadioMeasurementsData & radioMsr) override |
+| virtual LevelId | **[detectCurrentLevel](./classnavigine_1_1navigation__core_1_1_level_estimator_transmitters#function-detectcurrentlevel)**(const [RadioMeasurementsData](./namespacenavigine_1_1navigation__core#using-radiomeasurementsdata) & radioMsr) override |
 
 ## Additional inherited members
 
-**Public Functions inherited from [navigine::navigation_core::LevelEstimator](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_level_estimator)**
+**Public Functions inherited from [navigine::navigation_core::LevelEstimator](./classnavigine_1_1navigation__core_1_1_level_estimator)**
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[LevelEstimator](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_level_estimator#function-levelestimator)**(const NavigationSettings & navProps) |
-| virtual | **[~LevelEstimator](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_level_estimator#function-~levelestimator)**() |
+| | **[LevelEstimator](./classnavigine_1_1navigation__core_1_1_level_estimator#function-levelestimator)**(const [NavigationSettings](./structnavigine_1_1navigation__core_1_1_navigation_settings) & navProps) |
+| virtual | **[~LevelEstimator](./classnavigine_1_1navigation__core_1_1_level_estimator#function-~levelestimator)**() |
 
 
 ## Public Functions Documentation
@@ -70,9 +65,9 @@ virtual LevelId detectCurrentLevel(
 ```
 
 
-**Reimplements**: [navigine::navigation_core::LevelEstimator::detectCurrentLevel](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_level_estimator#function-detectcurrentlevel)
+**Reimplements**: [navigine::navigation_core::LevelEstimator::detectCurrentLevel](./classnavigine_1_1navigation__core_1_1_level_estimator#function-detectcurrentlevel)
 
 
 -------------------------------
 
-Updated on 2021-10-12 at 18:34:40 +0300
+Updated on 2021-10-12 at 20:55:12 +0300

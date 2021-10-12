@@ -1,8 +1,3 @@
----
-title: navigine::navigation_core::Step
-
----
-
 # navigine::navigation_core::Step
 
 
@@ -16,17 +11,36 @@ title: navigine::navigation_core::Step
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[Step](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_step#function-step)**() |
-| | **[Step](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_step#function-step)**(long long stepTs, double stepLength) |
+| | **[Step](./structnavigine_1_1navigation__core_1_1_step#function-step)**() |
+| | **[Step](./structnavigine_1_1navigation__core_1_1_step#function-step)**(long long stepTs, double stepLength) |
+| | **[Step](./structnavigine_1_1navigation__core_1_1_step#function-step)**() |
+| | **[Step](./structnavigine_1_1navigation__core_1_1_step#function-step)**(long long stepTs, double stepLength) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| long long | **[ts](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_step#variable-ts)**  |
-| double | **[len](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_step#variable-len)**  |
+| long long | **[ts](./structnavigine_1_1navigation__core_1_1_step#variable-ts)**  |
+| double | **[len](./structnavigine_1_1navigation__core_1_1_step#variable-len)**  |
 
 ## Public Functions Documentation
+
+### function Step
+
+```cpp
+inline Step()
+```
+
+
+### function Step
+
+```cpp
+inline Step(
+    long long stepTs,
+    double stepLength
+)
+```
+
 
 ### function Step
 
@@ -63,4 +77,4 @@ double len;
 
 -------------------------------
 
-Updated on 2021-10-12 at 18:34:40 +0300
+Updated on 2021-10-12 at 20:55:12 +0300

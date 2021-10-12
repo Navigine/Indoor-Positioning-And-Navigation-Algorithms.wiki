@@ -1,8 +1,3 @@
----
-title: navigine::navigation_core::Barometer
-
----
-
 # navigine::navigation_core::Barometer
 
 
@@ -16,8 +11,8 @@ title: navigine::navigation_core::Barometer
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[Barometer](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_barometer#function-barometer)**() |
-| LevelId | **[checkLevelChange](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_barometer#function-checklevelchange)**(const LevelId & levelId, const [SensorMeasurement](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/namespacenavigine_1_1navigation__core#using-sensormeasurement) & sensorMsr) |
+| | **[Barometer](./classnavigine_1_1navigation__core_1_1_barometer#function-barometer)**() |
+| LevelId | **[checkLevelChange](./classnavigine_1_1navigation__core_1_1_barometer#function-checklevelchange)**(const LevelId & levelId, const [SensorMeasurement](./structnavigine_1_1navigation__core_1_1_sensor_measurement) & sensorMsr) |
 
 ## Public Functions Documentation
 
@@ -40,4 +35,4 @@ LevelId checkLevelChange(
 
 -------------------------------
 
-Updated on 2021-10-12 at 18:34:40 +0300
+Updated on 2021-10-12 at 20:55:12 +0300

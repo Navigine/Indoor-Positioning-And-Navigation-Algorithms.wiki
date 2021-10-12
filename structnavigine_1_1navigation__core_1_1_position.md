@@ -1,8 +1,3 @@
----
-title: navigine::navigation_core::Position
-
----
-
 # navigine::navigation_core::Position
 
 
@@ -12,25 +7,38 @@ title: navigine::navigation_core::Position
 
 `#include <position.h>`
 
-Inherits from XYPoint
+Inherits from [navigine::navigation_core::XYPoint](./structnavigine_1_1navigation__core_1_1_x_y_point)
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[Position](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_position#function-position)**() |
-| | **[Position](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_position#function-position)**(double _x, double _y, LevelId _levelId, double _deviationM, long long _ts, bool _isEmpty, const Provider & _provider, double _heading) |
+| | **[Position](./structnavigine_1_1navigation__core_1_1_position#function-position)**() |
+| | **[Position](./structnavigine_1_1navigation__core_1_1_position#function-position)**(double _x, double _y, LevelId _levelId, double _deviationM, long long _ts, bool _isEmpty, const [Provider](./namespacenavigine_1_1navigation__core#enum-provider) & _provider, double _heading) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| LevelId | **[levelId](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_position#variable-levelid)**  |
-| double | **[deviationM](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_position#variable-deviationm)**  |
-| long long | **[ts](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_position#variable-ts)**  |
-| bool | **[isEmpty](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_position#variable-isempty)**  |
-| Provider | **[provider](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_position#variable-provider)**  |
-| double | **[heading](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_position#variable-heading)**  |
+| LevelId | **[levelId](./structnavigine_1_1navigation__core_1_1_position#variable-levelid)**  |
+| double | **[deviationM](./structnavigine_1_1navigation__core_1_1_position#variable-deviationm)**  |
+| long long | **[ts](./structnavigine_1_1navigation__core_1_1_position#variable-ts)**  |
+| bool | **[isEmpty](./structnavigine_1_1navigation__core_1_1_position#variable-isempty)**  |
+| [Provider](./namespacenavigine_1_1navigation__core#enum-provider) | **[provider](./structnavigine_1_1navigation__core_1_1_position#variable-provider)**  |
+| double | **[heading](./structnavigine_1_1navigation__core_1_1_position#variable-heading)**  |
+| double | **[x](./structnavigine_1_1navigation__core_1_1_position#variable-x)**  |
+| double | **[y](./structnavigine_1_1navigation__core_1_1_position#variable-y)**  |
+| double | **[precision](./structnavigine_1_1navigation__core_1_1_position#variable-precision)**  |
+
+## Additional inherited members
+
+**Public Functions inherited from [navigine::navigation_core::XYPoint](./structnavigine_1_1navigation__core_1_1_x_y_point)**
+
+|                | Name           |
+| -------------- | -------------- |
+| | **[XYPoint](./structnavigine_1_1navigation__core_1_1_x_y_point#function-xypoint)**() |
+| | **[XYPoint](./structnavigine_1_1navigation__core_1_1_x_y_point#function-xypoint)**(double _x, double _y) |
+
 
 ## Public Functions Documentation
 
@@ -76,7 +84,7 @@ double deviationM;
 ### variable ts
 
 ```cpp
-long long ts;
+long long ts = -1;
 ```
 
 
@@ -101,6 +109,27 @@ double heading;
 ```
 
 
+### variable x
+
+```cpp
+double x = 0.0;
+```
+
+
+### variable y
+
+```cpp
+double y = 0.0;
+```
+
+
+### variable precision
+
+```cpp
+double precision = 0.0;
+```
+
+
 -------------------------------
 
-Updated on 2021-10-12 at 18:34:40 +0300
+Updated on 2021-10-12 at 20:55:12 +0300

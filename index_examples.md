@@ -1,8 +1,3 @@
----
-title: Examples
-
----
-
 # Examples
 
 
@@ -13,4 +8,4 @@ title: Examples
 
 -------------------------------
 
-Updated on 2021-10-12 at 18:34:40 +0300
+Updated on 2021-10-12 at 20:55:13 +0300

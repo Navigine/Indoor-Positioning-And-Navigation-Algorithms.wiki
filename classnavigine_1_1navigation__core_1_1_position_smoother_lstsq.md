@@ -1,8 +1,3 @@
----
-title: navigine::navigation_core::PositionSmootherLstsq
-
----
-
 # navigine::navigation_core::PositionSmootherLstsq
 
 
@@ -12,23 +7,25 @@ title: navigine::navigation_core::PositionSmootherLstsq
 
 `#include <position_smoother_lstsq.h>`
 
-Inherits from [navigine::navigation_core::PositionSmoother](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_position_smoother)
+Inherits from [navigine::navigation_core::PositionSmoother](./classnavigine_1_1navigation__core_1_1_position_smoother)
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[PositionSmootherLstsq](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_position_smoother_lstsq#function-positionsmootherlstsq)**(const NavigationSettings & navProps) |
-| virtual [Position](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_position) | **[smoothPosition](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_position_smoother_lstsq#function-smoothposition)**([Position](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_position) pos, const Level & level) override |
-| virtual void | **[reset](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_position_smoother_lstsq#function-reset)**([Position](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_position) pos) override |
+| | **[PositionSmootherLstsq](./classnavigine_1_1navigation__core_1_1_position_smoother_lstsq#function-positionsmootherlstsq)**(const [NavigationSettings](./structnavigine_1_1navigation__core_1_1_navigation_settings) & navProps) |
+| virtual [Position](./structnavigine_1_1navigation__core_1_1_position) | **[smoothPosition](./classnavigine_1_1navigation__core_1_1_position_smoother_lstsq#function-smoothposition)**([Position](./structnavigine_1_1navigation__core_1_1_position) pos, const [Level](./classnavigine_1_1navigation__core_1_1_level) & level) override |
+| virtual void | **[reset](./classnavigine_1_1navigation__core_1_1_position_smoother_lstsq#function-reset)**([Position](./structnavigine_1_1navigation__core_1_1_position) pos) override |
+| [Position](./structnavigine_1_1navigation__core_1_1_position) | **[smoothPosition](./classnavigine_1_1navigation__core_1_1_position_smoother_lstsq#function-smoothposition)**([Position](./structnavigine_1_1navigation__core_1_1_position) pos) |
 
 ## Additional inherited members
 
-**Public Functions inherited from [navigine::navigation_core::PositionSmoother](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_position_smoother)**
+**Public Functions inherited from [navigine::navigation_core::PositionSmoother](./classnavigine_1_1navigation__core_1_1_position_smoother)**
 
 |                | Name           |
 | -------------- | -------------- |
-| virtual | **[~PositionSmoother](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_position_smoother#function-~positionsmoother)**() |
+| virtual | **[~PositionSmoother](./classnavigine_1_1navigation__core_1_1_position_smoother#function-~positionsmoother)**() |
+| | **[PositionSmoother](./classnavigine_1_1navigation__core_1_1_position_smoother#function-positionsmoother)**(double smoothing =0.5) |
 
 
 ## Public Functions Documentation
@@ -52,7 +49,7 @@ virtual Position smoothPosition(
 ```
 
 
-**Reimplements**: [navigine::navigation_core::PositionSmoother::smoothPosition](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_position_smoother#function-smoothposition)
+**Reimplements**: [navigine::navigation_core::PositionSmoother::smoothPosition](./classnavigine_1_1navigation__core_1_1_position_smoother#function-smoothposition)
 
 
 ### function reset
@@ -64,9 +61,18 @@ virtual void reset(
 ```
 
 
-**Reimplements**: [navigine::navigation_core::PositionSmoother::reset](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_position_smoother#function-reset)
+**Reimplements**: [navigine::navigation_core::PositionSmoother::reset](./classnavigine_1_1navigation__core_1_1_position_smoother#function-reset)
+
+
+### function smoothPosition
+
+```cpp
+Position smoothPosition(
+    Position pos
+)
+```
 
 
 -------------------------------
 
-Updated on 2021-10-12 at 18:34:40 +0300
+Updated on 2021-10-12 at 20:55:12 +0300

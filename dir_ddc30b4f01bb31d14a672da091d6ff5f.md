@@ -1,8 +1,3 @@
----
-title: /home/tchikichev/git/Indoor-Positioning-And-Navigation-Algorithms/src/level_estimator
-
----
-
 # /home/tchikichev/git/Indoor-Positioning-And-Navigation-Algorithms/src/level_estimator
 
 
@@ -11,11 +6,11 @@ title: /home/tchikichev/git/Indoor-Positioning-And-Navigation-Algorithms/src/lev
 
 | Name           |
 | -------------- |
-| **[/home/tchikichev/git/Indoor-Positioning-And-Navigation-Algorithms/src/level_estimator/barometer.h](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/barometer_8h#file-barometer.h)**  |
-| **[/home/tchikichev/git/Indoor-Positioning-And-Navigation-Algorithms/src/level_estimator/level_estimator.h](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/level__estimator_8h#file-level-estimator.h)**  |
-| **[/home/tchikichev/git/Indoor-Positioning-And-Navigation-Algorithms/src/level_estimator/level_estimator_radiomap.h](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/level__estimator__radiomap_8h#file-level-estimator-radiomap.h)**  |
-| **[/home/tchikichev/git/Indoor-Positioning-And-Navigation-Algorithms/src/level_estimator/level_estimator_transmitters.h](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/level__estimator__transmitters_8h#file-level-estimator-transmitters.h)**  |
-| **[/home/tchikichev/git/Indoor-Positioning-And-Navigation-Algorithms/src/level_estimator/level_history.h](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/level__history_8h#file-level-history.h)**  |
+| **[/home/tchikichev/git/Indoor-Positioning-And-Navigation-Algorithms/src/level_estimator/barometer.h](./barometer_8h#file-barometer.h)**  |
+| **[/home/tchikichev/git/Indoor-Positioning-And-Navigation-Algorithms/src/level_estimator/level_estimator.h](./level__estimator_8h#file-level-estimator.h)**  |
+| **[/home/tchikichev/git/Indoor-Positioning-And-Navigation-Algorithms/src/level_estimator/level_estimator_radiomap.h](./level__estimator__radiomap_8h#file-level-estimator-radiomap.h)**  |
+| **[/home/tchikichev/git/Indoor-Positioning-And-Navigation-Algorithms/src/level_estimator/level_estimator_transmitters.h](./level__estimator__transmitters_8h#file-level-estimator-transmitters.h)**  |
+| **[/home/tchikichev/git/Indoor-Positioning-And-Navigation-Algorithms/src/level_estimator/level_history.h](./level__history_8h#file-level-history.h)**  |
 
 
 
@@ -24,4 +19,4 @@ title: /home/tchikichev/git/Indoor-Positioning-And-Navigation-Algorithms/src/lev
 
 -------------------------------
 
-Updated on 2021-10-12 at 18:34:40 +0300
+Updated on 2021-10-12 at 20:55:13 +0300

@@ -1,8 +1,3 @@
----
-title: /home/tchikichev/git/Indoor-Positioning-And-Navigation-Algorithms/src/knn
-
----
-
 # /home/tchikichev/git/Indoor-Positioning-And-Navigation-Algorithms/src/knn
 
 
@@ -11,7 +6,7 @@ title: /home/tchikichev/git/Indoor-Positioning-And-Navigation-Algorithms/src/knn
 
 | Name           |
 | -------------- |
-| **[/home/tchikichev/git/Indoor-Positioning-And-Navigation-Algorithms/src/knn/knn_utils.h](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/knn__utils_8h#file-knn-utils.h)**  |
+| **[/home/tchikichev/git/Indoor-Positioning-And-Navigation-Algorithms/src/knn/knn_utils.h](./knn__utils_8h#file-knn-utils.h)**  |
 
 
 
@@ -20,4 +15,4 @@ title: /home/tchikichev/git/Indoor-Positioning-And-Navigation-Algorithms/src/knn
 
 -------------------------------
 
-Updated on 2021-10-12 at 18:34:40 +0300
+Updated on 2021-10-12 at 20:55:13 +0300
