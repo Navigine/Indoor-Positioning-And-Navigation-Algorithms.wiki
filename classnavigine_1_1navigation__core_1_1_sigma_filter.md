@@ -16,9 +16,9 @@ title: navigine::navigation_core::SigmaFilter
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[SigmaFilter](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_sigma_filter.md#function-sigmafilter)**(const unsigned int & sigmaWindow, const double & sigmaDelta) |
-| bool | **[add](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_sigma_filter.md#function-add)**(const XYPoint & point) |
-| void | **[clear](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_sigma_filter.md#function-clear)**() |
+| | **[SigmaFilter](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_sigma_filter#function-sigmafilter)**(const unsigned int & sigmaWindow, const double & sigmaDelta) |
+| bool | **[add](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_sigma_filter#function-add)**(const XYPoint & point) |
+| void | **[clear](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_sigma_filter#function-clear)**() |
 
 ## Public Functions Documentation
 

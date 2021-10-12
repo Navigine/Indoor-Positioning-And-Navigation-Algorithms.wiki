@@ -16,8 +16,8 @@ title: navigine::navigation_core::SensorFusion
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[SensorFusion](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_sensor_fusion.md#function-sensorfusion)**(const NavigationSettings & navProps) |
-| MotionInfo | **[calculateDisplacement](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_sensor_fusion.md#function-calculatedisplacement)**(const [SensorMeasurement](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/namespacenavigine_1_1navigation__core.md#using-sensormeasurement) & msr, long long tsMs) |
+| | **[SensorFusion](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_sensor_fusion#function-sensorfusion)**(const NavigationSettings & navProps) |
+| MotionInfo | **[calculateDisplacement](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_sensor_fusion#function-calculatedisplacement)**(const [SensorMeasurement](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/namespacenavigine_1_1navigation__core#using-sensormeasurement) & msr, long long tsMs) |
 
 ## Public Functions Documentation
 

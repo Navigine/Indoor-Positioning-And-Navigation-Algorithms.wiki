@@ -11,14 +11,14 @@ title: /home/tchikichev/git/Indoor-Positioning-And-Navigation-Algorithms/src/pos
 
 | Name           |
 | -------------- |
-| **[navigine](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/namespacenavigine.md)**  |
-| **[navigine::navigation_core](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/namespacenavigine_1_1navigation__core.md)**  |
+| **[navigine](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/namespacenavigine)**  |
+| **[navigine::navigation_core](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/namespacenavigine_1_1navigation__core)**  |
 
 ## Classes
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[navigine::navigation_core::PositionPostprocessor](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_position_postprocessor.md)**  |
+| class | **[navigine::navigation_core::PositionPostprocessor](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_position_postprocessor)**  |
 
 
 

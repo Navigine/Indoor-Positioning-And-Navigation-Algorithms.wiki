@@ -16,8 +16,8 @@ title: navigine::navigation_core::NavigationTimeSmoother
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[NavigationTimeSmoother](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_navigation_time_smoother.md#function-navigationtimesmoother)**() |
-| [Position](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_position.md) | **[getTimeSmoothedPosition](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_navigation_time_smoother.md#function-gettimesmoothedposition)**(const [Position](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_position.md) & lastKnownPosition, long long currentTs) |
+| | **[NavigationTimeSmoother](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_navigation_time_smoother#function-navigationtimesmoother)**() |
+| [Position](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_position) | **[getTimeSmoothedPosition](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_navigation_time_smoother#function-gettimesmoothedposition)**(const [Position](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_position) & lastKnownPosition, long long currentTs) |
 
 ## Public Functions Documentation
 

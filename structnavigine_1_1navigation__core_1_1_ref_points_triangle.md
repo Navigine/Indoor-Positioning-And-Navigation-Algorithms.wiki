@@ -16,9 +16,9 @@ title: navigine::navigation_core::RefPointsTriangle
 
 |                | Name           |
 | -------------- | -------------- |
-| ReferencePointId | **[rp1](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_ref_points_triangle.md#variable-rp1)**  |
-| ReferencePointId | **[rp2](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_ref_points_triangle.md#variable-rp2)**  |
-| ReferencePointId | **[rp3](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_ref_points_triangle.md#variable-rp3)**  |
+| ReferencePointId | **[rp1](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_ref_points_triangle#variable-rp1)**  |
+| ReferencePointId | **[rp2](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_ref_points_triangle#variable-rp2)**  |
+| ReferencePointId | **[rp3](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_ref_points_triangle#variable-rp3)**  |
 
 ## Public Attributes Documentation
 

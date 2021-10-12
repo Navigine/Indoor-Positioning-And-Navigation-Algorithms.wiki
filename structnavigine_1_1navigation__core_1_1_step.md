@@ -16,15 +16,15 @@ title: navigine::navigation_core::Step
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[Step](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_step.md#function-step)**() |
-| | **[Step](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_step.md#function-step)**(long long stepTs, double stepLength) |
+| | **[Step](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_step#function-step)**() |
+| | **[Step](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_step#function-step)**(long long stepTs, double stepLength) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| long long | **[ts](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_step.md#variable-ts)**  |
-| double | **[len](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_step.md#variable-len)**  |
+| long long | **[ts](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_step#variable-ts)**  |
+| double | **[len](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_step#variable-len)**  |
 
 ## Public Functions Documentation
 

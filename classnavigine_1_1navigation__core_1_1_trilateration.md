@@ -16,7 +16,7 @@ title: navigine::navigation_core::Trilateration
 
 |                | Name           |
 | -------------- | -------------- |
-| boost::optional< double > | **[calculateAltitude](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_trilateration.md#function-calculatealtitude)**(const Level & level, const RadioMeasurementsData & radioMeasurements) |
+| boost::optional< double > | **[calculateAltitude](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_trilateration#function-calculatealtitude)**(const Level & level, const RadioMeasurementsData & radioMeasurements) |
 
 ## Public Functions Documentation
 

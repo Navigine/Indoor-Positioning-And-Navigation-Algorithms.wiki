@@ -16,14 +16,14 @@ title: navigine::navigation_core::DeviceProperties
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[DeviceProperties](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_device_properties.md#function-deviceproperties)**() |
-| | **[DeviceProperties](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_device_properties.md#function-deviceproperties)**(const std::string & _id, const std::string & _model, bool _hasAcc =false, bool _hasGyro =false, bool _hasMagn =false, bool _hasBaro =false) |
-| std::string | **[getId](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_device_properties.md#function-getid)**(void ) const |
-| std::string | **[getModel](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_device_properties.md#function-getmodel)**(void ) const |
-| bool | **[hasAccel](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_device_properties.md#function-hasaccel)**(void ) const |
-| bool | **[hasGyro](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_device_properties.md#function-hasgyro)**(void ) const |
-| bool | **[hasMagn](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_device_properties.md#function-hasmagn)**(void ) const |
-| bool | **[hasBaro](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_device_properties.md#function-hasbaro)**(void ) const |
+| | **[DeviceProperties](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_device_properties#function-deviceproperties)**() |
+| | **[DeviceProperties](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_device_properties#function-deviceproperties)**(const std::string & _id, const std::string & _model, bool _hasAcc =false, bool _hasGyro =false, bool _hasMagn =false, bool _hasBaro =false) |
+| std::string | **[getId](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_device_properties#function-getid)**(void ) const |
+| std::string | **[getModel](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_device_properties#function-getmodel)**(void ) const |
+| bool | **[hasAccel](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_device_properties#function-hasaccel)**(void ) const |
+| bool | **[hasGyro](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_device_properties#function-hasgyro)**(void ) const |
+| bool | **[hasMagn](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_device_properties#function-hasmagn)**(void ) const |
+| bool | **[hasBaro](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_device_properties#function-hasbaro)**(void ) const |
 
 ## Public Functions Documentation
 

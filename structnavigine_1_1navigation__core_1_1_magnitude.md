@@ -16,15 +16,15 @@ title: navigine::navigation_core::Magnitude
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[Magnitude](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_magnitude.md#function-magnitude)**() |
-| | **[Magnitude](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_magnitude.md#function-magnitude)**(long long msrTs, double magnitudeValue) |
+| | **[Magnitude](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_magnitude#function-magnitude)**() |
+| | **[Magnitude](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_magnitude#function-magnitude)**(long long msrTs, double magnitudeValue) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| long long | **[ts](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_magnitude.md#variable-ts)**  |
-| double | **[value](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_magnitude.md#variable-value)**  |
+| long long | **[ts](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_magnitude#variable-ts)**  |
+| double | **[value](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_magnitude#variable-value)**  |
 
 ## Public Functions Documentation
 
