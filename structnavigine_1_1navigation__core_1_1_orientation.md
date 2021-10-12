@@ -16,16 +16,16 @@ title: navigine::navigation_core::Orientation
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[Orientation](Classes/structnavigine_1_1navigation__core_1_1_orientation.md#function-orientation)**(double roll_, double pitch_, double yaw_, long long ts_) |
+| | **[Orientation](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_orientation.md#function-orientation)**(double roll_, double pitch_, double yaw_, long long ts_) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| double | **[roll](Classes/structnavigine_1_1navigation__core_1_1_orientation.md#variable-roll)**  |
-| double | **[pitch](Classes/structnavigine_1_1navigation__core_1_1_orientation.md#variable-pitch)**  |
-| double | **[yaw](Classes/structnavigine_1_1navigation__core_1_1_orientation.md#variable-yaw)**  |
-| long long | **[ts](Classes/structnavigine_1_1navigation__core_1_1_orientation.md#variable-ts)**  |
+| double | **[roll](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_orientation.md#variable-roll)**  |
+| double | **[pitch](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_orientation.md#variable-pitch)**  |
+| double | **[yaw](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_orientation.md#variable-yaw)**  |
+| long long | **[ts](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_orientation.md#variable-ts)**  |
 
 ## Public Functions Documentation
 
@@ -73,4 +73,4 @@ long long ts = 0;
 
 -------------------------------
 
-Updated on 2021-10-12 at 14:53:52 +0300
+Updated on 2021-10-12 at 18:34:40 +0300

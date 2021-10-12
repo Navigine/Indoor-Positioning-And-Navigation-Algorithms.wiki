@@ -16,8 +16,8 @@ title: navigine::navigation_core::LevelHistory
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[LevelHistory](Classes/classnavigine_1_1navigation__core_1_1_level_history.md#function-levelhistory)**() |
-| LevelId | **[detectLevelUsingHistory](Classes/classnavigine_1_1navigation__core_1_1_level_history.md#function-detectlevelusinghistory)**(const LevelId & detectedLevelId) |
+| | **[LevelHistory](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_level_history.md#function-levelhistory)**() |
+| LevelId | **[detectLevelUsingHistory](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_level_history.md#function-detectlevelusinghistory)**(const LevelId & detectedLevelId) |
 
 ## Public Functions Documentation
 
@@ -39,4 +39,4 @@ LevelId detectLevelUsingHistory(
 
 -------------------------------
 
-Updated on 2021-10-12 at 14:53:52 +0300
+Updated on 2021-10-12 at 18:34:40 +0300

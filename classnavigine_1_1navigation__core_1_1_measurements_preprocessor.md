@@ -18,16 +18,16 @@ Inherits from boost::static_visitor<>
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[MeasurementsPreprocessor](Classes/classnavigine_1_1navigation__core_1_1_measurements_preprocessor.md#function-measurementspreprocessor)**(const std::shared_ptr< LevelCollector > & levelCollector, const NavigationSettings & navProps) |
-| void | **[updateMeasurements](Classes/classnavigine_1_1navigation__core_1_1_measurements_preprocessor.md#function-updatemeasurements)**(const Measurement & navMsg) |
-| long long | **[getCurrentTs](Classes/classnavigine_1_1navigation__core_1_1_measurements_preprocessor.md#function-getcurrentts)**() const |
-| long long | **[getLastSignalTs](Classes/classnavigine_1_1navigation__core_1_1_measurements_preprocessor.md#function-getlastsignalts)**() const |
-| RadioMeasurementsData | **[extractRadioMeasurements](Classes/classnavigine_1_1navigation__core_1_1_measurements_preprocessor.md#function-extractradiomeasurements)**(long long lastStepTime) |
-| [SensorMeasurement](Namespaces/namespacenavigine_1_1navigation__core.md#using-sensormeasurement) | **[getValidSensor](Classes/classnavigine_1_1navigation__core_1_1_measurements_preprocessor.md#function-getvalidsensor)**() const |
-| [NmeaMeasurement](Namespaces/namespacenavigine_1_1navigation__core.md#using-nmeameasurement) | **[getCurrentNmea](Classes/classnavigine_1_1navigation__core_1_1_measurements_preprocessor.md#function-getcurrentnmea)**() const |
-| void | **[operator()](Classes/classnavigine_1_1navigation__core_1_1_measurements_preprocessor.md#function-operator())**(const RadioMeasurementData & measurement) |
-| void | **[operator()](Classes/classnavigine_1_1navigation__core_1_1_measurements_preprocessor.md#function-operator())**(const SensorMeasurementData & measurement) |
-| void | **[operator()](Classes/classnavigine_1_1navigation__core_1_1_measurements_preprocessor.md#function-operator())**(const NmeaMeasurementData & measurement) |
+| | **[MeasurementsPreprocessor](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_measurements_preprocessor.md#function-measurementspreprocessor)**(const std::shared_ptr< LevelCollector > & levelCollector, const NavigationSettings & navProps) |
+| void | **[updateMeasurements](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_measurements_preprocessor.md#function-updatemeasurements)**(const Measurement & navMsg) |
+| long long | **[getCurrentTs](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_measurements_preprocessor.md#function-getcurrentts)**() const |
+| long long | **[getLastSignalTs](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_measurements_preprocessor.md#function-getlastsignalts)**() const |
+| RadioMeasurementsData | **[extractRadioMeasurements](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_measurements_preprocessor.md#function-extractradiomeasurements)**(long long lastStepTime) |
+| [SensorMeasurement](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/namespacenavigine_1_1navigation__core.md#using-sensormeasurement) | **[getValidSensor](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_measurements_preprocessor.md#function-getvalidsensor)**() const |
+| [NmeaMeasurement](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/namespacenavigine_1_1navigation__core.md#using-nmeameasurement) | **[getCurrentNmea](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_measurements_preprocessor.md#function-getcurrentnmea)**() const |
+| void | **[operator()](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_measurements_preprocessor.md#function-operator())**(const RadioMeasurementData & measurement) |
+| void | **[operator()](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_measurements_preprocessor.md#function-operator())**(const SensorMeasurementData & measurement) |
+| void | **[operator()](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_measurements_preprocessor.md#function-operator())**(const NmeaMeasurementData & measurement) |
 
 ## Public Functions Documentation
 
@@ -116,4 +116,4 @@ void operator()(
 
 -------------------------------
 
-Updated on 2021-10-12 at 14:53:52 +0300
+Updated on 2021-10-12 at 18:34:40 +0300

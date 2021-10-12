@@ -12,29 +12,29 @@ title: navigine::navigation_core::LikelihoodRadiomap
 
 `#include <likelihood_radiomap.h>`
 
-Inherits from [navigine::navigation_core::Likelihood](Classes/classnavigine_1_1navigation__core_1_1_likelihood.md)
+Inherits from [navigine::navigation_core::Likelihood](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_likelihood.md)
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[LikelihoodRadiomap](Classes/classnavigine_1_1navigation__core_1_1_likelihood_radiomap.md#function-likelihoodradiomap)**(const std::shared_ptr< LevelCollector > & levelCollector, const NavigationSettings & navProps) |
-| virtual std::vector< double > | **[calculateWeights](Classes/classnavigine_1_1navigation__core_1_1_likelihood_radiomap.md#function-calculateweights)**(const Level & level, const RadioMeasurementsData & radioMsr, const std::vector< XYParticle > & particles) override |
-| virtual void | **[doPreliminaryCalculations](Classes/classnavigine_1_1navigation__core_1_1_likelihood_radiomap.md#function-dopreliminarycalculations)**(const Level & level, const RadioMeasurementsData & radioMsr) override |
-| virtual double | **[getWeight](Classes/classnavigine_1_1navigation__core_1_1_likelihood_radiomap.md#function-getweight)**(const Level & level, const RadioMeasurementsData & radioMsr, double x, double y) const override |
-| virtual std::vector< XYPoint > | **[calculateSamplingCenters](Classes/classnavigine_1_1navigation__core_1_1_likelihood_radiomap.md#function-calculatesamplingcenters)**(const Level & level, const RadioMeasurementsData & radioMsr) override |
-| virtual bool | **[hasSufficientMeasurementsForUpdate](Classes/classnavigine_1_1navigation__core_1_1_likelihood_radiomap.md#function-hassufficientmeasurementsforupdate)**(const Level & level, const RadioMeasurementsData & radioMsr) const override |
-| virtual bool | **[hasSufficientMeasurementsForMutation](Classes/classnavigine_1_1navigation__core_1_1_likelihood_radiomap.md#function-hassufficientmeasurementsformutation)**(const Level & level, const RadioMeasurementsData & radioMsr) const override |
-| virtual [MeasurementLikelihoodModel](Namespaces/namespacenavigine_1_1navigation__core.md#enum-measurementlikelihoodmodel) | **[getLikelihoodModel](Classes/classnavigine_1_1navigation__core_1_1_likelihood_radiomap.md#function-getlikelihoodmodel)**(void ) override |
-| virtual RadioMeasurementsData | **[getOnlyCorrectlyIntersectedMeasurements](Classes/classnavigine_1_1navigation__core_1_1_likelihood_radiomap.md#function-getonlycorrectlyintersectedmeasurements)**(const Level & level, const RadioMeasurementsData & radioMsr) const override |
+| | **[LikelihoodRadiomap](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_likelihood_radiomap.md#function-likelihoodradiomap)**(const std::shared_ptr< LevelCollector > & levelCollector, const NavigationSettings & navProps) |
+| virtual std::vector< double > | **[calculateWeights](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_likelihood_radiomap.md#function-calculateweights)**(const Level & level, const RadioMeasurementsData & radioMsr, const std::vector< XYParticle > & particles) override |
+| virtual void | **[doPreliminaryCalculations](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_likelihood_radiomap.md#function-dopreliminarycalculations)**(const Level & level, const RadioMeasurementsData & radioMsr) override |
+| virtual double | **[getWeight](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_likelihood_radiomap.md#function-getweight)**(const Level & level, const RadioMeasurementsData & radioMsr, double x, double y) const override |
+| virtual std::vector< XYPoint > | **[calculateSamplingCenters](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_likelihood_radiomap.md#function-calculatesamplingcenters)**(const Level & level, const RadioMeasurementsData & radioMsr) override |
+| virtual bool | **[hasSufficientMeasurementsForUpdate](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_likelihood_radiomap.md#function-hassufficientmeasurementsforupdate)**(const Level & level, const RadioMeasurementsData & radioMsr) const override |
+| virtual bool | **[hasSufficientMeasurementsForMutation](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_likelihood_radiomap.md#function-hassufficientmeasurementsformutation)**(const Level & level, const RadioMeasurementsData & radioMsr) const override |
+| virtual [MeasurementLikelihoodModel](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/namespacenavigine_1_1navigation__core.md#enum-measurementlikelihoodmodel) | **[getLikelihoodModel](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_likelihood_radiomap.md#function-getlikelihoodmodel)**(void ) override |
+| virtual RadioMeasurementsData | **[getOnlyCorrectlyIntersectedMeasurements](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_likelihood_radiomap.md#function-getonlycorrectlyintersectedmeasurements)**(const Level & level, const RadioMeasurementsData & radioMsr) const override |
 
 ## Additional inherited members
 
-**Public Functions inherited from [navigine::navigation_core::Likelihood](Classes/classnavigine_1_1navigation__core_1_1_likelihood.md)**
+**Public Functions inherited from [navigine::navigation_core::Likelihood](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_likelihood.md)**
 
 |                | Name           |
 | -------------- | -------------- |
-| virtual | **[~Likelihood](Classes/classnavigine_1_1navigation__core_1_1_likelihood.md#function-~likelihood)**() |
+| virtual | **[~Likelihood](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_likelihood.md#function-~likelihood)**() |
 
 
 ## Public Functions Documentation
@@ -60,7 +60,7 @@ virtual std::vector< double > calculateWeights(
 ```
 
 
-**Reimplements**: [navigine::navigation_core::Likelihood::calculateWeights](Classes/classnavigine_1_1navigation__core_1_1_likelihood.md#function-calculateweights)
+**Reimplements**: [navigine::navigation_core::Likelihood::calculateWeights](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_likelihood.md#function-calculateweights)
 
 
 ### function doPreliminaryCalculations
@@ -73,10 +73,10 @@ virtual void doPreliminaryCalculations(
 ```
 
 
-**Reimplements**: [navigine::navigation_core::Likelihood::doPreliminaryCalculations](Classes/classnavigine_1_1navigation__core_1_1_likelihood.md#function-dopreliminarycalculations)
+**Reimplements**: [navigine::navigation_core::Likelihood::doPreliminaryCalculations](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_likelihood.md#function-dopreliminarycalculations)
 
 
-optimization for mutation and sampling - first we perform all calculations necessary for likelihood and then use this likelihood to get particle weights in method [getWeight()](Classes/classnavigine_1_1navigation__core_1_1_likelihood_radiomap.md#function-getweight)
+optimization for mutation and sampling - first we perform all calculations necessary for likelihood and then use this likelihood to get particle weights in method [getWeight()](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_likelihood_radiomap.md#function-getweight)
 
 
 ### function getWeight
@@ -91,7 +91,7 @@ virtual double getWeight(
 ```
 
 
-**Reimplements**: [navigine::navigation_core::Likelihood::getWeight](Classes/classnavigine_1_1navigation__core_1_1_likelihood.md#function-getweight)
+**Reimplements**: [navigine::navigation_core::Likelihood::getWeight](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_likelihood.md#function-getweight)
 
 
 return position weight base on information calculated during Likelihood::compute() method 
@@ -107,7 +107,7 @@ virtual std::vector< XYPoint > calculateSamplingCenters(
 ```
 
 
-**Reimplements**: [navigine::navigation_core::Likelihood::calculateSamplingCenters](Classes/classnavigine_1_1navigation__core_1_1_likelihood.md#function-calculatesamplingcenters)
+**Reimplements**: [navigine::navigation_core::Likelihood::calculateSamplingCenters](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_likelihood.md#function-calculatesamplingcenters)
 
 
 Heuristic to improve particle filter robustness. The method returns points for sampling particles around them. Depending on implementation it can be transmitter positions with best signals, or reference points with best weighs 
@@ -123,7 +123,7 @@ virtual bool hasSufficientMeasurementsForUpdate(
 ```
 
 
-**Reimplements**: [navigine::navigation_core::Likelihood::hasSufficientMeasurementsForUpdate](Classes/classnavigine_1_1navigation__core_1_1_likelihood.md#function-hassufficientmeasurementsforupdate)
+**Reimplements**: [navigine::navigation_core::Likelihood::hasSufficientMeasurementsForUpdate](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_likelihood.md#function-hassufficientmeasurementsforupdate)
 
 
 ### function hasSufficientMeasurementsForMutation
@@ -136,7 +136,7 @@ virtual bool hasSufficientMeasurementsForMutation(
 ```
 
 
-**Reimplements**: [navigine::navigation_core::Likelihood::hasSufficientMeasurementsForMutation](Classes/classnavigine_1_1navigation__core_1_1_likelihood.md#function-hassufficientmeasurementsformutation)
+**Reimplements**: [navigine::navigation_core::Likelihood::hasSufficientMeasurementsForMutation](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_likelihood.md#function-hassufficientmeasurementsformutation)
 
 
 ### function getLikelihoodModel
@@ -148,7 +148,7 @@ inline virtual MeasurementLikelihoodModel getLikelihoodModel(
 ```
 
 
-**Reimplements**: [navigine::navigation_core::Likelihood::getLikelihoodModel](Classes/classnavigine_1_1navigation__core_1_1_likelihood.md#function-getlikelihoodmodel)
+**Reimplements**: [navigine::navigation_core::Likelihood::getLikelihoodModel](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_likelihood.md#function-getlikelihoodmodel)
 
 
 ### function getOnlyCorrectlyIntersectedMeasurements
@@ -161,9 +161,9 @@ virtual RadioMeasurementsData getOnlyCorrectlyIntersectedMeasurements(
 ```
 
 
-**Reimplements**: [navigine::navigation_core::Likelihood::getOnlyCorrectlyIntersectedMeasurements](Classes/classnavigine_1_1navigation__core_1_1_likelihood.md#function-getonlycorrectlyintersectedmeasurements)
+**Reimplements**: [navigine::navigation_core::Likelihood::getOnlyCorrectlyIntersectedMeasurements](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_likelihood.md#function-getonlycorrectlyintersectedmeasurements)
 
 
 -------------------------------
 
-Updated on 2021-10-12 at 14:53:52 +0300
+Updated on 2021-10-12 at 18:34:40 +0300

@@ -16,27 +16,27 @@ title: navigine::navigation_core::Triangle
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[Triangle](Classes/classnavigine_1_1navigation__core_1_1_triangle.md#function-triangle)**(const [TriangleVertex](Classes/structnavigine_1_1navigation__core_1_1_triangle_vertex.md) & a, const [TriangleVertex](Classes/structnavigine_1_1navigation__core_1_1_triangle_vertex.md) & b, const [TriangleVertex](Classes/structnavigine_1_1navigation__core_1_1_triangle_vertex.md) & c) |
-| [TriangleVertex](Classes/structnavigine_1_1navigation__core_1_1_triangle_vertex.md) | **[getA](Classes/classnavigine_1_1navigation__core_1_1_triangle.md#function-geta)**() const |
-| [TriangleVertex](Classes/structnavigine_1_1navigation__core_1_1_triangle_vertex.md) | **[getB](Classes/classnavigine_1_1navigation__core_1_1_triangle.md#function-getb)**() const |
-| [TriangleVertex](Classes/structnavigine_1_1navigation__core_1_1_triangle_vertex.md) | **[getC](Classes/classnavigine_1_1navigation__core_1_1_triangle.md#function-getc)**() const |
-| [TriangleEdge](Classes/classnavigine_1_1navigation__core_1_1_triangle_edge.md) | **[getAB](Classes/classnavigine_1_1navigation__core_1_1_triangle.md#function-getab)**() const |
-| [TriangleEdge](Classes/classnavigine_1_1navigation__core_1_1_triangle_edge.md) | **[getBA](Classes/classnavigine_1_1navigation__core_1_1_triangle.md#function-getba)**() const |
-| [TriangleEdge](Classes/classnavigine_1_1navigation__core_1_1_triangle_edge.md) | **[getBC](Classes/classnavigine_1_1navigation__core_1_1_triangle.md#function-getbc)**() const |
-| [TriangleEdge](Classes/classnavigine_1_1navigation__core_1_1_triangle_edge.md) | **[getCB](Classes/classnavigine_1_1navigation__core_1_1_triangle.md#function-getcb)**() const |
-| [TriangleEdge](Classes/classnavigine_1_1navigation__core_1_1_triangle_edge.md) | **[getAC](Classes/classnavigine_1_1navigation__core_1_1_triangle.md#function-getac)**() const |
-| [TriangleEdge](Classes/classnavigine_1_1navigation__core_1_1_triangle_edge.md) | **[getCA](Classes/classnavigine_1_1navigation__core_1_1_triangle.md#function-getca)**() const |
-| bool | **[operator==](Classes/classnavigine_1_1navigation__core_1_1_triangle.md#function-operator==)**(const [Triangle](Classes/classnavigine_1_1navigation__core_1_1_triangle.md) & t) const |
-| bool | **[operator!=](Classes/classnavigine_1_1navigation__core_1_1_triangle.md#function-operator!=)**(const [Triangle](Classes/classnavigine_1_1navigation__core_1_1_triangle.md) & t) const |
-| bool | **[operator<](Classes/classnavigine_1_1navigation__core_1_1_triangle.md#function-operator<)**(const [Triangle](Classes/classnavigine_1_1navigation__core_1_1_triangle.md) & t) const |
-| bool | **[operator>](Classes/classnavigine_1_1navigation__core_1_1_triangle.md#function-operator>)**(const [Triangle](Classes/classnavigine_1_1navigation__core_1_1_triangle.md) & t) const |
-| bool | **[operator<=](Classes/classnavigine_1_1navigation__core_1_1_triangle.md#function-operator<=)**(const [Triangle](Classes/classnavigine_1_1navigation__core_1_1_triangle.md) & t) const |
-| bool | **[operator>=](Classes/classnavigine_1_1navigation__core_1_1_triangle.md#function-operator>=)**(const [Triangle](Classes/classnavigine_1_1navigation__core_1_1_triangle.md) & t) const |
-| double | **[square](Classes/classnavigine_1_1navigation__core_1_1_triangle.md#function-square)**() const |
-| double | **[sinA](Classes/classnavigine_1_1navigation__core_1_1_triangle.md#function-sina)**() const |
-| double | **[sinB](Classes/classnavigine_1_1navigation__core_1_1_triangle.md#function-sinb)**() const |
-| double | **[sinC](Classes/classnavigine_1_1navigation__core_1_1_triangle.md#function-sinc)**() const |
-| bool | **[circumcircle_contains](Classes/classnavigine_1_1navigation__core_1_1_triangle.md#function-circumcircle-contains)**(const [TriangleVertex](Classes/structnavigine_1_1navigation__core_1_1_triangle_vertex.md) & X) const |
+| | **[Triangle](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_triangle.md#function-triangle)**(const [TriangleVertex](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_triangle_vertex.md) & a, const [TriangleVertex](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_triangle_vertex.md) & b, const [TriangleVertex](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_triangle_vertex.md) & c) |
+| [TriangleVertex](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_triangle_vertex.md) | **[getA](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_triangle.md#function-geta)**() const |
+| [TriangleVertex](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_triangle_vertex.md) | **[getB](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_triangle.md#function-getb)**() const |
+| [TriangleVertex](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_triangle_vertex.md) | **[getC](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_triangle.md#function-getc)**() const |
+| [TriangleEdge](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_triangle_edge.md) | **[getAB](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_triangle.md#function-getab)**() const |
+| [TriangleEdge](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_triangle_edge.md) | **[getBA](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_triangle.md#function-getba)**() const |
+| [TriangleEdge](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_triangle_edge.md) | **[getBC](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_triangle.md#function-getbc)**() const |
+| [TriangleEdge](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_triangle_edge.md) | **[getCB](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_triangle.md#function-getcb)**() const |
+| [TriangleEdge](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_triangle_edge.md) | **[getAC](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_triangle.md#function-getac)**() const |
+| [TriangleEdge](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_triangle_edge.md) | **[getCA](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_triangle.md#function-getca)**() const |
+| bool | **[operator==](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_triangle.md#function-operator==)**(const [Triangle](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_triangle.md) & t) const |
+| bool | **[operator!=](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_triangle.md#function-operator!=)**(const [Triangle](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_triangle.md) & t) const |
+| bool | **[operator<](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_triangle.md#function-operator<)**(const [Triangle](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_triangle.md) & t) const |
+| bool | **[operator>](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_triangle.md#function-operator>)**(const [Triangle](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_triangle.md) & t) const |
+| bool | **[operator<=](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_triangle.md#function-operator<=)**(const [Triangle](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_triangle.md) & t) const |
+| bool | **[operator>=](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_triangle.md#function-operator>=)**(const [Triangle](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_triangle.md) & t) const |
+| double | **[square](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_triangle.md#function-square)**() const |
+| double | **[sinA](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_triangle.md#function-sina)**() const |
+| double | **[sinB](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_triangle.md#function-sinb)**() const |
+| double | **[sinC](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_triangle.md#function-sinc)**() const |
+| bool | **[circumcircle_contains](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_triangle.md#function-circumcircle-contains)**(const [TriangleVertex](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_triangle_vertex.md) & X) const |
 
 ## Public Functions Documentation
 
@@ -207,4 +207,4 @@ inline bool circumcircle_contains(
 
 -------------------------------
 
-Updated on 2021-10-12 at 14:53:52 +0300
+Updated on 2021-10-12 at 18:34:40 +0300

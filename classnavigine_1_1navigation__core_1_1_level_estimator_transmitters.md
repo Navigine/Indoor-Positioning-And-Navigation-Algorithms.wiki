@@ -12,29 +12,29 @@ title: navigine::navigation_core::LevelEstimatorTransmitters
 
 `#include <level_estimator_transmitters.h>`
 
-Inherits from [navigine::navigation_core::LevelEstimator](Classes/classnavigine_1_1navigation__core_1_1_level_estimator.md)
+Inherits from [navigine::navigation_core::LevelEstimator](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_level_estimator.md)
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[LevelEstimatorTransmitters](Classes/classnavigine_1_1navigation__core_1_1_level_estimator_transmitters.md#function-levelestimatortransmitters)**(const std::shared_ptr< LevelCollector > & levelCollector, const NavigationSettings & navProps) |
-| LevelId | **[calculateLevel](Classes/classnavigine_1_1navigation__core_1_1_level_estimator_transmitters.md#function-calculatelevel)**(const RadioMeasurementsData & radioMsr, const [SensorMeasurement](Namespaces/namespacenavigine_1_1navigation__core.md#using-sensormeasurement) & sensorMsr) |
+| | **[LevelEstimatorTransmitters](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_level_estimator_transmitters.md#function-levelestimatortransmitters)**(const std::shared_ptr< LevelCollector > & levelCollector, const NavigationSettings & navProps) |
+| LevelId | **[calculateLevel](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_level_estimator_transmitters.md#function-calculatelevel)**(const RadioMeasurementsData & radioMsr, const [SensorMeasurement](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/namespacenavigine_1_1navigation__core.md#using-sensormeasurement) & sensorMsr) |
 
 ## Protected Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| virtual LevelId | **[detectCurrentLevel](Classes/classnavigine_1_1navigation__core_1_1_level_estimator_transmitters.md#function-detectcurrentlevel)**(const RadioMeasurementsData & radioMsr) override |
+| virtual LevelId | **[detectCurrentLevel](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_level_estimator_transmitters.md#function-detectcurrentlevel)**(const RadioMeasurementsData & radioMsr) override |
 
 ## Additional inherited members
 
-**Public Functions inherited from [navigine::navigation_core::LevelEstimator](Classes/classnavigine_1_1navigation__core_1_1_level_estimator.md)**
+**Public Functions inherited from [navigine::navigation_core::LevelEstimator](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_level_estimator.md)**
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[LevelEstimator](Classes/classnavigine_1_1navigation__core_1_1_level_estimator.md#function-levelestimator)**(const NavigationSettings & navProps) |
-| virtual | **[~LevelEstimator](Classes/classnavigine_1_1navigation__core_1_1_level_estimator.md#function-~levelestimator)**() |
+| | **[LevelEstimator](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_level_estimator.md#function-levelestimator)**(const NavigationSettings & navProps) |
+| virtual | **[~LevelEstimator](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_level_estimator.md#function-~levelestimator)**() |
 
 
 ## Public Functions Documentation
@@ -70,9 +70,9 @@ virtual LevelId detectCurrentLevel(
 ```
 
 
-**Reimplements**: [navigine::navigation_core::LevelEstimator::detectCurrentLevel](Classes/classnavigine_1_1navigation__core_1_1_level_estimator.md#function-detectcurrentlevel)
+**Reimplements**: [navigine::navigation_core::LevelEstimator::detectCurrentLevel](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_level_estimator.md#function-detectcurrentlevel)
 
 
 -------------------------------
 
-Updated on 2021-10-12 at 14:53:52 +0300
+Updated on 2021-10-12 at 18:34:40 +0300

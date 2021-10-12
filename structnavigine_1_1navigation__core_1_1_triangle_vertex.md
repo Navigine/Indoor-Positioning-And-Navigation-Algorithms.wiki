@@ -16,21 +16,21 @@ title: navigine::navigation_core::TriangleVertex
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[TriangleVertex](Classes/structnavigine_1_1navigation__core_1_1_triangle_vertex.md#function-trianglevertex)**(double x_, double y_, ReferencePointId id_) |
-| bool | **[operator==](Classes/structnavigine_1_1navigation__core_1_1_triangle_vertex.md#function-operator==)**(const [TriangleVertex](Classes/structnavigine_1_1navigation__core_1_1_triangle_vertex.md) & v) const |
-| bool | **[operator!=](Classes/structnavigine_1_1navigation__core_1_1_triangle_vertex.md#function-operator!=)**(const [TriangleVertex](Classes/structnavigine_1_1navigation__core_1_1_triangle_vertex.md) & v) const |
-| bool | **[operator<](Classes/structnavigine_1_1navigation__core_1_1_triangle_vertex.md#function-operator<)**(const [TriangleVertex](Classes/structnavigine_1_1navigation__core_1_1_triangle_vertex.md) & v) const |
-| bool | **[operator>](Classes/structnavigine_1_1navigation__core_1_1_triangle_vertex.md#function-operator>)**(const [TriangleVertex](Classes/structnavigine_1_1navigation__core_1_1_triangle_vertex.md) & v) const |
-| bool | **[operator<=](Classes/structnavigine_1_1navigation__core_1_1_triangle_vertex.md#function-operator<=)**(const [TriangleVertex](Classes/structnavigine_1_1navigation__core_1_1_triangle_vertex.md) & v) const |
-| bool | **[operator>=](Classes/structnavigine_1_1navigation__core_1_1_triangle_vertex.md#function-operator>=)**(const [TriangleVertex](Classes/structnavigine_1_1navigation__core_1_1_triangle_vertex.md) & v) const |
+| | **[TriangleVertex](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_triangle_vertex.md#function-trianglevertex)**(double x_, double y_, ReferencePointId id_) |
+| bool | **[operator==](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_triangle_vertex.md#function-operator==)**(const [TriangleVertex](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_triangle_vertex.md) & v) const |
+| bool | **[operator!=](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_triangle_vertex.md#function-operator!=)**(const [TriangleVertex](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_triangle_vertex.md) & v) const |
+| bool | **[operator<](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_triangle_vertex.md#function-operator<)**(const [TriangleVertex](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_triangle_vertex.md) & v) const |
+| bool | **[operator>](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_triangle_vertex.md#function-operator>)**(const [TriangleVertex](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_triangle_vertex.md) & v) const |
+| bool | **[operator<=](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_triangle_vertex.md#function-operator<=)**(const [TriangleVertex](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_triangle_vertex.md) & v) const |
+| bool | **[operator>=](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_triangle_vertex.md#function-operator>=)**(const [TriangleVertex](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_triangle_vertex.md) & v) const |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| double | **[x](Classes/structnavigine_1_1navigation__core_1_1_triangle_vertex.md#variable-x)**  |
-| double | **[y](Classes/structnavigine_1_1navigation__core_1_1_triangle_vertex.md#variable-y)**  |
-| ReferencePointId | **[id](Classes/structnavigine_1_1navigation__core_1_1_triangle_vertex.md#variable-id)**  |
+| double | **[x](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_triangle_vertex.md#variable-x)**  |
+| double | **[y](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_triangle_vertex.md#variable-y)**  |
+| ReferencePointId | **[id](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_triangle_vertex.md#variable-id)**  |
 
 ## Public Functions Documentation
 
@@ -124,4 +124,4 @@ ReferencePointId id;
 
 -------------------------------
 
-Updated on 2021-10-12 at 14:53:52 +0300
+Updated on 2021-10-12 at 18:34:40 +0300

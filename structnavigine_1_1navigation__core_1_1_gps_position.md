@@ -16,19 +16,19 @@ title: navigine::navigation_core::GpsPosition
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[GpsPosition](Classes/structnavigine_1_1navigation__core_1_1_gps_position.md#function-gpsposition)**(double _latitude, double _longitude, double _deviation, long long _ts) |
-| | **[GpsPosition](Classes/structnavigine_1_1navigation__core_1_1_gps_position.md#function-gpsposition)**() |
+| | **[GpsPosition](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_gps_position.md#function-gpsposition)**(double _latitude, double _longitude, double _deviation, long long _ts) |
+| | **[GpsPosition](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_gps_position.md#function-gpsposition)**() |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| double | **[latitude](Classes/structnavigine_1_1navigation__core_1_1_gps_position.md#variable-latitude)**  |
-| double | **[longitude](Classes/structnavigine_1_1navigation__core_1_1_gps_position.md#variable-longitude)**  |
-| double | **[altitude](Classes/structnavigine_1_1navigation__core_1_1_gps_position.md#variable-altitude)**  |
-| double | **[deviation](Classes/structnavigine_1_1navigation__core_1_1_gps_position.md#variable-deviation)**  |
-| long long | **[ts](Classes/structnavigine_1_1navigation__core_1_1_gps_position.md#variable-ts)**  |
-| bool | **[isEmpty](Classes/structnavigine_1_1navigation__core_1_1_gps_position.md#variable-isempty)**  |
+| double | **[latitude](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_gps_position.md#variable-latitude)**  |
+| double | **[longitude](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_gps_position.md#variable-longitude)**  |
+| double | **[altitude](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_gps_position.md#variable-altitude)**  |
+| double | **[deviation](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_gps_position.md#variable-deviation)**  |
+| long long | **[ts](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_gps_position.md#variable-ts)**  |
+| bool | **[isEmpty](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_gps_position.md#variable-isempty)**  |
 
 ## Public Functions Documentation
 
@@ -97,4 +97,4 @@ bool isEmpty = true;
 
 -------------------------------
 
-Updated on 2021-10-12 at 14:53:52 +0300
+Updated on 2021-10-12 at 18:34:40 +0300

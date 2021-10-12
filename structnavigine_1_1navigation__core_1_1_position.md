@@ -18,19 +18,19 @@ Inherits from XYPoint
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[Position](Classes/structnavigine_1_1navigation__core_1_1_position.md#function-position)**() |
-| | **[Position](Classes/structnavigine_1_1navigation__core_1_1_position.md#function-position)**(double _x, double _y, LevelId _levelId, double _deviationM, long long _ts, bool _isEmpty, const Provider & _provider, double _heading) |
+| | **[Position](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_position.md#function-position)**() |
+| | **[Position](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_position.md#function-position)**(double _x, double _y, LevelId _levelId, double _deviationM, long long _ts, bool _isEmpty, const Provider & _provider, double _heading) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| LevelId | **[levelId](Classes/structnavigine_1_1navigation__core_1_1_position.md#variable-levelid)**  |
-| double | **[deviationM](Classes/structnavigine_1_1navigation__core_1_1_position.md#variable-deviationm)**  |
-| long long | **[ts](Classes/structnavigine_1_1navigation__core_1_1_position.md#variable-ts)**  |
-| bool | **[isEmpty](Classes/structnavigine_1_1navigation__core_1_1_position.md#variable-isempty)**  |
-| Provider | **[provider](Classes/structnavigine_1_1navigation__core_1_1_position.md#variable-provider)**  |
-| double | **[heading](Classes/structnavigine_1_1navigation__core_1_1_position.md#variable-heading)**  |
+| LevelId | **[levelId](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_position.md#variable-levelid)**  |
+| double | **[deviationM](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_position.md#variable-deviationm)**  |
+| long long | **[ts](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_position.md#variable-ts)**  |
+| bool | **[isEmpty](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_position.md#variable-isempty)**  |
+| Provider | **[provider](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_position.md#variable-provider)**  |
+| double | **[heading](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_position.md#variable-heading)**  |
 
 ## Public Functions Documentation
 
@@ -103,4 +103,4 @@ double heading;
 
 -------------------------------
 
-Updated on 2021-10-12 at 14:53:52 +0300
+Updated on 2021-10-12 at 18:34:40 +0300

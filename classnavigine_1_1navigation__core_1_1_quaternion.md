@@ -16,27 +16,27 @@ title: navigine::navigation_core::Quaternion
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[Quaternion](Classes/classnavigine_1_1navigation__core_1_1_quaternion.md#function-quaternion)**() |
-| | **[Quaternion](Classes/classnavigine_1_1navigation__core_1_1_quaternion.md#function-quaternion)**(double _w, double x, double _y, double _z) |
-| | **[Quaternion](Classes/classnavigine_1_1navigation__core_1_1_quaternion.md#function-quaternion)**(double _x, double _y, double _z) |
-| | **[Quaternion](Classes/classnavigine_1_1navigation__core_1_1_quaternion.md#function-quaternion)**(const Vector3d & vec) |
-| [Quaternion](Classes/classnavigine_1_1navigation__core_1_1_quaternion.md) | **[normalized](Classes/classnavigine_1_1navigation__core_1_1_quaternion.md#function-normalized)**() const |
-| [Quaternion](Classes/classnavigine_1_1navigation__core_1_1_quaternion.md) | **[conj](Classes/classnavigine_1_1navigation__core_1_1_quaternion.md#function-conj)**() const |
-| Vector3d | **[toVector3d](Classes/classnavigine_1_1navigation__core_1_1_quaternion.md#function-tovector3d)**() const |
-| std::tuple< double, double, double > | **[toEuler](Classes/classnavigine_1_1navigation__core_1_1_quaternion.md#function-toeuler)**() const |
-| [Quaternion](Classes/classnavigine_1_1navigation__core_1_1_quaternion.md) & | **[operator+=](Classes/classnavigine_1_1navigation__core_1_1_quaternion.md#function-operator+=)**(const [Quaternion](Classes/classnavigine_1_1navigation__core_1_1_quaternion.md) & r_q) |
-| [Quaternion](Classes/classnavigine_1_1navigation__core_1_1_quaternion.md) & | **[operator-=](Classes/classnavigine_1_1navigation__core_1_1_quaternion.md#function-operator-=)**(const [Quaternion](Classes/classnavigine_1_1navigation__core_1_1_quaternion.md) & r_q) |
-| [Quaternion](Classes/classnavigine_1_1navigation__core_1_1_quaternion.md) & | **[operator*=](Classes/classnavigine_1_1navigation__core_1_1_quaternion.md#function-operator*=)**(const double & scale) |
-| [Quaternion](Classes/classnavigine_1_1navigation__core_1_1_quaternion.md) & | **[operator*=](Classes/classnavigine_1_1navigation__core_1_1_quaternion.md#function-operator*=)**(const [Quaternion](Classes/classnavigine_1_1navigation__core_1_1_quaternion.md) & r_q) |
+| | **[Quaternion](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_quaternion.md#function-quaternion)**() |
+| | **[Quaternion](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_quaternion.md#function-quaternion)**(double _w, double x, double _y, double _z) |
+| | **[Quaternion](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_quaternion.md#function-quaternion)**(double _x, double _y, double _z) |
+| | **[Quaternion](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_quaternion.md#function-quaternion)**(const Vector3d & vec) |
+| [Quaternion](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_quaternion.md) | **[normalized](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_quaternion.md#function-normalized)**() const |
+| [Quaternion](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_quaternion.md) | **[conj](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_quaternion.md#function-conj)**() const |
+| Vector3d | **[toVector3d](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_quaternion.md#function-tovector3d)**() const |
+| std::tuple< double, double, double > | **[toEuler](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_quaternion.md#function-toeuler)**() const |
+| [Quaternion](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_quaternion.md) & | **[operator+=](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_quaternion.md#function-operator+=)**(const [Quaternion](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_quaternion.md) & r_q) |
+| [Quaternion](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_quaternion.md) & | **[operator-=](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_quaternion.md#function-operator-=)**(const [Quaternion](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_quaternion.md) & r_q) |
+| [Quaternion](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_quaternion.md) & | **[operator*=](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_quaternion.md#function-operator*=)**(const double & scale) |
+| [Quaternion](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_quaternion.md) & | **[operator*=](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_quaternion.md#function-operator*=)**(const [Quaternion](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_quaternion.md) & r_q) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| double | **[w](Classes/classnavigine_1_1navigation__core_1_1_quaternion.md#variable-w)**  |
-| double | **[x](Classes/classnavigine_1_1navigation__core_1_1_quaternion.md#variable-x)**  |
-| double | **[y](Classes/classnavigine_1_1navigation__core_1_1_quaternion.md#variable-y)**  |
-| double | **[z](Classes/classnavigine_1_1navigation__core_1_1_quaternion.md#variable-z)**  |
+| double | **[w](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_quaternion.md#variable-w)**  |
+| double | **[x](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_quaternion.md#variable-x)**  |
+| double | **[y](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_quaternion.md#variable-y)**  |
+| double | **[z](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_quaternion.md#variable-z)**  |
 
 ## Public Functions Documentation
 
@@ -175,4 +175,4 @@ double z = 0.0;
 
 -------------------------------
 
-Updated on 2021-10-12 at 14:53:52 +0300
+Updated on 2021-10-12 at 18:34:40 +0300

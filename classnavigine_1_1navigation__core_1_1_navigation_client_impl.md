@@ -18,9 +18,9 @@ Inherits from NavigationClient
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[NavigationClientImpl](Classes/classnavigine_1_1navigation__core_1_1_navigation_client_impl.md#function-navigationclientimpl)**(const std::shared_ptr< navigine::navigation_core::LevelCollector > & levelCollector, const NavigationSettings & navProps) |
-| std::vector< NavigationState > | **[getStates](Classes/classnavigine_1_1navigation__core_1_1_navigation_client_impl.md#function-getstates)**() const override |
-| std::vector< NavigationOutput > | **[navigate](Classes/classnavigine_1_1navigation__core_1_1_navigation_client_impl.md#function-navigate)**(const std::vector< Measurement > & navBatchInput) override |
+| | **[NavigationClientImpl](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_navigation_client_impl.md#function-navigationclientimpl)**(const std::shared_ptr< navigine::navigation_core::LevelCollector > & levelCollector, const NavigationSettings & navProps) |
+| std::vector< NavigationState > | **[getStates](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_navigation_client_impl.md#function-getstates)**() const override |
+| std::vector< NavigationOutput > | **[navigate](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_navigation_client_impl.md#function-navigate)**(const std::vector< Measurement > & navBatchInput) override |
 
 ## Public Functions Documentation
 
@@ -52,4 +52,4 @@ std::vector< NavigationOutput > navigate(
 
 -------------------------------
 
-Updated on 2021-10-12 at 14:53:52 +0300
+Updated on 2021-10-12 at 18:34:40 +0300

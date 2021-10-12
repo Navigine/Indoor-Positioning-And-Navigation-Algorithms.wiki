@@ -12,33 +12,33 @@ title: navigine::navigation_core::PositionEstimatorZone
 
 `#include <position_estimator_zone.h>`
 
-Inherits from [navigine::navigation_core::PositionEstimator](Classes/classnavigine_1_1navigation__core_1_1_position_estimator.md)
+Inherits from [navigine::navigation_core::PositionEstimator](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_position_estimator.md)
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[PositionEstimatorZone](Classes/classnavigine_1_1navigation__core_1_1_position_estimator_zone.md#function-positionestimatorzone)**(const std::shared_ptr< LevelCollector > & levelCollector, const NavigationSettings & navProps) |
-| virtual [Position](Classes/structnavigine_1_1navigation__core_1_1_position.md) | **[calculatePosition](Classes/classnavigine_1_1navigation__core_1_1_position_estimator_zone.md#function-calculateposition)**(const Level & level, long long ts, const RadioMeasurementsData & radioMsr, const MotionInfo & motionInfo, NavigationStatus & retStatus) override |
-| virtual void | **[reInit](Classes/classnavigine_1_1navigation__core_1_1_position_estimator_zone.md#function-reinit)**() |
-| NavigationState | **[getParticleFilterState](Classes/classnavigine_1_1navigation__core_1_1_position_estimator_zone.md#function-getparticlefilterstate)**() const |
+| | **[PositionEstimatorZone](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_position_estimator_zone.md#function-positionestimatorzone)**(const std::shared_ptr< LevelCollector > & levelCollector, const NavigationSettings & navProps) |
+| virtual [Position](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_position.md) | **[calculatePosition](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_position_estimator_zone.md#function-calculateposition)**(const Level & level, long long ts, const RadioMeasurementsData & radioMsr, const MotionInfo & motionInfo, NavigationStatus & retStatus) override |
+| virtual void | **[reInit](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_position_estimator_zone.md#function-reinit)**() |
+| NavigationState | **[getParticleFilterState](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_position_estimator_zone.md#function-getparticlefilterstate)**() const |
 
 ## Protected Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| std::shared_ptr< LevelCollector > | **[mLevelIndex](Classes/classnavigine_1_1navigation__core_1_1_position_estimator_zone.md#variable-mlevelindex)**  |
-| [Position](Classes/structnavigine_1_1navigation__core_1_1_position.md) | **[mPosition](Classes/classnavigine_1_1navigation__core_1_1_position_estimator_zone.md#variable-mposition)**  |
-| NavigationState | **[mParticleFilterState](Classes/classnavigine_1_1navigation__core_1_1_position_estimator_zone.md#variable-mparticlefilterstate)**  |
+| std::shared_ptr< LevelCollector > | **[mLevelIndex](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_position_estimator_zone.md#variable-mlevelindex)**  |
+| [Position](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_position.md) | **[mPosition](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_position_estimator_zone.md#variable-mposition)**  |
+| NavigationState | **[mParticleFilterState](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_position_estimator_zone.md#variable-mparticlefilterstate)**  |
 
 ## Additional inherited members
 
-**Public Functions inherited from [navigine::navigation_core::PositionEstimator](Classes/classnavigine_1_1navigation__core_1_1_position_estimator.md)**
+**Public Functions inherited from [navigine::navigation_core::PositionEstimator](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_position_estimator.md)**
 
 |                | Name           |
 | -------------- | -------------- |
-| virtual | **[~PositionEstimator](Classes/classnavigine_1_1navigation__core_1_1_position_estimator.md#function-~positionestimator)**() =default |
-| | **[PositionEstimator](Classes/classnavigine_1_1navigation__core_1_1_position_estimator.md#function-positionestimator)**(const std::shared_ptr< LevelCollector > & levelCollector) |
+| virtual | **[~PositionEstimator](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_position_estimator.md#function-~positionestimator)**() =default |
+| | **[PositionEstimator](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_position_estimator.md#function-positionestimator)**(const std::shared_ptr< LevelCollector > & levelCollector) |
 
 
 ## Public Functions Documentation
@@ -66,7 +66,7 @@ virtual Position calculatePosition(
 ```
 
 
-**Reimplements**: [navigine::navigation_core::PositionEstimator::calculatePosition](Classes/classnavigine_1_1navigation__core_1_1_position_estimator.md#function-calculateposition)
+**Reimplements**: [navigine::navigation_core::PositionEstimator::calculatePosition](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_position_estimator.md#function-calculateposition)
 
 
 ### function reInit
@@ -108,4 +108,4 @@ NavigationState mParticleFilterState;
 
 -------------------------------
 
-Updated on 2021-10-12 at 14:53:52 +0300
+Updated on 2021-10-12 at 18:34:40 +0300

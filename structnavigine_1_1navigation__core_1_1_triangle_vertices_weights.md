@@ -16,9 +16,9 @@ title: navigine::navigation_core::TriangleVerticesWeights
 
 |                | Name           |
 | -------------- | -------------- |
-| double | **[w1](Classes/structnavigine_1_1navigation__core_1_1_triangle_vertices_weights.md#variable-w1)**  |
-| double | **[w2](Classes/structnavigine_1_1navigation__core_1_1_triangle_vertices_weights.md#variable-w2)**  |
-| double | **[w3](Classes/structnavigine_1_1navigation__core_1_1_triangle_vertices_weights.md#variable-w3)**  |
+| double | **[w1](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_triangle_vertices_weights.md#variable-w1)**  |
+| double | **[w2](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_triangle_vertices_weights.md#variable-w2)**  |
+| double | **[w3](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_triangle_vertices_weights.md#variable-w3)**  |
 
 ## Public Attributes Documentation
 
@@ -45,4 +45,4 @@ double w3;
 
 -------------------------------
 
-Updated on 2021-10-12 at 14:53:52 +0300
+Updated on 2021-10-12 at 18:34:40 +0300

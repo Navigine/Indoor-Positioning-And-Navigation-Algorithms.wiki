@@ -16,14 +16,14 @@ title: navigine::navigation_core::ComplementaryFilter
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[ComplementaryFilter](Classes/classnavigine_1_1navigation__core_1_1_complementary_filter.md#function-complementaryfilter)**(const NavigationSettings & navProps, const double Ka =0.1, const double Km =0.05, const double Ki =0.0) |
-| double | **[getMagneticAzimuth](Classes/classnavigine_1_1navigation__core_1_1_complementary_filter.md#function-getmagneticazimuth)**() const |
-| double | **[getFusedAzimuth](Classes/classnavigine_1_1navigation__core_1_1_complementary_filter.md#function-getfusedazimuth)**() const |
-| double | **[getDeviceAzimuth](Classes/classnavigine_1_1navigation__core_1_1_complementary_filter.md#function-getdeviceazimuth)**() const |
-| double | **[getGyroHeading](Classes/classnavigine_1_1navigation__core_1_1_complementary_filter.md#function-getgyroheading)**() const |
-| [Orientation](Classes/structnavigine_1_1navigation__core_1_1_orientation.md) | **[getFusedOrientation](Classes/classnavigine_1_1navigation__core_1_1_complementary_filter.md#function-getfusedorientation)**() const |
-| void | **[update](Classes/classnavigine_1_1navigation__core_1_1_complementary_filter.md#function-update)**(const [SensorMeasurement](Namespaces/namespacenavigine_1_1navigation__core.md#using-sensormeasurement) & msr) |
-| bool | **[isDeviceAzimuthOutdated](Classes/classnavigine_1_1navigation__core_1_1_complementary_filter.md#function-isdeviceazimuthoutdated)**() const |
+| | **[ComplementaryFilter](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_complementary_filter.md#function-complementaryfilter)**(const NavigationSettings & navProps, const double Ka =0.1, const double Km =0.05, const double Ki =0.0) |
+| double | **[getMagneticAzimuth](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_complementary_filter.md#function-getmagneticazimuth)**() const |
+| double | **[getFusedAzimuth](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_complementary_filter.md#function-getfusedazimuth)**() const |
+| double | **[getDeviceAzimuth](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_complementary_filter.md#function-getdeviceazimuth)**() const |
+| double | **[getGyroHeading](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_complementary_filter.md#function-getgyroheading)**() const |
+| [Orientation](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_orientation.md) | **[getFusedOrientation](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_complementary_filter.md#function-getfusedorientation)**() const |
+| void | **[update](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_complementary_filter.md#function-update)**(const [SensorMeasurement](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/namespacenavigine_1_1navigation__core.md#using-sensormeasurement) & msr) |
+| bool | **[isDeviceAzimuthOutdated](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_complementary_filter.md#function-isdeviceazimuthoutdated)**() const |
 
 ## Public Functions Documentation
 
@@ -92,4 +92,4 @@ bool isDeviceAzimuthOutdated() const
 
 -------------------------------
 
-Updated on 2021-10-12 at 14:53:52 +0300
+Updated on 2021-10-12 at 18:34:40 +0300

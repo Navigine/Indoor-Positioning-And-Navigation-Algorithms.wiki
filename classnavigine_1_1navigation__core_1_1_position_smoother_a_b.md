@@ -12,23 +12,23 @@ title: navigine::navigation_core::PositionSmootherAB
 
 `#include <position_smoother_ab.h>`
 
-Inherits from [navigine::navigation_core::PositionSmoother](Classes/classnavigine_1_1navigation__core_1_1_position_smoother.md)
+Inherits from [navigine::navigation_core::PositionSmoother](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_position_smoother.md)
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[PositionSmootherAB](Classes/classnavigine_1_1navigation__core_1_1_position_smoother_a_b.md#function-positionsmootherab)**(const NavigationSettings & navProps) |
-| virtual [Position](Classes/structnavigine_1_1navigation__core_1_1_position.md) | **[smoothPosition](Classes/classnavigine_1_1navigation__core_1_1_position_smoother_a_b.md#function-smoothposition)**([Position](Classes/structnavigine_1_1navigation__core_1_1_position.md) pos, const Level & level) override |
-| virtual void | **[reset](Classes/classnavigine_1_1navigation__core_1_1_position_smoother_a_b.md#function-reset)**([Position](Classes/structnavigine_1_1navigation__core_1_1_position.md) pos) override |
+| | **[PositionSmootherAB](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_position_smoother_a_b.md#function-positionsmootherab)**(const NavigationSettings & navProps) |
+| virtual [Position](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_position.md) | **[smoothPosition](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_position_smoother_a_b.md#function-smoothposition)**([Position](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_position.md) pos, const Level & level) override |
+| virtual void | **[reset](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_position_smoother_a_b.md#function-reset)**([Position](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_position.md) pos) override |
 
 ## Additional inherited members
 
-**Public Functions inherited from [navigine::navigation_core::PositionSmoother](Classes/classnavigine_1_1navigation__core_1_1_position_smoother.md)**
+**Public Functions inherited from [navigine::navigation_core::PositionSmoother](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_position_smoother.md)**
 
 |                | Name           |
 | -------------- | -------------- |
-| virtual | **[~PositionSmoother](Classes/classnavigine_1_1navigation__core_1_1_position_smoother.md#function-~positionsmoother)**() |
+| virtual | **[~PositionSmoother](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_position_smoother.md#function-~positionsmoother)**() |
 
 
 ## Public Functions Documentation
@@ -52,7 +52,7 @@ virtual Position smoothPosition(
 ```
 
 
-**Reimplements**: [navigine::navigation_core::PositionSmoother::smoothPosition](Classes/classnavigine_1_1navigation__core_1_1_position_smoother.md#function-smoothposition)
+**Reimplements**: [navigine::navigation_core::PositionSmoother::smoothPosition](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_position_smoother.md#function-smoothposition)
 
 
 ### function reset
@@ -64,9 +64,9 @@ virtual void reset(
 ```
 
 
-**Reimplements**: [navigine::navigation_core::PositionSmoother::reset](Classes/classnavigine_1_1navigation__core_1_1_position_smoother.md#function-reset)
+**Reimplements**: [navigine::navigation_core::PositionSmoother::reset](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_position_smoother.md#function-reset)
 
 
 -------------------------------
 
-Updated on 2021-10-12 at 14:53:52 +0300
+Updated on 2021-10-12 at 18:34:40 +0300

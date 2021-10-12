@@ -16,8 +16,8 @@ title: navigine::navigation_core::PositionEstimatorOutdoor
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[PositionEstimatorOutdoor](Classes/classnavigine_1_1navigation__core_1_1_position_estimator_outdoor.md#function-positionestimatoroutdoor)**(const std::shared_ptr< LevelCollector > & levelCollector, const NavigationSettings & navProps) |
-| [Position](Classes/structnavigine_1_1navigation__core_1_1_position.md) | **[calculatePosition](Classes/classnavigine_1_1navigation__core_1_1_position_estimator_outdoor.md#function-calculateposition)**(long long ts, const [SensorMeasurement](Namespaces/namespacenavigine_1_1navigation__core.md#using-sensormeasurement) & sensorMsr, const [NmeaMeasurement](Namespaces/namespacenavigine_1_1navigation__core.md#using-nmeameasurement) & nmeaMsr, const bool flagIndoorPos) |
+| | **[PositionEstimatorOutdoor](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_position_estimator_outdoor.md#function-positionestimatoroutdoor)**(const std::shared_ptr< LevelCollector > & levelCollector, const NavigationSettings & navProps) |
+| [Position](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_position.md) | **[calculatePosition](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_position_estimator_outdoor.md#function-calculateposition)**(long long ts, const [SensorMeasurement](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/namespacenavigine_1_1navigation__core.md#using-sensormeasurement) & sensorMsr, const [NmeaMeasurement](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/namespacenavigine_1_1navigation__core.md#using-nmeameasurement) & nmeaMsr, const bool flagIndoorPos) |
 
 ## Public Functions Documentation
 
@@ -45,4 +45,4 @@ Position calculatePosition(
 
 -------------------------------
 
-Updated on 2021-10-12 at 14:53:52 +0300
+Updated on 2021-10-12 at 18:34:40 +0300
