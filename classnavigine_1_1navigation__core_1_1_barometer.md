@@ -3,12 +3,7 @@ title: navigine::navigation_core::Barometer
 
 ---
 
-# navigine::navigation_core::Barometer
-
-
-
-
-
+## navigine::navigation_core::Barometer
 
 `#include <barometer.h>`
 
