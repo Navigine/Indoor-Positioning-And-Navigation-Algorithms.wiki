@@ -9,43 +9,43 @@ Welcome to the Indoor-Positioning-And-Navigation-Algorithms wiki!
 
 |                | Name           |
 | -------------- | -------------- |
-| class | **[navigine::navigation_core::Barometer](Classes/classnavigine_1_1navigation__core_1_1_barometer.md)**  |
-| class | **[navigine::navigation_core::ComplementaryFilter](Classes/classnavigine_1_1navigation__core_1_1_complementary_filter.md)**  |
-| class | **[navigine::navigation_core::DeviceProperties](Classes/classnavigine_1_1navigation__core_1_1_device_properties.md)**  |
-| struct | **[navigine::navigation_core::GpsPosition](Classes/structnavigine_1_1navigation__core_1_1_gps_position.md)**  |
-| class | **[navigine::navigation_core::LevelEstimator](Classes/classnavigine_1_1navigation__core_1_1_level_estimator.md)**  |
-| class | **[navigine::navigation_core::LevelEstimatorRadiomap](Classes/classnavigine_1_1navigation__core_1_1_level_estimator_radiomap.md)**  |
-| class | **[navigine::navigation_core::LevelEstimatorTransmitters](Classes/classnavigine_1_1navigation__core_1_1_level_estimator_transmitters.md)**  |
-| class | **[navigine::navigation_core::LevelHistory](Classes/classnavigine_1_1navigation__core_1_1_level_history.md)**  |
-| class | **[navigine::navigation_core::Likelihood](Classes/classnavigine_1_1navigation__core_1_1_likelihood.md)**  |
-| class | **[navigine::navigation_core::LikelihoodRadiomap](Classes/classnavigine_1_1navigation__core_1_1_likelihood_radiomap.md)**  |
-| struct | **[navigine::navigation_core::Magnitude](Classes/structnavigine_1_1navigation__core_1_1_magnitude.md)**  |
-| class | **[navigine::navigation_core::MeasurementsPreprocessor](Classes/classnavigine_1_1navigation__core_1_1_measurements_preprocessor.md)**  |
-| class | **[navigine::navigation_core::NavigationClientImpl](Classes/classnavigine_1_1navigation__core_1_1_navigation_client_impl.md)**  |
-| class | **[navigine::navigation_core::NavigationTimeSmoother](Classes/classnavigine_1_1navigation__core_1_1_navigation_time_smoother.md)**  |
-| struct | **[navigine::navigation_core::Orientation](Classes/structnavigine_1_1navigation__core_1_1_orientation.md)**  |
-| class | **[navigine::navigation_core::Pedometer](Classes/classnavigine_1_1navigation__core_1_1_pedometer.md)**  |
-| class | **[navigine::navigation_core::PolynomialFit](Classes/classnavigine_1_1navigation__core_1_1_polynomial_fit.md)**  |
-| struct | **[navigine::navigation_core::Position](Classes/structnavigine_1_1navigation__core_1_1_position.md)**  |
-| class | **[navigine::navigation_core::PositionEstimator](Classes/classnavigine_1_1navigation__core_1_1_position_estimator.md)**  |
-| class | **[navigine::navigation_core::PositionEstimatorKnn](Classes/classnavigine_1_1navigation__core_1_1_position_estimator_knn.md)**  |
-| class | **[navigine::navigation_core::PositionEstimatorOutdoor](Classes/classnavigine_1_1navigation__core_1_1_position_estimator_outdoor.md)**  |
-| class | **[navigine::navigation_core::PositionEstimatorZone](Classes/classnavigine_1_1navigation__core_1_1_position_estimator_zone.md)**  |
-| class | **[navigine::navigation_core::PositionPostprocessor](Classes/classnavigine_1_1navigation__core_1_1_position_postprocessor.md)**  |
-| class | **[navigine::navigation_core::PositionSmoother](Classes/classnavigine_1_1navigation__core_1_1_position_smoother.md)**  |
-| class | **[navigine::navigation_core::PositionSmootherAB](Classes/classnavigine_1_1navigation__core_1_1_position_smoother_a_b.md)**  |
-| class | **[navigine::navigation_core::PositionSmootherLstsq](Classes/classnavigine_1_1navigation__core_1_1_position_smoother_lstsq.md)**  |
-| class | **[navigine::navigation_core::Quaternion](Classes/classnavigine_1_1navigation__core_1_1_quaternion.md)**  |
-| class | **[navigine::navigation_core::RadioMeasurementBuffer](Classes/classnavigine_1_1navigation__core_1_1_radio_measurement_buffer.md)**  |
-| struct | **[navigine::navigation_core::RefPointsTriangle](Classes/structnavigine_1_1navigation__core_1_1_ref_points_triangle.md)**  |
-| class | **[navigine::navigation_core::SensorFusion](Classes/classnavigine_1_1navigation__core_1_1_sensor_fusion.md)**  |
-| class | **[navigine::navigation_core::SigmaFilter](Classes/classnavigine_1_1navigation__core_1_1_sigma_filter.md)**  |
-| struct | **[navigine::navigation_core::Step](Classes/structnavigine_1_1navigation__core_1_1_step.md)**  |
-| class | **[navigine::navigation_core::Triangle](Classes/classnavigine_1_1navigation__core_1_1_triangle.md)**  |
-| class | **[navigine::navigation_core::TriangleEdge](Classes/classnavigine_1_1navigation__core_1_1_triangle_edge.md)**  |
-| struct | **[navigine::navigation_core::TriangleVertex](Classes/structnavigine_1_1navigation__core_1_1_triangle_vertex.md)**  |
-| struct | **[navigine::navigation_core::TriangleVerticesWeights](Classes/structnavigine_1_1navigation__core_1_1_triangle_vertices_weights.md)**  |
-| class | **[navigine::navigation_core::Trilateration](Classes/classnavigine_1_1navigation__core_1_1_trilateration.md)**  |
+| class | **[navigine::navigation_core::Barometer](classnavigine_1_1navigation__core_1_1_barometer.md)**  |
+| class | **[navigine::navigation_core::ComplementaryFilter](classnavigine_1_1navigation__core_1_1_complementary_filter.md)**  |
+| class | **[navigine::navigation_core::DeviceProperties](classnavigine_1_1navigation__core_1_1_device_properties.md)**  |
+| struct | **[navigine::navigation_core::GpsPosition](structnavigine_1_1navigation__core_1_1_gps_position.md)**  |
+| class | **[navigine::navigation_core::LevelEstimator](classnavigine_1_1navigation__core_1_1_level_estimator.md)**  |
+| class | **[navigine::navigation_core::LevelEstimatorRadiomap](classnavigine_1_1navigation__core_1_1_level_estimator_radiomap.md)**  |
+| class | **[navigine::navigation_core::LevelEstimatorTransmitters](classnavigine_1_1navigation__core_1_1_level_estimator_transmitters.md)**  |
+| class | **[navigine::navigation_core::LevelHistory](classnavigine_1_1navigation__core_1_1_level_history.md)**  |
+| class | **[navigine::navigation_core::Likelihood](classnavigine_1_1navigation__core_1_1_likelihood.md)**  |
+| class | **[navigine::navigation_core::LikelihoodRadiomap](classnavigine_1_1navigation__core_1_1_likelihood_radiomap.md)**  |
+| struct | **[navigine::navigation_core::Magnitude](structnavigine_1_1navigation__core_1_1_magnitude.md)**  |
+| class | **[navigine::navigation_core::MeasurementsPreprocessor](classnavigine_1_1navigation__core_1_1_measurements_preprocessor.md)**  |
+| class | **[navigine::navigation_core::NavigationClientImpl](classnavigine_1_1navigation__core_1_1_navigation_client_impl.md)**  |
+| class | **[navigine::navigation_core::NavigationTimeSmoother](classnavigine_1_1navigation__core_1_1_navigation_time_smoother.md)**  |
+| struct | **[navigine::navigation_core::Orientation](structnavigine_1_1navigation__core_1_1_orientation.md)**  |
+| class | **[navigine::navigation_core::Pedometer](classnavigine_1_1navigation__core_1_1_pedometer.md)**  |
+| class | **[navigine::navigation_core::PolynomialFit](classnavigine_1_1navigation__core_1_1_polynomial_fit.md)**  |
+| struct | **[navigine::navigation_core::Position](structnavigine_1_1navigation__core_1_1_position.md)**  |
+| class | **[navigine::navigation_core::PositionEstimator](classnavigine_1_1navigation__core_1_1_position_estimator.md)**  |
+| class | **[navigine::navigation_core::PositionEstimatorKnn](classnavigine_1_1navigation__core_1_1_position_estimator_knn.md)**  |
+| class | **[navigine::navigation_core::PositionEstimatorOutdoor](classnavigine_1_1navigation__core_1_1_position_estimator_outdoor.md)**  |
+| class | **[navigine::navigation_core::PositionEstimatorZone](classnavigine_1_1navigation__core_1_1_position_estimator_zone.md)**  |
+| class | **[navigine::navigation_core::PositionPostprocessor](classnavigine_1_1navigation__core_1_1_position_postprocessor.md)**  |
+| class | **[navigine::navigation_core::PositionSmoother](classnavigine_1_1navigation__core_1_1_position_smoother.md)**  |
+| class | **[navigine::navigation_core::PositionSmootherAB](classnavigine_1_1navigation__core_1_1_position_smoother_a_b.md)**  |
+| class | **[navigine::navigation_core::PositionSmootherLstsq](classnavigine_1_1navigation__core_1_1_position_smoother_lstsq.md)**  |
+| class | **[navigine::navigation_core::Quaternion](classnavigine_1_1navigation__core_1_1_quaternion.md)**  |
+| class | **[navigine::navigation_core::RadioMeasurementBuffer](classnavigine_1_1navigation__core_1_1_radio_measurement_buffer.md)**  |
+| struct | **[navigine::navigation_core::RefPointsTriangle](structnavigine_1_1navigation__core_1_1_ref_points_triangle.md)**  |
+| class | **[navigine::navigation_core::SensorFusion](classnavigine_1_1navigation__core_1_1_sensor_fusion.md)**  |
+| class | **[navigine::navigation_core::SigmaFilter](classnavigine_1_1navigation__core_1_1_sigma_filter.md)**  |
+| struct | **[navigine::navigation_core::Step](structnavigine_1_1navigation__core_1_1_step.md)**  |
+| class | **[navigine::navigation_core::Triangle](classnavigine_1_1navigation__core_1_1_triangle.md)**  |
+| class | **[navigine::navigation_core::TriangleEdge](classnavigine_1_1navigation__core_1_1_triangle_edge.md)**  |
+| struct | **[navigine::navigation_core::TriangleVertex](structnavigine_1_1navigation__core_1_1_triangle_vertex.md)**  |
+| struct | **[navigine::navigation_core::TriangleVerticesWeights](structnavigine_1_1navigation__core_1_1_triangle_vertices_weights.md)**  |
+| class | **[navigine::navigation_core::Trilateration](classnavigine_1_1navigation__core_1_1_trilateration.md)**  |
 
 ## Types
 
@@ -73,25 +73,25 @@ Welcome to the Indoor-Positioning-And-Navigation-Algorithms wiki!
 | bool | **[CheckIntersection](Namespaces/namespacenavigine_1_1navigation__core.md#function-checkintersection)**(double ax, double ay, double bx, double by, double cx, double cy, double dx, double dy) |
 | bool | **[PointOnLine](Namespaces/namespacenavigine_1_1navigation__core.md#function-pointonline)**(double x, double y, double x1, double y1, double x2, double y2) |
 | bool | **[XRayIntersectsLine](Namespaces/namespacenavigine_1_1navigation__core.md#function-xrayintersectsline)**(double x, double y, double x1, double y1, double x2, double y2) |
-| std::map< LevelId, std::vector< [RefPointsTriangle](Classes/structnavigine_1_1navigation__core_1_1_ref_points_triangle.md) > > | **[triangulate](Namespaces/namespacenavigine_1_1navigation__core.md#function-triangulate)**(const std::shared_ptr< LevelCollector > & levelCollector)<br>triangulate my paprams lzvnejvljbled  |
+| std::map< LevelId, std::vector< [RefPointsTriangle](structnavigine_1_1navigation__core_1_1_ref_points_triangle.md) > > | **[triangulate](Namespaces/namespacenavigine_1_1navigation__core.md#function-triangulate)**(const std::shared_ptr< LevelCollector > & levelCollector)<br>triangulate my paprams lzvnejvljbled  |
 | std::map< LevelId, std::multimap< TransmitterId, std::pair< ReferencePointId, SignalStatistics > > > | **[getLevelsRadiomaps](Namespaces/namespacenavigine_1_1navigation__core.md#function-getlevelsradiomaps)**(const std::shared_ptr< LevelCollector > & levelCollector) |
 | std::map< LevelId, std::set< TransmitterId > > | **[getLevelReferenceTransmittersMap](Namespaces/namespacenavigine_1_1navigation__core.md#function-getlevelreferencetransmittersmap)**(const std::shared_ptr< LevelCollector > & levelCollector) |
 | std::map< ReferencePointId, double > | **[calcRpWeightsKnn](Namespaces/namespacenavigine_1_1navigation__core.md#function-calcrpweightsknn)**(const std::multimap< TransmitterId, std::pair< ReferencePointId, SignalStatistics > > & radiomap, const RadioMeasurementsData & msr, bool useDiffMode =true) |
-| XYPoint | **[calcPositionInTriangle](Namespaces/namespacenavigine_1_1navigation__core.md#function-calcpositionintriangle)**(const std::vector< [RefPointsTriangle](Classes/structnavigine_1_1navigation__core_1_1_ref_points_triangle.md) > & triangles, const Radiomap & rps, const std::map< ReferencePointId, double > & rpToWeight) |
+| XYPoint | **[calcPositionInTriangle](Namespaces/namespacenavigine_1_1navigation__core.md#function-calcpositionintriangle)**(const std::vector< [RefPointsTriangle](structnavigine_1_1navigation__core_1_1_ref_points_triangle.md) > & triangles, const Radiomap & rps, const std::map< ReferencePointId, double > & rpToWeight) |
 | XYPoint | **[calcKHeaviestRefPointsAverage](Namespaces/namespacenavigine_1_1navigation__core.md#function-calckheaviestrefpointsaverage)**(const Radiomap & radiomap, const std::map< ReferencePointId, double > & rpToWeight, size_t k) |
 | RadioMeasurementsData | **[getWhitelistedMeasurements](Namespaces/namespacenavigine_1_1navigation__core.md#function-getwhitelistedmeasurements)**(const std::set< TransmitterId > & wl, const RadioMeasurementsData msrs) |
 | template <typename KeyType ,typename ValType \> <br>ValType | **[func_helper](Namespaces/namespacenavigine_1_1navigation__core.md#function-func-helper)**(const std::map< KeyType, ValType > & map, KeyType key, ValType defVal) |
 | template <typename ... Keys,typename ValType ,typename KeyType \> <br>auto | **[getValueForEachKey](Namespaces/namespacenavigine_1_1navigation__core.md#function-getvalueforeachkey)**(const std::map< KeyType, ValType > & map, ValType defVal, Keys... keys) |
 | bool | **[isParticleInIntersectionArea](Namespaces/namespacenavigine_1_1navigation__core.md#function-isparticleinintersectionarea)**(const Level & level, const RadioMeasurementsData & radioMsr, double x, double y) |
-| std::shared_ptr< [Likelihood](Classes/classnavigine_1_1navigation__core_1_1_likelihood.md) > | **[createLikelihoodLogModel](Namespaces/namespacenavigine_1_1navigation__core.md#function-createlikelihoodlogmodel)**(const std::shared_ptr< LevelCollector > & levelCollector, const NavigationSettings & navProps, [MeasurementLikelihoodModel](Namespaces/namespacenavigine_1_1navigation__core.md#enum-measurementlikelihoodmodel) likelihoodModel) |
+| std::shared_ptr< [Likelihood](classnavigine_1_1navigation__core_1_1_likelihood.md) > | **[createLikelihoodLogModel](Namespaces/namespacenavigine_1_1navigation__core.md#function-createlikelihoodlogmodel)**(const std::shared_ptr< LevelCollector > & levelCollector, const NavigationSettings & navProps, [MeasurementLikelihoodModel](Namespaces/namespacenavigine_1_1navigation__core.md#enum-measurementlikelihoodmodel) likelihoodModel) |
 | void | **[solveLinearSystem](Namespaces/namespacenavigine_1_1navigation__core.md#function-solvelinearsystem)**(const std::vector< double > & A, const std::vector< double > & b, std::vector< double > & x, const int n) |
 | double | **[to_minus_Pi_Pi](Namespaces/namespacenavigine_1_1navigation__core.md#function-to-minus-pi-pi)**(double x) |
-| [Quaternion](Classes/classnavigine_1_1navigation__core_1_1_quaternion.md) | **[operator+](Namespaces/namespacenavigine_1_1navigation__core.md#function-operator+)**([Quaternion](Classes/classnavigine_1_1navigation__core_1_1_quaternion.md) l_q, const [Quaternion](Classes/classnavigine_1_1navigation__core_1_1_quaternion.md) & r_q) |
-| [Quaternion](Classes/classnavigine_1_1navigation__core_1_1_quaternion.md) | **[operator-](Namespaces/namespacenavigine_1_1navigation__core.md#function-operator-)**([Quaternion](Classes/classnavigine_1_1navigation__core_1_1_quaternion.md) l_q, const [Quaternion](Classes/classnavigine_1_1navigation__core_1_1_quaternion.md) & r_q) |
-| [Quaternion](Classes/classnavigine_1_1navigation__core_1_1_quaternion.md) | **[operator*](Namespaces/namespacenavigine_1_1navigation__core.md#function-operator*)**([Quaternion](Classes/classnavigine_1_1navigation__core_1_1_quaternion.md) l_q, const double & scale) |
-| [Quaternion](Classes/classnavigine_1_1navigation__core_1_1_quaternion.md) | **[operator*](Namespaces/namespacenavigine_1_1navigation__core.md#function-operator*)**(const double & scale, [Quaternion](Classes/classnavigine_1_1navigation__core_1_1_quaternion.md) l_q) |
-| [Quaternion](Classes/classnavigine_1_1navigation__core_1_1_quaternion.md) | **[operator*](Namespaces/namespacenavigine_1_1navigation__core.md#function-operator*)**([Quaternion](Classes/classnavigine_1_1navigation__core_1_1_quaternion.md) q1, const [Quaternion](Classes/classnavigine_1_1navigation__core_1_1_quaternion.md) & q2) |
-| std::vector< [Triangle](Classes/classnavigine_1_1navigation__core_1_1_triangle.md) > | **[TriangulateVertices](Namespaces/namespacenavigine_1_1navigation__core.md#function-triangulatevertices)**(const std::vector< [TriangleVertex](Classes/structnavigine_1_1navigation__core_1_1_triangle_vertex.md) > & vertices, double maxedge) |
+| [Quaternion](classnavigine_1_1navigation__core_1_1_quaternion.md) | **[operator+](Namespaces/namespacenavigine_1_1navigation__core.md#function-operator+)**([Quaternion](classnavigine_1_1navigation__core_1_1_quaternion.md) l_q, const [Quaternion](classnavigine_1_1navigation__core_1_1_quaternion.md) & r_q) |
+| [Quaternion](classnavigine_1_1navigation__core_1_1_quaternion.md) | **[operator-](Namespaces/namespacenavigine_1_1navigation__core.md#function-operator-)**([Quaternion](classnavigine_1_1navigation__core_1_1_quaternion.md) l_q, const [Quaternion](classnavigine_1_1navigation__core_1_1_quaternion.md) & r_q) |
+| [Quaternion](classnavigine_1_1navigation__core_1_1_quaternion.md) | **[operator*](Namespaces/namespacenavigine_1_1navigation__core.md#function-operator*)**([Quaternion](classnavigine_1_1navigation__core_1_1_quaternion.md) l_q, const double & scale) |
+| [Quaternion](classnavigine_1_1navigation__core_1_1_quaternion.md) | **[operator*](Namespaces/namespacenavigine_1_1navigation__core.md#function-operator*)**(const double & scale, [Quaternion](classnavigine_1_1navigation__core_1_1_quaternion.md) l_q) |
+| [Quaternion](classnavigine_1_1navigation__core_1_1_quaternion.md) | **[operator*](Namespaces/namespacenavigine_1_1navigation__core.md#function-operator*)**([Quaternion](classnavigine_1_1navigation__core_1_1_quaternion.md) q1, const [Quaternion](classnavigine_1_1navigation__core_1_1_quaternion.md) & q2) |
+| std::vector< [Triangle](classnavigine_1_1navigation__core_1_1_triangle.md) > | **[TriangulateVertices](Namespaces/namespacenavigine_1_1navigation__core.md#function-triangulatevertices)**(const std::vector< [TriangleVertex](structnavigine_1_1navigation__core_1_1_triangle_vertex.md) > & vertices, double maxedge) |
 
 ## Attributes
 
