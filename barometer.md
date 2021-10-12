@@ -1,14 +1,4 @@
----
-title: navigine::navigation_core::Barometer
-
----
-
 # navigine::navigation_core::Barometer
-
-
-
-
-
 
 `#include <barometer.h>`
 
@@ -16,8 +6,8 @@ title: navigine::navigation_core::Barometer
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[Barometer](Classes/classnavigine_1_1navigation__core_1_1_barometer.md#function-barometer)**() |
-| LevelId | **[checkLevelChange](Classes/classnavigine_1_1navigation__core_1_1_barometer.md#function-checklevelchange)**(const LevelId & levelId, const [SensorMeasurement](Namespaces/namespacenavigine_1_1navigation__core.md#using-sensormeasurement) & sensorMsr) |
+| | **[Barometer](barometer.md#function-barometer)**() |
+| LevelId | **[checkLevelChange](barometer.md#function-checklevelchange)**(const LevelId & levelId, const [SensorMeasurement](Namespaces/namespacenavigine_1_1navigation__core.md#using-sensormeasurement) & sensorMsr) |
 
 ## Public Functions Documentation
 
@@ -27,7 +17,6 @@ title: navigine::navigation_core::Barometer
 inline Barometer()
 ```
 
-
 ### function checkLevelChange
 
 ```cpp
@@ -36,7 +25,6 @@ LevelId checkLevelChange(
     const SensorMeasurement & sensorMsr
 )
 ```
-
 
 -------------------------------
 
