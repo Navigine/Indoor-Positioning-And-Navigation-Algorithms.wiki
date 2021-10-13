@@ -4,21 +4,18 @@
 
 
 
-
-`#include <navigation_output.h>`
-
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-| [NavigationStatus](./namespacenavigine_1_1navigation__core#enum-navigationstatus) | **[status](./structnavigine_1_1navigation__core_1_1_navigation_output#variable-status)**  |
+| NavigationStatus | **[status](./structnavigine_1_1navigation__core_1_1_navigation_output#variable-status)**  |
 | LevelId | **[posLevel](./structnavigine_1_1navigation__core_1_1_navigation_output#variable-poslevel)**  |
 | double | **[posLatitude](./structnavigine_1_1navigation__core_1_1_navigation_output#variable-poslatitude)**  |
 | double | **[posLongitude](./structnavigine_1_1navigation__core_1_1_navigation_output#variable-poslongitude)**  |
 | double | **[posAltitude](./structnavigine_1_1navigation__core_1_1_navigation_output#variable-posaltitude)**  |
 | double | **[posR](./structnavigine_1_1navigation__core_1_1_navigation_output#variable-posr)**  |
 | double | **[posOrientation](./structnavigine_1_1navigation__core_1_1_navigation_output#variable-posorientation)**  |
-| [Provider](./namespacenavigine_1_1navigation__core#enum-provider) | **[provider](./structnavigine_1_1navigation__core_1_1_navigation_output#variable-provider)**  |
+| Provider | **[provider](./structnavigine_1_1navigation__core_1_1_navigation_output#variable-provider)**  |
 
 ## Public Attributes Documentation
 
@@ -80,4 +77,4 @@ Provider provider;
 
 -------------------------------
 
-Updated on 2021-10-12 at 20:55:12 +0300
+Updated on 2021-10-13 at 17:06:55 +0300

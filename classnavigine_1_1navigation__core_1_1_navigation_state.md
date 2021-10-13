@@ -4,15 +4,12 @@
 
 
 
-
-`#include <navigation_state.h>`
-
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
 | | **[NavigationState](./classnavigine_1_1navigation__core_1_1_navigation_state#function-navigationstate)**() |
-| | **[NavigationState](./classnavigine_1_1navigation__core_1_1_navigation_state#function-navigationstate)**(const std::vector< [XYParticle](./structnavigine_1_1navigation__core_1_1_x_y_particle) > & particles, const std::vector< double > & weights, const [RadioMeasurementsData](./namespacenavigine_1_1navigation__core#using-radiomeasurementsdata) & radioMsr, const std::vector< [XYParticle](./structnavigine_1_1navigation__core_1_1_x_y_particle) > & likelihoodPoints, const std::vector< double > & likelihoodWeights, double heading =0, double stepLen =0, int stepCounter =0) |
+| | **[NavigationState](./classnavigine_1_1navigation__core_1_1_navigation_state#function-navigationstate)**(const std::vector< [XYParticle](./structnavigine_1_1navigation__core_1_1_x_y_particle) > & particles, const std::vector< double > & weights, const RadioMeasurementsData & radioMsr, const std::vector< [XYParticle](./structnavigine_1_1navigation__core_1_1_x_y_particle) > & likelihoodPoints, const std::vector< double > & likelihoodWeights, double heading =0, double stepLen =0, int stepCounter =0) |
 | void | **[setStepCounter](./classnavigine_1_1navigation__core_1_1_navigation_state#function-setstepcounter)**(double stepCounter) |
 | void | **[setStepLen](./classnavigine_1_1navigation__core_1_1_navigation_state#function-setsteplen)**(double stepLen) |
 | void | **[setIndoorPosition](./classnavigine_1_1navigation__core_1_1_navigation_state#function-setindoorposition)**(const [XYPoint](./structnavigine_1_1navigation__core_1_1_x_y_point) & pos) |
@@ -24,7 +21,7 @@
 | double | **[getStepLen](./classnavigine_1_1navigation__core_1_1_navigation_state#function-getsteplen)**(void ) const |
 | std::vector< [XYParticle](./structnavigine_1_1navigation__core_1_1_x_y_particle) > | **[getParticles](./classnavigine_1_1navigation__core_1_1_navigation_state#function-getparticles)**(void ) const |
 | std::vector< double > | **[getParticleWeights](./classnavigine_1_1navigation__core_1_1_navigation_state#function-getparticleweights)**(void ) const |
-| [RadioMeasurementsData](./namespacenavigine_1_1navigation__core#using-radiomeasurementsdata) | **[getLevelRadioMeasurements](./classnavigine_1_1navigation__core_1_1_navigation_state#function-getlevelradiomeasurements)**(void ) const |
+| RadioMeasurementsData | **[getLevelRadioMeasurements](./classnavigine_1_1navigation__core_1_1_navigation_state#function-getlevelradiomeasurements)**(void ) const |
 | std::vector< [XYParticle](./structnavigine_1_1navigation__core_1_1_x_y_particle) > | **[getLikelihoodMapPoints](./classnavigine_1_1navigation__core_1_1_navigation_state#function-getlikelihoodmappoints)**(void ) const |
 | std::vector< double > | **[getLikelihoodMapWeights](./classnavigine_1_1navigation__core_1_1_navigation_state#function-getlikelihoodmapweights)**(void ) const |
 
@@ -181,4 +178,4 @@ inline std::vector< double > getLikelihoodMapWeights(
 
 -------------------------------
 
-Updated on 2021-10-12 at 20:55:12 +0300
+Updated on 2021-10-13 at 17:06:56 +0300

@@ -1,4 +1,4 @@
-# /home/tchikichev/git/Indoor-Positioning-And-Navigation-Algorithms/standalone_algorithms/trilateteration/src/beacon.h
+# standalone_algorithms/trilateteration/src/beacon.h
 
 
 
@@ -27,7 +27,7 @@ static const int TRANSMITTER_POINT_UNUSED = 1;
 ```
 
 
-[beacon.h](./beacon_8h#file-beacon.h)
+beacon.h
 
 Author: Aleksei Smirnov [aleksei.smirnov@navigine.ru](mailto:aleksei.smirnov@navigine.ru) Copyright (c) 2014 Navigine. All rights reserved. 
 
@@ -37,4 +37,4 @@ Author: Aleksei Smirnov [aleksei.smirnov@navigine.ru](mailto:aleksei.smirnov@nav
 
 -------------------------------
 
-Updated on 2021-10-12 at 20:55:13 +0300
+Updated on 2021-10-13 at 17:06:56 +0300

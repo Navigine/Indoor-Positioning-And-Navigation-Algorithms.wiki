@@ -4,16 +4,13 @@
 
 
 
-
-`#include <level.h>`
-
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
 | | **[Level](./classnavigine_1_1navigation__core_1_1_level#function-level)**(const LevelId & id, const [GeoPoint](./structnavigine_1_1navigation__core_1_1_geo_point) & bindingPoint) |
-| void | **[addTransmitters](./classnavigine_1_1navigation__core_1_1_level#function-addtransmitters)**(const [XYZTransmitters](./namespacenavigine_1_1navigation__core#typedef-xyztransmitters) & transmitters) |
-| void | **[setReferencePoints](./classnavigine_1_1navigation__core_1_1_level#function-setreferencepoints)**(const [XYReferencePoints](./namespacenavigine_1_1navigation__core#typedef-xyreferencepoints) & referencePoints) |
+| void | **[addTransmitters](./classnavigine_1_1navigation__core_1_1_level#function-addtransmitters)**(const XYZTransmitters & transmitters) |
+| void | **[setReferencePoints](./classnavigine_1_1navigation__core_1_1_level#function-setreferencepoints)**(const XYReferencePoints & referencePoints) |
 | void | **[setGraph](./classnavigine_1_1navigation__core_1_1_level#function-setgraph)**(const [Graph](./classnavigine_1_1navigation__core_1_1_graph)< [XYPoint](./structnavigine_1_1navigation__core_1_1_x_y_point) > & graph) |
 | void | **[setGeometry](./classnavigine_1_1navigation__core_1_1_level#function-setgeometry)**(const [LevelGeometry](./classnavigine_1_1navigation__core_1_1_level_geometry) & levelGeometry) |
 | const LevelId & | **[id](./classnavigine_1_1navigation__core_1_1_level#function-id)**() const |
@@ -127,4 +124,4 @@ const LevelGeometry & geometry() const
 
 -------------------------------
 
-Updated on 2021-10-12 at 20:55:12 +0300
+Updated on 2021-10-13 at 17:06:55 +0300

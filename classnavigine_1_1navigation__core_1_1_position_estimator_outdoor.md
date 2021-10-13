@@ -4,15 +4,12 @@
 
 
 
-
-`#include <position_estimator_outdoor.h>`
-
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
 | | **[PositionEstimatorOutdoor](./classnavigine_1_1navigation__core_1_1_position_estimator_outdoor#function-positionestimatoroutdoor)**(const std::shared_ptr< [LevelCollector](./classnavigine_1_1navigation__core_1_1_level_collector) > & levelCollector, const [NavigationSettings](./structnavigine_1_1navigation__core_1_1_navigation_settings) & navProps) |
-| [Position](./structnavigine_1_1navigation__core_1_1_position) | **[calculatePosition](./classnavigine_1_1navigation__core_1_1_position_estimator_outdoor#function-calculateposition)**(long long ts, const [SensorMeasurement](./structnavigine_1_1navigation__core_1_1_sensor_measurement) & sensorMsr, const [NmeaMeasurement](./namespacenavigine_1_1navigation__core#using-nmeameasurement) & nmeaMsr, const bool flagIndoorPos) |
+| [Position](./structnavigine_1_1navigation__core_1_1_position) | **[calculatePosition](./classnavigine_1_1navigation__core_1_1_position_estimator_outdoor#function-calculateposition)**(long long ts, const [SensorMeasurement](./structnavigine_1_1navigation__core_1_1_sensor_measurement) & sensorMsr, const [NmeaMeasurement](./structnavigine_1_1navigation__core_1_1_measurement_data_with_time_stamp) & nmeaMsr, const bool flagIndoorPos) |
 
 ## Public Functions Documentation
 
@@ -40,4 +37,4 @@ Position calculatePosition(
 
 -------------------------------
 
-Updated on 2021-10-12 at 20:55:12 +0300
+Updated on 2021-10-13 at 17:06:56 +0300

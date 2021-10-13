@@ -11,51 +11,51 @@
 ## Detailed Description
 
 
-[barriers_geometry_builder.h](./barriers__geometry__builder_8h#file-barriers-geometry-builder.h)
+barriers_geometry_builder.h
 
 Copyright (c) 2019 Navigine.
 
-[geolevel.h](./geolevel_8h#file-geolevel.h)
+geolevel.h
 
 Copyright (c) 2019 Navigine.
 
-[graph.h](./graph_8h#file-graph.h)
+graph.h
 
 Copyright (c) 2019 Navigine.
 
-[graph_particle.h](./graph__particle_8h#file-graph-particle.h)
+graph_particle.h
 
 Copyright (c) 2017 Navigine.
 
-[level.h](./level_8h#file-level.h)
+level.h
 
 Copyright (c) 2019 Navigine.
 
-[level_collector.h](./level__collector_8h#file-level-collector.h)
+level_collector.h
 
 Copyright (c) 2019 Navigine.
 
-[location_point.h](./location__point_8h#file-location-point.h)
+location_point.h
 
 Copyright (c) 2018 Navigine.
 
-[motion_info.h](./motion__info_8h#file-motion-info.h)
+motion_info.h
 
 Copyright (c) 2017 Navigine.
 
-[navigation_state.h](./navigation__state_8h#file-navigation-state.h)
+navigation_state.h
 
 Copyright (c) 2017 Navigine.
 
-[point.h](./point_8h#file-point.h)
+point.h
 
 Copyright (c) 2017 Navigine.
 
-[radiomap.h](./radiomap_8h#file-radiomap.h)
+radiomap.h
 
 Copyright (c) 2019 Navigine.
 
-[reference_point.h](./reference__point_8h#file-reference-point.h)
+reference_point.h
 
 Copyright (c) 2017 Navigine.
 
@@ -63,63 +63,63 @@ vector3d.h
 
 Copyv2 (c) 2018 Navigine. All v2s reserved.
 
-[xy_particle.h](./xy__particle_8h#file-xy-particle.h)
+xy_particle.h
 
 Copyright (c) 2017 Navigine.
 
-[geometry.h](./geometry_8h#file-geometry.h)
+geometry.h
 
 Copyright (c) 2018 Navigine.
 
-[knn_utils.h](./knn__utils_8h#file-knn-utils.h)
+knn_utils.h
 
 Copyright (c) 2018 Navigine.
 
-[barometer.h](./barometer_8h#file-barometer.h)
+barometer.h
 
 Copyright (c) 2018 Navigine.
 
-[level_estimator.h](./level__estimator_8h#file-level-estimator.h)
+level_estimator.h
 
 Copyright (c) 2017 Navigine.
 
-[level_estimator_radiomap.h](./level__estimator__radiomap_8h#file-level-estimator-radiomap.h)
+level_estimator_radiomap.h
 
 Copyright (c) 2017 Navigine.
 
-[level_estimator_transmitters.h](./level__estimator__transmitters_8h#file-level-estimator-transmitters.h)
+level_estimator_transmitters.h
 
 Copyright (c) 2019 Navigine.
 
-[level_history.h](./level__history_8h#file-level-history.h)
+level_history.h
 
 Copyright (c) 2017 Navigine.
 
-[navigation_error_codes.h](./navigation__error__codes_8h#file-navigation-error-codes.h)
+navigation_error_codes.h
 
 Copyright (c) 2017 Navigine.
 
-[position.h](./position_8h#file-position.h)
+position.h
 
 Copyright (c) 2018 Navigine.
 
-[position_estimator_knn.h](./position__estimator__knn_8h#file-position-estimator-knn.h)
+position_estimator_knn.h
 
 Copyright (c) 2018 Navigine.
 
-[position_estimator_outdoor.h](./position__estimator__outdoor_8h#file-position-estimator-outdoor.h)
+position_estimator_outdoor.h
 
 Copyright (c) 2018 Navigine.
 
-[position_estimator_zone.h](./position__estimator__zone_8h#file-position-estimator-zone.h)
+position_estimator_zone.h
 
 Copyright (c) 2017 Navigine.
 
-[navigation_time_smoother.h](./navigation__time__smoother_8h#file-navigation-time-smoother.h)
+navigation_time_smoother.h
 
 Copyright (c) 2018 Navigine.
 
-[polynomial_fit.h](./polynomial__fit_8h#file-polynomial-fit.h)
+polynomial_fit.h
 
 Copyright (c) 2018 Navigine.
 
@@ -146,4 +146,4 @@ Copyright (c) 2018 Navigine.
 
 -------------------------------
 
-Updated on 2021-10-12 at 20:55:12 +0300
+Updated on 2021-10-13 at 17:06:55 +0300

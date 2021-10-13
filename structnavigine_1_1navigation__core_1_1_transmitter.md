@@ -4,9 +4,6 @@
 
  [More...](#detailed-description)
 
-
-`#include <transmitter.h>`
-
 ## Public Types
 
 |                | Name           |
@@ -18,7 +15,7 @@
 |                | Name           |
 | -------------- | -------------- |
 | | **[Transmitter](./structnavigine_1_1navigation__core_1_1_transmitter#function-transmitter)**() =default |
-| | **[Transmitter](./structnavigine_1_1navigation__core_1_1_transmitter#function-transmitter)**(TransmitterId _id, [Point](./namespacenavigine_1_1navigation__core#using-point) _p, [PathlossModel](./structnavigine_1_1navigation__core_1_1_pathloss_model) _model, [TransmitterType](./namespacenavigine_1_1navigation__core#enum-transmittertype) _type) |
+| | **[Transmitter](./structnavigine_1_1navigation__core_1_1_transmitter#function-transmitter)**(TransmitterId _id, Point _p, [PathlossModel](./structnavigine_1_1navigation__core_1_1_pathloss_model) _model, TransmitterType _type) |
 | bool | **[operator==](./structnavigine_1_1navigation__core_1_1_transmitter#function-operator==)**(const [Transmitter](./structnavigine_1_1navigation__core_1_1_transmitter) & tx) const |
 | bool | **[operator<](./structnavigine_1_1navigation__core_1_1_transmitter#function-operator<)**(const [Transmitter](./structnavigine_1_1navigation__core_1_1_transmitter) & tx) const |
 | bool | **[operator<](./structnavigine_1_1navigation__core_1_1_transmitter#function-operator<)**(const [Transmitter](./structnavigine_1_1navigation__core_1_1_transmitter) & tx) const |
@@ -28,13 +25,13 @@
 |                | Name           |
 | -------------- | -------------- |
 | TransmitterId | **[id](./structnavigine_1_1navigation__core_1_1_transmitter#variable-id)**  |
-| [Point](./namespacenavigine_1_1navigation__core#using-point) | **[point](./structnavigine_1_1navigation__core_1_1_transmitter#variable-point)**  |
+| Point | **[point](./structnavigine_1_1navigation__core_1_1_transmitter#variable-point)**  |
 | [PathlossModel](./structnavigine_1_1navigation__core_1_1_pathloss_model) | **[pathlossModel](./structnavigine_1_1navigation__core_1_1_transmitter#variable-pathlossmodel)**  |
-| [TransmitterType](./namespacenavigine_1_1navigation__core#enum-transmittertype) | **[type](./structnavigine_1_1navigation__core_1_1_transmitter#variable-type)**  |
+| TransmitterType | **[type](./structnavigine_1_1navigation__core_1_1_transmitter#variable-type)**  |
 | std::string | **[id](./structnavigine_1_1navigation__core_1_1_transmitter#variable-id)**  |
 | double | **[x](./structnavigine_1_1navigation__core_1_1_transmitter#variable-x)**  |
 | double | **[y](./structnavigine_1_1navigation__core_1_1_transmitter#variable-y)**  |
-| [Type](./structnavigine_1_1navigation__core_1_1_transmitter#enum-type) | **[type](./structnavigine_1_1navigation__core_1_1_transmitter#variable-type)**  |
+| Type | **[type](./structnavigine_1_1navigation__core_1_1_transmitter#variable-type)**  |
 
 ## Detailed Description
 
@@ -163,4 +160,4 @@ Type type;
 
 -------------------------------
 
-Updated on 2021-10-12 at 20:55:12 +0300
+Updated on 2021-10-13 at 17:06:56 +0300

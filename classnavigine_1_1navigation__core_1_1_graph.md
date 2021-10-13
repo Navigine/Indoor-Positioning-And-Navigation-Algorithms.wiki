@@ -4,9 +4,6 @@
 
  [More...](#detailed-description)
 
-
-`#include <graph.h>`
-
 ## Public Classes
 
 |                | Name           |
@@ -28,11 +25,11 @@
 | bool | **[hasVertex](./classnavigine_1_1navigation__core_1_1_graph#function-hasvertex)**(int id) const |
 | const [Vertex](./structnavigine_1_1navigation__core_1_1_graph_1_1_vertex) & | **[vertex](./classnavigine_1_1navigation__core_1_1_graph#function-vertex)**(int id) const |
 | const [Vertex](./structnavigine_1_1navigation__core_1_1_graph_1_1_vertex) | **[getVertex](./classnavigine_1_1navigation__core_1_1_graph#function-getvertex)**(int id) const |
-| const [VertexIterator](./classnavigine_1_1navigation__core_1_1_graph#typedef-vertexiterator) | **[vertexBegin](./classnavigine_1_1navigation__core_1_1_graph#function-vertexbegin)**() const |
-| const [VertexIterator](./classnavigine_1_1navigation__core_1_1_graph#typedef-vertexiterator) | **[vertexEnd](./classnavigine_1_1navigation__core_1_1_graph#function-vertexend)**() const |
-| const [EdgeIterator](./classnavigine_1_1navigation__core_1_1_graph#typedef-edgeiterator) | **[edgesBegin](./classnavigine_1_1navigation__core_1_1_graph#function-edgesbegin)**() const |
-| const [EdgeIterator](./classnavigine_1_1navigation__core_1_1_graph#typedef-edgeiterator) | **[edgesEnd](./classnavigine_1_1navigation__core_1_1_graph#function-edgesend)**() const |
-| [Vertex](./structnavigine_1_1navigation__core_1_1_graph_1_1_vertex) | **[addVertex](./classnavigine_1_1navigation__core_1_1_graph#function-addvertex)**(const [Point](./namespacenavigine_1_1navigation__core#using-point) & p) |
+| const VertexIterator | **[vertexBegin](./classnavigine_1_1navigation__core_1_1_graph#function-vertexbegin)**() const |
+| const VertexIterator | **[vertexEnd](./classnavigine_1_1navigation__core_1_1_graph#function-vertexend)**() const |
+| const EdgeIterator | **[edgesBegin](./classnavigine_1_1navigation__core_1_1_graph#function-edgesbegin)**() const |
+| const EdgeIterator | **[edgesEnd](./classnavigine_1_1navigation__core_1_1_graph#function-edgesend)**() const |
+| [Vertex](./structnavigine_1_1navigation__core_1_1_graph_1_1_vertex) | **[addVertex](./classnavigine_1_1navigation__core_1_1_graph#function-addvertex)**(const Point & p) |
 | void | **[addEdge](./classnavigine_1_1navigation__core_1_1_graph#function-addedge)**(int v1, int v2) |
 
 ## Detailed Description
@@ -47,14 +44,14 @@ class navigine::navigation_core::Graph;
 ### typedef VertexIterator
 
 ```cpp
-typedef std::vector<Vertex>::const_iterator navigine::navigation_core::Graph< Point >::VertexIterator;
+typedef std::vector<Vertex>::const_iterator VertexIterator;
 ```
 
 
 ### typedef EdgeIterator
 
 ```cpp
-typedef std::set<std::pair<int,int>>::const_iterator navigine::navigation_core::Graph< Point >::EdgeIterator;
+typedef std::set<std::pair<int,int>>::const_iterator EdgeIterator;
 ```
 
 
@@ -143,4 +140,4 @@ inline void addEdge(
 
 -------------------------------
 
-Updated on 2021-10-12 at 20:55:12 +0300
+Updated on 2021-10-13 at 17:06:55 +0300

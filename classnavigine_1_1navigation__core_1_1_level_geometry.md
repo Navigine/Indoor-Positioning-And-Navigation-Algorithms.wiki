@@ -4,18 +4,15 @@
 
 
 
-
-`#include <level_geometry.h>`
-
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
 | | **[LevelGeometry](./classnavigine_1_1navigation__core_1_1_level_geometry#function-levelgeometry)**() |
-| | **[LevelGeometry](./classnavigine_1_1navigation__core_1_1_level_geometry#function-levelgeometry)**(const [Multipolygon](./namespacenavigine_1_1navigation__core#using-multipolygon) & allowedArea, const [Box](./namespacenavigine_1_1navigation__core#using-box) & box) |
-| bool | **[isPathTouchesBarriers](./classnavigine_1_1navigation__core_1_1_level_geometry#function-ispathtouchesbarriers)**(const [Linestring](./namespacenavigine_1_1navigation__core#using-linestring) & path) const |
-| const [Multipolygon](./namespacenavigine_1_1navigation__core#using-multipolygon) & | **[allowedArea](./classnavigine_1_1navigation__core_1_1_level_geometry#function-allowedarea)**() const |
-| const [Box](./namespacenavigine_1_1navigation__core#using-box) & | **[boundingBox](./classnavigine_1_1navigation__core_1_1_level_geometry#function-boundingbox)**() const |
+| | **[LevelGeometry](./classnavigine_1_1navigation__core_1_1_level_geometry#function-levelgeometry)**(const Multipolygon & allowedArea, const Box & box) |
+| bool | **[isPathTouchesBarriers](./classnavigine_1_1navigation__core_1_1_level_geometry#function-ispathtouchesbarriers)**(const Linestring & path) const |
+| const Multipolygon & | **[allowedArea](./classnavigine_1_1navigation__core_1_1_level_geometry#function-allowedarea)**() const |
+| const Box & | **[boundingBox](./classnavigine_1_1navigation__core_1_1_level_geometry#function-boundingbox)**() const |
 
 ## Public Functions Documentation
 
@@ -61,4 +58,4 @@ const Box & boundingBox() const
 
 -------------------------------
 
-Updated on 2021-10-12 at 20:55:12 +0300
+Updated on 2021-10-13 at 17:06:55 +0300

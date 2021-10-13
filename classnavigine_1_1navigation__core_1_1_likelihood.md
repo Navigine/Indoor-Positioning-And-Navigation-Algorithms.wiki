@@ -4,24 +4,21 @@
 
 
 
-
-`#include <likelihood.h>`
-
-Inherited by [navigine::navigation_core::LikelihoodRadiomap](./classnavigine_1_1navigation__core_1_1_likelihood_radiomap)
+Inherited by [LikelihoodRadiomap](./classnavigine_1_1navigation__core_1_1_likelihood_radiomap)
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
 | virtual | **[~Likelihood](./classnavigine_1_1navigation__core_1_1_likelihood#function-~likelihood)**() |
-| virtual std::vector< double > | **[calculateWeights](./classnavigine_1_1navigation__core_1_1_likelihood#function-calculateweights)**(const [Level](./classnavigine_1_1navigation__core_1_1_level) & levelCollector, const [RadioMeasurementsData](./namespacenavigine_1_1navigation__core#using-radiomeasurementsdata) & msr, const std::vector< [XYParticle](./structnavigine_1_1navigation__core_1_1_x_y_particle) > & particles) =0 |
-| virtual void | **[doPreliminaryCalculations](./classnavigine_1_1navigation__core_1_1_likelihood#function-dopreliminarycalculations)**(const [Level](./classnavigine_1_1navigation__core_1_1_level) & level, const [RadioMeasurementsData](./namespacenavigine_1_1navigation__core#using-radiomeasurementsdata) & radioMsr) =0 |
-| virtual double | **[getWeight](./classnavigine_1_1navigation__core_1_1_likelihood#function-getweight)**(const [Level](./classnavigine_1_1navigation__core_1_1_level) & level, const [RadioMeasurementsData](./namespacenavigine_1_1navigation__core#using-radiomeasurementsdata) & radioMsr, double x, double y) const =0 |
-| virtual bool | **[hasSufficientMeasurementsForUpdate](./classnavigine_1_1navigation__core_1_1_likelihood#function-hassufficientmeasurementsforupdate)**(const [Level](./classnavigine_1_1navigation__core_1_1_level) & level, const [RadioMeasurementsData](./namespacenavigine_1_1navigation__core#using-radiomeasurementsdata) & radioMsr) const =0 |
-| virtual bool | **[hasSufficientMeasurementsForMutation](./classnavigine_1_1navigation__core_1_1_likelihood#function-hassufficientmeasurementsformutation)**(const [Level](./classnavigine_1_1navigation__core_1_1_level) & level, const [RadioMeasurementsData](./namespacenavigine_1_1navigation__core#using-radiomeasurementsdata) & radioMsr) const =0 |
-| virtual std::vector< [XYPoint](./structnavigine_1_1navigation__core_1_1_x_y_point) > | **[calculateSamplingCenters](./classnavigine_1_1navigation__core_1_1_likelihood#function-calculatesamplingcenters)**(const [Level](./classnavigine_1_1navigation__core_1_1_level) & level, const [RadioMeasurementsData](./namespacenavigine_1_1navigation__core#using-radiomeasurementsdata) & radioMsr) =0 |
-| virtual [MeasurementLikelihoodModel](./namespacenavigine_1_1navigation__core#enum-measurementlikelihoodmodel) | **[getLikelihoodModel](./classnavigine_1_1navigation__core_1_1_likelihood#function-getlikelihoodmodel)**(void ) =0 |
-| virtual [RadioMeasurementsData](./namespacenavigine_1_1navigation__core#using-radiomeasurementsdata) | **[getOnlyCorrectlyIntersectedMeasurements](./classnavigine_1_1navigation__core_1_1_likelihood#function-getonlycorrectlyintersectedmeasurements)**(const [Level](./classnavigine_1_1navigation__core_1_1_level) & level, const [RadioMeasurementsData](./namespacenavigine_1_1navigation__core#using-radiomeasurementsdata) & radioMsr) const =0 |
+| virtual std::vector< double > | **[calculateWeights](./classnavigine_1_1navigation__core_1_1_likelihood#function-calculateweights)**(const [Level](./classnavigine_1_1navigation__core_1_1_level) & levelCollector, const RadioMeasurementsData & msr, const std::vector< [XYParticle](./structnavigine_1_1navigation__core_1_1_x_y_particle) > & particles) =0 |
+| virtual void | **[doPreliminaryCalculations](./classnavigine_1_1navigation__core_1_1_likelihood#function-dopreliminarycalculations)**(const [Level](./classnavigine_1_1navigation__core_1_1_level) & level, const RadioMeasurementsData & radioMsr) =0 |
+| virtual double | **[getWeight](./classnavigine_1_1navigation__core_1_1_likelihood#function-getweight)**(const [Level](./classnavigine_1_1navigation__core_1_1_level) & level, const RadioMeasurementsData & radioMsr, double x, double y) const =0 |
+| virtual bool | **[hasSufficientMeasurementsForUpdate](./classnavigine_1_1navigation__core_1_1_likelihood#function-hassufficientmeasurementsforupdate)**(const [Level](./classnavigine_1_1navigation__core_1_1_level) & level, const RadioMeasurementsData & radioMsr) const =0 |
+| virtual bool | **[hasSufficientMeasurementsForMutation](./classnavigine_1_1navigation__core_1_1_likelihood#function-hassufficientmeasurementsformutation)**(const [Level](./classnavigine_1_1navigation__core_1_1_level) & level, const RadioMeasurementsData & radioMsr) const =0 |
+| virtual std::vector< [XYPoint](./structnavigine_1_1navigation__core_1_1_x_y_point) > | **[calculateSamplingCenters](./classnavigine_1_1navigation__core_1_1_likelihood#function-calculatesamplingcenters)**(const [Level](./classnavigine_1_1navigation__core_1_1_level) & level, const RadioMeasurementsData & radioMsr) =0 |
+| virtual MeasurementLikelihoodModel | **[getLikelihoodModel](./classnavigine_1_1navigation__core_1_1_likelihood#function-getlikelihoodmodel)**(void ) =0 |
+| virtual RadioMeasurementsData | **[getOnlyCorrectlyIntersectedMeasurements](./classnavigine_1_1navigation__core_1_1_likelihood#function-getonlycorrectlyintersectedmeasurements)**(const [Level](./classnavigine_1_1navigation__core_1_1_level) & level, const RadioMeasurementsData & radioMsr) const =0 |
 
 ## Public Functions Documentation
 
@@ -149,4 +146,4 @@ virtual RadioMeasurementsData getOnlyCorrectlyIntersectedMeasurements(
 
 -------------------------------
 
-Updated on 2021-10-12 at 20:55:12 +0300
+Updated on 2021-10-13 at 17:06:55 +0300

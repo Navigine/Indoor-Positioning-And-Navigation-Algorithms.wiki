@@ -4,17 +4,14 @@
 
 
 
-
-`#include <position_estimator_zone.h>`
-
-Inherits from [navigine::navigation_core::PositionEstimator](./classnavigine_1_1navigation__core_1_1_position_estimator)
+Inherits from [PositionEstimator](./classnavigine_1_1navigation__core_1_1_position_estimator)
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
 | | **[PositionEstimatorZone](./classnavigine_1_1navigation__core_1_1_position_estimator_zone#function-positionestimatorzone)**(const std::shared_ptr< [LevelCollector](./classnavigine_1_1navigation__core_1_1_level_collector) > & levelCollector, const [NavigationSettings](./structnavigine_1_1navigation__core_1_1_navigation_settings) & navProps) |
-| virtual [Position](./structnavigine_1_1navigation__core_1_1_position) | **[calculatePosition](./classnavigine_1_1navigation__core_1_1_position_estimator_zone#function-calculateposition)**(const [Level](./classnavigine_1_1navigation__core_1_1_level) & level, long long ts, const [RadioMeasurementsData](./namespacenavigine_1_1navigation__core#using-radiomeasurementsdata) & radioMsr, const [MotionInfo](./structnavigine_1_1navigation__core_1_1_motion_info) & motionInfo, [NavigationStatus](./namespacenavigine_1_1navigation__core#enum-navigationstatus) & retStatus) override |
+| virtual [Position](./structnavigine_1_1navigation__core_1_1_position) | **[calculatePosition](./classnavigine_1_1navigation__core_1_1_position_estimator_zone#function-calculateposition)**(const [Level](./classnavigine_1_1navigation__core_1_1_level) & level, long long ts, const RadioMeasurementsData & radioMsr, const [MotionInfo](./structnavigine_1_1navigation__core_1_1_motion_info) & motionInfo, NavigationStatus & retStatus) override |
 | virtual void | **[reInit](./classnavigine_1_1navigation__core_1_1_position_estimator_zone#function-reinit)**() |
 | [NavigationState](./classnavigine_1_1navigation__core_1_1_navigation_state) | **[getParticleFilterState](./classnavigine_1_1navigation__core_1_1_position_estimator_zone#function-getparticlefilterstate)**() const |
 
@@ -28,7 +25,7 @@ Inherits from [navigine::navigation_core::PositionEstimator](./classnavigine_1_1
 
 ## Additional inherited members
 
-**Public Functions inherited from [navigine::navigation_core::PositionEstimator](./classnavigine_1_1navigation__core_1_1_position_estimator)**
+**Public Functions inherited from [PositionEstimator](./classnavigine_1_1navigation__core_1_1_position_estimator)**
 
 |                | Name           |
 | -------------- | -------------- |
@@ -103,4 +100,4 @@ NavigationState mParticleFilterState;
 
 -------------------------------
 
-Updated on 2021-10-12 at 20:55:12 +0300
+Updated on 2021-10-13 at 17:06:56 +0300

@@ -1,4 +1,4 @@
-# /home/tchikichev/git/Indoor-Positioning-And-Navigation-Algorithms/include/navigine/navigation-core/navigation_input.h
+# include/navigine/navigation-core/navigation_input.h
 
 
 
@@ -36,7 +36,7 @@
 ```
 
 
-[navigation_input.h](./navigation__input_8h#file-navigation-input.h)
+navigation_input.h
 
 Copyright (c) 2018 Navigine. 
 
@@ -45,4 +45,4 @@ Copyright (c) 2018 Navigine.
 
 -------------------------------
 
-Updated on 2021-10-12 at 20:55:12 +0300
+Updated on 2021-10-13 at 17:06:56 +0300

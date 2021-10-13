@@ -4,16 +4,13 @@
 
 
 
-
-`#include <measurement_preprocessor.h>`
-
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
 | | **[RadioMeasurementBuffer](./classnavigine_1_1navigation__core_1_1_radio_measurement_buffer#function-radiomeasurementbuffer)**(const [RadioMeasurementBuffer](./classnavigine_1_1navigation__core_1_1_radio_measurement_buffer) & ) =default |
 | | **[RadioMeasurementBuffer](./classnavigine_1_1navigation__core_1_1_radio_measurement_buffer#function-radiomeasurementbuffer)**(long long radioKeepPeriodMs, long long sigWindowShiftMs, long long stopDetectionTime, double rssiBias, bool useStops) |
-| [RadioMeasurementsData](./namespacenavigine_1_1navigation__core#using-radiomeasurementsdata) | **[extractMeasurements](./classnavigine_1_1navigation__core_1_1_radio_measurement_buffer#function-extractmeasurements)**(long long lastStepTime) |
+| RadioMeasurementsData | **[extractMeasurements](./classnavigine_1_1navigation__core_1_1_radio_measurement_buffer#function-extractmeasurements)**(long long lastStepTime) |
 | void | **[addMeasurement](./classnavigine_1_1navigation__core_1_1_radio_measurement_buffer#function-addmeasurement)**(const [RadioMeasurement](./structnavigine_1_1navigation__core_1_1_radio_measurement) & msr) |
 | | **[RadioMeasurementBuffer](./classnavigine_1_1navigation__core_1_1_radio_measurement_buffer#function-radiomeasurementbuffer)**() =default |
 | | **[RadioMeasurementBuffer](./classnavigine_1_1navigation__core_1_1_radio_measurement_buffer#function-radiomeasurementbuffer)**(long long sigWindowShiftMs, long long radioKeepPeriodMs) |
@@ -98,4 +95,4 @@ void addMeasurements(
 
 -------------------------------
 
-Updated on 2021-10-12 at 20:55:12 +0300
+Updated on 2021-10-13 at 17:06:56 +0300

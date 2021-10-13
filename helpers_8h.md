@@ -1,4 +1,4 @@
-# /home/tchikichev/git/Indoor-Positioning-And-Navigation-Algorithms/tools/verification/helpers.h
+# tools/verification/helpers.h
 
 
 
@@ -13,8 +13,8 @@
 |                | Name           |
 | -------------- | -------------- |
 | template <typename Map1 ,typename Map2 \> <br>bool | **[haveEqualKeys](./helpers_8h#function-haveequalkeys)**(const Map1 & lhs, const Map2 & rhs) |
-| std::vector< [navigine::navigation_core::Measurement](./namespacenavigine_1_1navigation__core#using-measurement) > | **[GetNavMessages](./helpers_8h#function-getnavmessages)**(const std::string & jsonFile) |
-| [navigine::navigation_core::GeoLevels](./namespacenavigine_1_1navigation__core#typedef-geolevels) | **[ParseGeojson](./helpers_8h#function-parsegeojson)**(const std::string & jsonFile, int & errorCode) |
+| std::vector< [navigine::navigation_core::Measurement](./structnavigine_1_1navigation__core_1_1_measurement_data_with_time_stamp) > | **[GetNavMessages](./helpers_8h#function-getnavmessages)**(const std::string & jsonFile) |
+| navigine::navigation_core::GeoLevels | **[ParseGeojson](./helpers_8h#function-parsegeojson)**(const std::string & jsonFile, int & errorCode) |
 | [navigine::navigation_core::NavigationSettings](./structnavigine_1_1navigation__core_1_1_navigation_settings) | **[CreateSettingsFromJson](./helpers_8h#function-createsettingsfromjson)**(const std::string & jsonFile, int & errorCode) |
 
 
@@ -67,4 +67,4 @@ navigine::navigation_core::NavigationSettings CreateSettingsFromJson(
 
 -------------------------------
 
-Updated on 2021-10-12 at 20:55:13 +0300
+Updated on 2021-10-13 at 17:06:56 +0300

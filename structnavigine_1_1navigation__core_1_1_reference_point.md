@@ -4,21 +4,18 @@
 
  [More...](#detailed-description)
 
-
-`#include <reference_point.h>`
-
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[ReferencePoint](./structnavigine_1_1navigation__core_1_1_reference_point#function-referencepoint)**(ReferencePointId _id, [Point](./namespacenavigine_1_1navigation__core#using-point) _point, const std::map< TransmitterId, [SignalStatistics](./structnavigine_1_1navigation__core_1_1_signal_statistics) > & _fingerprints) |
+| | **[ReferencePoint](./structnavigine_1_1navigation__core_1_1_reference_point#function-referencepoint)**(ReferencePointId _id, Point _point, const std::map< TransmitterId, [SignalStatistics](./structnavigine_1_1navigation__core_1_1_signal_statistics) > & _fingerprints) |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
 | ReferencePointId | **[id](./structnavigine_1_1navigation__core_1_1_reference_point#variable-id)**  |
-| [Point](./namespacenavigine_1_1navigation__core#using-point) | **[point](./structnavigine_1_1navigation__core_1_1_reference_point#variable-point)**  |
+| Point | **[point](./structnavigine_1_1navigation__core_1_1_reference_point#variable-point)**  |
 | std::map< TransmitterId, [SignalStatistics](./structnavigine_1_1navigation__core_1_1_signal_statistics) > | **[fingerprints](./structnavigine_1_1navigation__core_1_1_reference_point#variable-fingerprints)**  |
 
 ## Detailed Description
@@ -66,4 +63,4 @@ std::map< TransmitterId, SignalStatistics > fingerprints;
 
 -------------------------------
 
-Updated on 2021-10-12 at 20:55:12 +0300
+Updated on 2021-10-13 at 17:06:56 +0300

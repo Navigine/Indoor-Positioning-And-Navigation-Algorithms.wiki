@@ -88,21 +88,21 @@
 | enum class| **[TransmitterType](./namespacenavigine_1_1navigation__core#enum-transmittertype)** { WIFI, BEACON, BLUETOOTH, UNKNOWN, EDDYSTONE, LOCATOR} |
 | enum class| **[MeasurementLikelihoodModel](./namespacenavigine_1_1navigation__core#enum-measurementlikelihoodmodel)** { DISTANCE_V1, DISTANCE_V2, RSSI, RADIOMAP} |
 | using boost::geometry::model::d2::point_xy< double > | **[Point](./namespacenavigine_1_1navigation__core#using-point)**  |
-| using boost::geometry::model::box< [Point](./namespacenavigine_1_1navigation__core#using-point) > | **[Box](./namespacenavigine_1_1navigation__core#using-box)**  |
-| using boost::geometry::model::ring< [Point](./namespacenavigine_1_1navigation__core#using-point) > | **[Ring](./namespacenavigine_1_1navigation__core#using-ring)**  |
-| using boost::geometry::model::polygon< [Point](./namespacenavigine_1_1navigation__core#using-point) > | **[Polygon](./namespacenavigine_1_1navigation__core#using-polygon)**  |
-| using boost::geometry::model::multi_polygon< [Polygon](./namespacenavigine_1_1navigation__core#using-polygon) > | **[Multipolygon](./namespacenavigine_1_1navigation__core#using-multipolygon)**  |
-| using boost::geometry::model::linestring< [Point](./namespacenavigine_1_1navigation__core#using-point) > | **[Linestring](./namespacenavigine_1_1navigation__core#using-linestring)**  |
-| using boost::geometry::model::multi_linestring< [Linestring](./namespacenavigine_1_1navigation__core#using-linestring) > | **[Multilinestring](./namespacenavigine_1_1navigation__core#using-multilinestring)**  |
-| using std::pair< [Box](./namespacenavigine_1_1navigation__core#using-box), std::size_t > | **[BoxIdx](./namespacenavigine_1_1navigation__core#using-boxidx)**  |
-| using boost::geometry::index::rtree< [BoxIdx](./namespacenavigine_1_1navigation__core#using-boxidx), boost::geometry::index::rstar< 16, 4 > > | **[RTree](./namespacenavigine_1_1navigation__core#using-rtree)**  |
+| using boost::geometry::model::box< Point > | **[Box](./namespacenavigine_1_1navigation__core#using-box)**  |
+| using boost::geometry::model::ring< Point > | **[Ring](./namespacenavigine_1_1navigation__core#using-ring)**  |
+| using boost::geometry::model::polygon< Point > | **[Polygon](./namespacenavigine_1_1navigation__core#using-polygon)**  |
+| using boost::geometry::model::multi_polygon< Polygon > | **[Multipolygon](./namespacenavigine_1_1navigation__core#using-multipolygon)**  |
+| using boost::geometry::model::linestring< Point > | **[Linestring](./namespacenavigine_1_1navigation__core#using-linestring)**  |
+| using boost::geometry::model::multi_linestring< Linestring > | **[Multilinestring](./namespacenavigine_1_1navigation__core#using-multilinestring)**  |
+| using std::pair< Box, std::size_t > | **[BoxIdx](./namespacenavigine_1_1navigation__core#using-boxidx)**  |
+| using boost::geometry::index::rtree< BoxIdx, boost::geometry::index::rstar< 16, 4 > > | **[RTree](./namespacenavigine_1_1navigation__core#using-rtree)**  |
 | typedef std::vector< std::shared_ptr< [GeoLevel](./structnavigine_1_1navigation__core_1_1_geo_level) > > | **[GeoLevels](./namespacenavigine_1_1navigation__core#typedef-geolevels)**  |
 | typedef std::vector< std::unique_ptr< [Level](./classnavigine_1_1navigation__core_1_1_level) > >::const_iterator | **[LevelIterator](./namespacenavigine_1_1navigation__core#typedef-leveliterator)**  |
 | typedef std::vector< std::unique_ptr< [Level](./classnavigine_1_1navigation__core_1_1_level) > > | **[Levels](./namespacenavigine_1_1navigation__core#typedef-levels)**  |
 | typedef std::vector< [LocationPoint](./structnavigine_1_1navigation__core_1_1_location_point) > | **[PolyLine](./namespacenavigine_1_1navigation__core#typedef-polyline)**  |
 | using std::vector< [RadioMeasurementData](./structnavigine_1_1navigation__core_1_1_radio_measurement_data) > | **[RadioMeasurementsData](./namespacenavigine_1_1navigation__core#using-radiomeasurementsdata)**  |
 | using boost::variant< [RadioMeasurementData](./structnavigine_1_1navigation__core_1_1_radio_measurement_data), [SensorMeasurementData](./structnavigine_1_1navigation__core_1_1_sensor_measurement_data), [NmeaMeasurementData](./structnavigine_1_1navigation__core_1_1_nmea_measurement_data) > | **[MeasurementData](./namespacenavigine_1_1navigation__core#using-measurementdata)**  |
-| using [MeasurementDataWithTimeStamp](./structnavigine_1_1navigation__core_1_1_measurement_data_with_time_stamp)< [MeasurementData](./namespacenavigine_1_1navigation__core#using-measurementdata) > | **[Measurement](./namespacenavigine_1_1navigation__core#using-measurement)**  |
+| using [MeasurementDataWithTimeStamp](./structnavigine_1_1navigation__core_1_1_measurement_data_with_time_stamp)< MeasurementData > | **[Measurement](./namespacenavigine_1_1navigation__core#using-measurement)**  |
 | typedef std::vector< [ReferencePoint](./structnavigine_1_1navigation__core_1_1_reference_point)< [XYPoint](./structnavigine_1_1navigation__core_1_1_x_y_point) > > | **[XYReferencePoints](./namespacenavigine_1_1navigation__core#typedef-xyreferencepoints)**  |
 | typedef std::vector< [ReferencePoint](./structnavigine_1_1navigation__core_1_1_reference_point)< [GeoPoint](./structnavigine_1_1navigation__core_1_1_geo_point) > > | **[GeoReferencePoints](./namespacenavigine_1_1navigation__core#typedef-georeferencepoints)**  |
 | typedef std::vector< [Transmitter](./structnavigine_1_1navigation__core_1_1_transmitter)< [XYZPoint](./structnavigine_1_1navigation__core_1_1_x_y_z_point) > > | **[XYZTransmitters](./namespacenavigine_1_1navigation__core#typedef-xyztransmitters)**  |
@@ -117,9 +117,9 @@
 
 |                | Name           |
 | -------------- | -------------- |
-| [LevelGeometry](./classnavigine_1_1navigation__core_1_1_level_geometry) | **[getGeometry](./namespacenavigine_1_1navigation__core#function-getgeometry)**(const std::list< [Polygon](./namespacenavigine_1_1navigation__core#using-polygon) > & allowedArea) |
-| std::pair< double, double > | **[getWidthHeightPair](./namespacenavigine_1_1navigation__core#function-getwidthheightpair)**(const [Box](./namespacenavigine_1_1navigation__core#using-box) & box) |
-| [RadioMeasurementsData](./namespacenavigine_1_1navigation__core#using-radiomeasurementsdata) | **[getLevelRadioMeasurements](./namespacenavigine_1_1navigation__core#function-getlevelradiomeasurements)**(const [Level](./classnavigine_1_1navigation__core_1_1_level) & level, const [RadioMeasurementsData](./namespacenavigine_1_1navigation__core#using-radiomeasurementsdata) & radioMsr) |
+| [LevelGeometry](./classnavigine_1_1navigation__core_1_1_level_geometry) | **[getGeometry](./namespacenavigine_1_1navigation__core#function-getgeometry)**(const std::list< Polygon > & allowedArea) |
+| std::pair< double, double > | **[getWidthHeightPair](./namespacenavigine_1_1navigation__core#function-getwidthheightpair)**(const Box & box) |
+| RadioMeasurementsData | **[getLevelRadioMeasurements](./namespacenavigine_1_1navigation__core#function-getlevelradiomeasurements)**(const [Level](./classnavigine_1_1navigation__core_1_1_level) & level, const RadioMeasurementsData & radioMsr) |
 | std::shared_ptr< [LevelCollector](./classnavigine_1_1navigation__core_1_1_level_collector) > | **[createLevelCollector](./namespacenavigine_1_1navigation__core#function-createlevelcollector)**() |
 | int | **[GetLocalTime](./namespacenavigine_1_1navigation__core#function-getlocaltime)**(int unixTime, int * year, int * month, int * day, int * hour, int * minute, int * second) |
 | long long | **[GetCurrentTimeMillis](./namespacenavigine_1_1navigation__core#function-getcurrenttimemillis)**() |
@@ -148,14 +148,14 @@
 | std::map< LevelId, std::vector< [RefPointsTriangle](./structnavigine_1_1navigation__core_1_1_ref_points_triangle) > > | **[triangulate](./namespacenavigine_1_1navigation__core#function-triangulate)**(const std::shared_ptr< [LevelCollector](./classnavigine_1_1navigation__core_1_1_level_collector) > & levelCollector)<br>triangulate my paprams lzvnejvljbled  |
 | std::map< LevelId, std::multimap< TransmitterId, std::pair< ReferencePointId, [SignalStatistics](./structnavigine_1_1navigation__core_1_1_signal_statistics) > > > | **[getLevelsRadiomaps](./namespacenavigine_1_1navigation__core#function-getlevelsradiomaps)**(const std::shared_ptr< [LevelCollector](./classnavigine_1_1navigation__core_1_1_level_collector) > & levelCollector) |
 | std::map< LevelId, std::set< TransmitterId > > | **[getLevelReferenceTransmittersMap](./namespacenavigine_1_1navigation__core#function-getlevelreferencetransmittersmap)**(const std::shared_ptr< [LevelCollector](./classnavigine_1_1navigation__core_1_1_level_collector) > & levelCollector) |
-| std::map< ReferencePointId, double > | **[calcRpWeightsKnn](./namespacenavigine_1_1navigation__core#function-calcrpweightsknn)**(const std::multimap< TransmitterId, std::pair< ReferencePointId, [SignalStatistics](./structnavigine_1_1navigation__core_1_1_signal_statistics) > > & radiomap, const [RadioMeasurementsData](./namespacenavigine_1_1navigation__core#using-radiomeasurementsdata) & msr, bool useDiffMode =true) |
+| std::map< ReferencePointId, double > | **[calcRpWeightsKnn](./namespacenavigine_1_1navigation__core#function-calcrpweightsknn)**(const std::multimap< TransmitterId, std::pair< ReferencePointId, [SignalStatistics](./structnavigine_1_1navigation__core_1_1_signal_statistics) > > & radiomap, const RadioMeasurementsData & msr, bool useDiffMode =true) |
 | [XYPoint](./structnavigine_1_1navigation__core_1_1_x_y_point) | **[calcPositionInTriangle](./namespacenavigine_1_1navigation__core#function-calcpositionintriangle)**(const std::vector< [RefPointsTriangle](./structnavigine_1_1navigation__core_1_1_ref_points_triangle) > & triangles, const [Radiomap](./classnavigine_1_1navigation__core_1_1_radiomap) & rps, const std::map< ReferencePointId, double > & rpToWeight) |
 | [XYPoint](./structnavigine_1_1navigation__core_1_1_x_y_point) | **[calcKHeaviestRefPointsAverage](./namespacenavigine_1_1navigation__core#function-calckheaviestrefpointsaverage)**(const [Radiomap](./classnavigine_1_1navigation__core_1_1_radiomap) & radiomap, const std::map< ReferencePointId, double > & rpToWeight, size_t k) |
-| [RadioMeasurementsData](./namespacenavigine_1_1navigation__core#using-radiomeasurementsdata) | **[getWhitelistedMeasurements](./namespacenavigine_1_1navigation__core#function-getwhitelistedmeasurements)**(const std::set< TransmitterId > & wl, const [RadioMeasurementsData](./namespacenavigine_1_1navigation__core#using-radiomeasurementsdata) msrs) |
+| RadioMeasurementsData | **[getWhitelistedMeasurements](./namespacenavigine_1_1navigation__core#function-getwhitelistedmeasurements)**(const std::set< TransmitterId > & wl, const RadioMeasurementsData msrs) |
 | template <typename KeyType ,typename ValType \> <br>ValType | **[func_helper](./namespacenavigine_1_1navigation__core#function-func-helper)**(const std::map< KeyType, ValType > & map, KeyType key, ValType defVal) |
 | template <typename ... Keys,typename ValType ,typename KeyType \> <br>auto | **[getValueForEachKey](./namespacenavigine_1_1navigation__core#function-getvalueforeachkey)**(const std::map< KeyType, ValType > & map, ValType defVal, Keys... keys) |
-| bool | **[isParticleInIntersectionArea](./namespacenavigine_1_1navigation__core#function-isparticleinintersectionarea)**(const [Level](./classnavigine_1_1navigation__core_1_1_level) & level, const [RadioMeasurementsData](./namespacenavigine_1_1navigation__core#using-radiomeasurementsdata) & radioMsr, double x, double y) |
-| std::shared_ptr< [Likelihood](./classnavigine_1_1navigation__core_1_1_likelihood) > | **[createLikelihoodLogModel](./namespacenavigine_1_1navigation__core#function-createlikelihoodlogmodel)**(const std::shared_ptr< [LevelCollector](./classnavigine_1_1navigation__core_1_1_level_collector) > & levelCollector, const [NavigationSettings](./structnavigine_1_1navigation__core_1_1_navigation_settings) & navProps, [MeasurementLikelihoodModel](./namespacenavigine_1_1navigation__core#enum-measurementlikelihoodmodel) likelihoodModel) |
+| bool | **[isParticleInIntersectionArea](./namespacenavigine_1_1navigation__core#function-isparticleinintersectionarea)**(const [Level](./classnavigine_1_1navigation__core_1_1_level) & level, const RadioMeasurementsData & radioMsr, double x, double y) |
+| std::shared_ptr< [Likelihood](./classnavigine_1_1navigation__core_1_1_likelihood) > | **[createLikelihoodLogModel](./namespacenavigine_1_1navigation__core#function-createlikelihoodlogmodel)**(const std::shared_ptr< [LevelCollector](./classnavigine_1_1navigation__core_1_1_level_collector) > & levelCollector, const [NavigationSettings](./structnavigine_1_1navigation__core_1_1_navigation_settings) & navProps, MeasurementLikelihoodModel likelihoodModel) |
 | void | **[solveLinearSystem](./namespacenavigine_1_1navigation__core#function-solvelinearsystem)**(const std::vector< double > & A, const std::vector< double > & b, std::vector< double > & x, const int n) |
 | double | **[to_minus_Pi_Pi](./namespacenavigine_1_1navigation__core#function-to-minus-pi-pi)**(double x) |
 | [Quaternion](./classnavigine_1_1navigation__core_1_1_quaternion) | **[operator+](./namespacenavigine_1_1navigation__core#function-operator+)**([Quaternion](./classnavigine_1_1navigation__core_1_1_quaternion) l_q, const [Quaternion](./classnavigine_1_1navigation__core_1_1_quaternion) & r_q) |
@@ -240,175 +240,175 @@
 ### using Point
 
 ```cpp
-using navigine::navigation_core::Point = typedef boost::geometry::model::d2::point_xy<double>;
+using Point =  boost::geometry::model::d2::point_xy<double>;
 ```
 
 
 ### using Box
 
 ```cpp
-using navigine::navigation_core::Box = typedef boost::geometry::model::box<Point>;
+using Box =  boost::geometry::model::box<Point>;
 ```
 
 
 ### using Ring
 
 ```cpp
-using navigine::navigation_core::Ring = typedef boost::geometry::model::ring<Point>;
+using Ring =  boost::geometry::model::ring<Point>;
 ```
 
 
 ### using Polygon
 
 ```cpp
-using navigine::navigation_core::Polygon = typedef boost::geometry::model::polygon<Point>;
+using Polygon =  boost::geometry::model::polygon<Point>;
 ```
 
 
 ### using Multipolygon
 
 ```cpp
-using navigine::navigation_core::Multipolygon = typedef boost::geometry::model::multi_polygon<Polygon>;
+using Multipolygon =  boost::geometry::model::multi_polygon<Polygon>;
 ```
 
 
 ### using Linestring
 
 ```cpp
-using navigine::navigation_core::Linestring = typedef boost::geometry::model::linestring<Point>;
+using Linestring =  boost::geometry::model::linestring<Point>;
 ```
 
 
 ### using Multilinestring
 
 ```cpp
-using navigine::navigation_core::Multilinestring = typedef boost::geometry::model::multi_linestring<Linestring>;
+using Multilinestring =  boost::geometry::model::multi_linestring<Linestring>;
 ```
 
 
 ### using BoxIdx
 
 ```cpp
-using navigine::navigation_core::BoxIdx = typedef std::pair<Box, std::size_t>;
+using BoxIdx =  std::pair<Box, std::size_t>;
 ```
 
 
 ### using RTree
 
 ```cpp
-using navigine::navigation_core::RTree = typedef boost::geometry::index::rtree<BoxIdx, boost::geometry::index::rstar<16, 4> >;
+using RTree =  boost::geometry::index::rtree<BoxIdx, boost::geometry::index::rstar<16, 4> >;
 ```
 
 
 ### typedef GeoLevels
 
 ```cpp
-typedef std::vector<std::shared_ptr<GeoLevel> > navigine::navigation_core::GeoLevels;
+typedef std::vector<std::shared_ptr<GeoLevel> > GeoLevels;
 ```
 
 
 ### typedef LevelIterator
 
 ```cpp
-typedef std::vector<std::unique_ptr<Level>>::const_iterator navigine::navigation_core::LevelIterator;
+typedef std::vector<std::unique_ptr<Level>>::const_iterator LevelIterator;
 ```
 
 
 ### typedef Levels
 
 ```cpp
-typedef std::vector<std::unique_ptr<Level> > navigine::navigation_core::Levels;
+typedef std::vector<std::unique_ptr<Level> > Levels;
 ```
 
 
 ### typedef PolyLine
 
 ```cpp
-typedef std::vector<LocationPoint> navigine::navigation_core::PolyLine;
+typedef std::vector<LocationPoint> PolyLine;
 ```
 
 
 ### using RadioMeasurementsData
 
 ```cpp
-using navigine::navigation_core::RadioMeasurementsData = typedef std::vector<RadioMeasurementData>;
+using RadioMeasurementsData =  std::vector<RadioMeasurementData>;
 ```
 
 
 ### using MeasurementData
 
 ```cpp
-using navigine::navigation_core::MeasurementData = typedef boost::variant<RadioMeasurementData, SensorMeasurementData, NmeaMeasurementData>;
+using MeasurementData =  boost::variant<RadioMeasurementData, SensorMeasurementData, NmeaMeasurementData>;
 ```
 
 
 ### using Measurement
 
 ```cpp
-using navigine::navigation_core::Measurement = typedef MeasurementDataWithTimeStamp<MeasurementData>;
+using Measurement =  MeasurementDataWithTimeStamp<MeasurementData>;
 ```
 
 
 ### typedef XYReferencePoints
 
 ```cpp
-typedef std::vector<ReferencePoint<XYPoint> > navigine::navigation_core::XYReferencePoints;
+typedef std::vector<ReferencePoint<XYPoint> > XYReferencePoints;
 ```
 
 
 ### typedef GeoReferencePoints
 
 ```cpp
-typedef std::vector<ReferencePoint<GeoPoint> > navigine::navigation_core::GeoReferencePoints;
+typedef std::vector<ReferencePoint<GeoPoint> > GeoReferencePoints;
 ```
 
 
 ### typedef XYZTransmitters
 
 ```cpp
-typedef std::vector<Transmitter<XYZPoint> > navigine::navigation_core::XYZTransmitters;
+typedef std::vector<Transmitter<XYZPoint> > XYZTransmitters;
 ```
 
 
 ### typedef Geo3DTransmitters
 
 ```cpp
-typedef std::vector<Transmitter<GeoPoint3D> > navigine::navigation_core::Geo3DTransmitters;
+typedef std::vector<Transmitter<GeoPoint3D> > Geo3DTransmitters;
 ```
 
 
 ### using SensorMeasurement
 
 ```cpp
-using navigine::navigation_core::SensorMeasurement = typedef MeasurementDataWithTimeStamp<SensorMeasurementData>;
+using SensorMeasurement =  MeasurementDataWithTimeStamp<SensorMeasurementData>;
 ```
 
 
 ### using NmeaMeasurement
 
 ```cpp
-using navigine::navigation_core::NmeaMeasurement = typedef MeasurementDataWithTimeStamp<NmeaMeasurementData>;
+using NmeaMeasurement =  MeasurementDataWithTimeStamp<NmeaMeasurementData>;
 ```
 
 
 ### using RadioMeasurement
 
 ```cpp
-using navigine::navigation_core::RadioMeasurement = typedef MeasurementDataWithTimeStamp<RadioMeasurementData>;
+using RadioMeasurement =  MeasurementDataWithTimeStamp<RadioMeasurementData>;
 ```
 
 
 ### using RadioMeasurements
 
 ```cpp
-using navigine::navigation_core::RadioMeasurements = typedef std::vector<RadioMeasurement>;
+using RadioMeasurements =  std::vector<RadioMeasurement>;
 ```
 
 
 ### typedef Transmitters
 
 ```cpp
-typedef std::vector<Transmitter> navigine::navigation_core::Transmitters;
+typedef std::vector<Transmitter> Transmitters;
 ```
 
 
@@ -1044,4 +1044,4 @@ static const int INVALID_PARAMETER_IN_JSON_FILE = 27;
 
 -------------------------------
 
-Updated on 2021-10-12 at 20:55:12 +0300
+Updated on 2021-10-13 at 17:06:55 +0300

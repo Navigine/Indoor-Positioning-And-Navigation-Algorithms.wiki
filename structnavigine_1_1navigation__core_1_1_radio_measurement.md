@@ -4,9 +4,6 @@
 
 
 
-
-`#include <navigation_structures.h>`
-
 ## Public Types
 
 |                | Name           |
@@ -17,7 +14,7 @@
 
 |                | Name           |
 | -------------- | -------------- |
-| [Type](./structnavigine_1_1navigation__core_1_1_radio_measurement#enum-type) | **[type](./structnavigine_1_1navigation__core_1_1_radio_measurement#variable-type)**  |
+| Type | **[type](./structnavigine_1_1navigation__core_1_1_radio_measurement#variable-type)**  |
 | long long | **[ts](./structnavigine_1_1navigation__core_1_1_radio_measurement#variable-ts)**  |
 | std::string | **[id](./structnavigine_1_1navigation__core_1_1_radio_measurement#variable-id)**  |
 | double | **[rssi](./structnavigine_1_1navigation__core_1_1_radio_measurement#variable-rssi)**  |
@@ -98,4 +95,4 @@ double stddev = 0;
 
 -------------------------------
 
-Updated on 2021-10-12 at 20:55:12 +0300
+Updated on 2021-10-13 at 17:06:56 +0300

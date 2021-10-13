@@ -4,9 +4,6 @@
 
 
 
-
-`#include <navigation_settings.h>`
-
 ## Public Types
 
 |                | Name           |
@@ -19,7 +16,7 @@
 
 |                | Name           |
 | -------------- | -------------- |
-| [UseAlgorithm](./structnavigine_1_1navigation__core_1_1_common_settings#enum-usealgorithm) | **[useAlgorithm](./structnavigine_1_1navigation__core_1_1_common_settings#variable-usealgorithm)**  |
+| UseAlgorithm | **[useAlgorithm](./structnavigine_1_1navigation__core_1_1_common_settings#variable-usealgorithm)**  |
 | double | **[lklCorrectionNoise](./structnavigine_1_1navigation__core_1_1_common_settings#variable-lklcorrectionnoise)**  |
 | bool | **[useEnuAzimuth](./structnavigine_1_1navigation__core_1_1_common_settings#variable-useenuazimuth)**  |
 | bool | **[useDifferentionMode](./structnavigine_1_1navigation__core_1_1_common_settings#variable-usedifferentionmode)**  |
@@ -30,7 +27,7 @@
 | double | **[stopDetectionTime](./structnavigine_1_1navigation__core_1_1_common_settings#variable-stopdetectiontime)**  |
 | double | **[minDeviationM](./structnavigine_1_1navigation__core_1_1_common_settings#variable-mindeviationm)**  |
 | double | **[averageMovSpeed](./structnavigine_1_1navigation__core_1_1_common_settings#variable-averagemovspeed)**  |
-| [MeasurementType](./structnavigine_1_1navigation__core_1_1_common_settings#enum-measurementtype) | **[measurementType](./structnavigine_1_1navigation__core_1_1_common_settings#variable-measurementtype)**  |
+| MeasurementType | **[measurementType](./structnavigine_1_1navigation__core_1_1_common_settings#variable-measurementtype)**  |
 | bool | **[useBestRefPointLevel](./structnavigine_1_1navigation__core_1_1_common_settings#variable-usebestrefpointlevel)**  |
 | bool | **[useBarometer](./structnavigine_1_1navigation__core_1_1_common_settings#variable-usebarometer)**  |
 | bool | **[useUnknownTransmitters](./structnavigine_1_1navigation__core_1_1_common_settings#variable-useunknowntransmitters)**  |
@@ -39,7 +36,7 @@
 | unsigned int | **[numClosestAps](./structnavigine_1_1navigation__core_1_1_common_settings#variable-numclosestaps)**  |
 | double | **[sigAveragingTime](./structnavigine_1_1navigation__core_1_1_common_settings#variable-sigaveragingtime)**  |
 | double | **[sigWindowShift](./structnavigine_1_1navigation__core_1_1_common_settings#variable-sigwindowshift)**  |
-| [SignalsToUse](./structnavigine_1_1navigation__core_1_1_common_settings#enum-signalstouse) | **[signalsToUse](./structnavigine_1_1navigation__core_1_1_common_settings#variable-signalstouse)**  |
+| SignalsToUse | **[signalsToUse](./structnavigine_1_1navigation__core_1_1_common_settings#variable-signalstouse)**  |
 | unsigned int | **[numParticles](./structnavigine_1_1navigation__core_1_1_common_settings#variable-numparticles)**  |
 | unsigned int | **[minMsrNumForMutation](./structnavigine_1_1navigation__core_1_1_common_settings#variable-minmsrnumformutation)**  |
 | double | **[resamplingThreshold](./structnavigine_1_1navigation__core_1_1_common_settings#variable-resamplingthreshold)**  |
@@ -645,4 +642,4 @@ double wiFiRttOffset = -1.5;
 
 -------------------------------
 
-Updated on 2021-10-12 at 20:55:12 +0300
+Updated on 2021-10-13 at 17:06:55 +0300

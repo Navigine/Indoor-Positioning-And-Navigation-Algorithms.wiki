@@ -4,10 +4,7 @@
 
 
 
-
-`#include <point.h>`
-
-Inherited by [navigine::navigation_core::Position](./structnavigine_1_1navigation__core_1_1_position), [navigine::navigation_core::XYParticle](./structnavigine_1_1navigation__core_1_1_x_y_particle)
+Inherited by [Position](./structnavigine_1_1navigation__core_1_1_position), [XYParticle](./structnavigine_1_1navigation__core_1_1_x_y_particle)
 
 ## Public Functions
 
@@ -60,4 +57,4 @@ double y;
 
 -------------------------------
 
-Updated on 2021-10-12 at 20:55:12 +0300
+Updated on 2021-10-13 at 17:06:56 +0300

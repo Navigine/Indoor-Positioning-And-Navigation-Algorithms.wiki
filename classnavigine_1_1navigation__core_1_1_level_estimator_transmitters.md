@@ -4,27 +4,24 @@
 
 
 
-
-`#include <level_estimator_transmitters.h>`
-
-Inherits from [navigine::navigation_core::LevelEstimator](./classnavigine_1_1navigation__core_1_1_level_estimator)
+Inherits from [LevelEstimator](./classnavigine_1_1navigation__core_1_1_level_estimator)
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
 | | **[LevelEstimatorTransmitters](./classnavigine_1_1navigation__core_1_1_level_estimator_transmitters#function-levelestimatortransmitters)**(const std::shared_ptr< [LevelCollector](./classnavigine_1_1navigation__core_1_1_level_collector) > & levelCollector, const [NavigationSettings](./structnavigine_1_1navigation__core_1_1_navigation_settings) & navProps) |
-| LevelId | **[calculateLevel](./classnavigine_1_1navigation__core_1_1_level_estimator_transmitters#function-calculatelevel)**(const [RadioMeasurementsData](./namespacenavigine_1_1navigation__core#using-radiomeasurementsdata) & radioMsr, const [SensorMeasurement](./structnavigine_1_1navigation__core_1_1_sensor_measurement) & sensorMsr) |
+| LevelId | **[calculateLevel](./classnavigine_1_1navigation__core_1_1_level_estimator_transmitters#function-calculatelevel)**(const RadioMeasurementsData & radioMsr, const [SensorMeasurement](./structnavigine_1_1navigation__core_1_1_sensor_measurement) & sensorMsr) |
 
 ## Protected Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| virtual LevelId | **[detectCurrentLevel](./classnavigine_1_1navigation__core_1_1_level_estimator_transmitters#function-detectcurrentlevel)**(const [RadioMeasurementsData](./namespacenavigine_1_1navigation__core#using-radiomeasurementsdata) & radioMsr) override |
+| virtual LevelId | **[detectCurrentLevel](./classnavigine_1_1navigation__core_1_1_level_estimator_transmitters#function-detectcurrentlevel)**(const RadioMeasurementsData & radioMsr) override |
 
 ## Additional inherited members
 
-**Public Functions inherited from [navigine::navigation_core::LevelEstimator](./classnavigine_1_1navigation__core_1_1_level_estimator)**
+**Public Functions inherited from [LevelEstimator](./classnavigine_1_1navigation__core_1_1_level_estimator)**
 
 |                | Name           |
 | -------------- | -------------- |
@@ -70,4 +67,4 @@ virtual LevelId detectCurrentLevel(
 
 -------------------------------
 
-Updated on 2021-10-12 at 20:55:12 +0300
+Updated on 2021-10-13 at 17:06:55 +0300

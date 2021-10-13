@@ -4,10 +4,7 @@
 
 
 
-
-`#include <position_smoother_lstsq.h>`
-
-Inherits from [navigine::navigation_core::PositionSmoother](./classnavigine_1_1navigation__core_1_1_position_smoother)
+Inherits from [PositionSmoother](./classnavigine_1_1navigation__core_1_1_position_smoother)
 
 ## Public Functions
 
@@ -20,7 +17,7 @@ Inherits from [navigine::navigation_core::PositionSmoother](./classnavigine_1_1n
 
 ## Additional inherited members
 
-**Public Functions inherited from [navigine::navigation_core::PositionSmoother](./classnavigine_1_1navigation__core_1_1_position_smoother)**
+**Public Functions inherited from [PositionSmoother](./classnavigine_1_1navigation__core_1_1_position_smoother)**
 
 |                | Name           |
 | -------------- | -------------- |
@@ -75,4 +72,4 @@ Position smoothPosition(
 
 -------------------------------
 
-Updated on 2021-10-12 at 20:55:12 +0300
+Updated on 2021-10-13 at 17:06:56 +0300

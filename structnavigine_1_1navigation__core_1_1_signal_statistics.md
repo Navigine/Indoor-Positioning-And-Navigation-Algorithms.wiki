@@ -4,9 +4,6 @@
 
 
 
-
-`#include <reference_point.h>`
-
 ## Public Functions
 
 |                | Name           |
@@ -17,7 +14,7 @@
 
 |                | Name           |
 | -------------- | -------------- |
-| [TransmitterType](./namespacenavigine_1_1navigation__core#enum-transmittertype) | **[type](./structnavigine_1_1navigation__core_1_1_signal_statistics#variable-type)**  |
+| TransmitterType | **[type](./structnavigine_1_1navigation__core_1_1_signal_statistics#variable-type)**  |
 | double | **[mean](./structnavigine_1_1navigation__core_1_1_signal_statistics#variable-mean)**  |
 | double | **[variance](./structnavigine_1_1navigation__core_1_1_signal_statistics#variable-variance)**  |
 | size_t | **[nMeasurements](./structnavigine_1_1navigation__core_1_1_signal_statistics#variable-nmeasurements)**  |
@@ -65,4 +62,4 @@ size_t nMeasurements;
 
 -------------------------------
 
-Updated on 2021-10-12 at 20:55:12 +0300
+Updated on 2021-10-13 at 17:06:56 +0300

@@ -4,9 +4,6 @@
 
 
 
-
-`#include <navigation_input.h>`
-
 ## Public Types
 
 |                | Name           |
@@ -17,7 +14,7 @@
 
 |                | Name           |
 | -------------- | -------------- |
-| [Type](./structnavigine_1_1navigation__core_1_1_sensor_measurement_data#enum-type) | **[type](./structnavigine_1_1navigation__core_1_1_sensor_measurement_data#variable-type)**  |
+| Type | **[type](./structnavigine_1_1navigation__core_1_1_sensor_measurement_data#variable-type)**  |
 | [Vector3d](./structnavigine_1_1navigation__core_1_1_vector3d) | **[values](./structnavigine_1_1navigation__core_1_1_sensor_measurement_data#variable-values)**  |
 
 ## Public Types Documentation
@@ -54,4 +51,4 @@ Vector3d values;
 
 -------------------------------
 
-Updated on 2021-10-12 at 20:55:12 +0300
+Updated on 2021-10-13 at 17:06:56 +0300

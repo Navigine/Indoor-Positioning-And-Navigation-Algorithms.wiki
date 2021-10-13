@@ -4,14 +4,11 @@
 
 
 
-
-`#include <trilateration.h>`
-
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| boost::optional< double > | **[calculateAltitude](./classnavigine_1_1navigation__core_1_1_trilateration#function-calculatealtitude)**(const [Level](./classnavigine_1_1navigation__core_1_1_level) & level, const [RadioMeasurementsData](./namespacenavigine_1_1navigation__core#using-radiomeasurementsdata) & radioMeasurements) |
+| boost::optional< double > | **[calculateAltitude](./classnavigine_1_1navigation__core_1_1_trilateration#function-calculatealtitude)**(const [Level](./classnavigine_1_1navigation__core_1_1_level) & level, const RadioMeasurementsData & radioMeasurements) |
 
 ## Public Functions Documentation
 
@@ -27,4 +24,4 @@ boost::optional< double > calculateAltitude(
 
 -------------------------------
 
-Updated on 2021-10-12 at 20:55:12 +0300
+Updated on 2021-10-13 at 17:06:56 +0300

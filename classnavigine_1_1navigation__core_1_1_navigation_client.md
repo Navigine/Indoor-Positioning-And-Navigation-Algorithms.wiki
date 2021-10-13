@@ -4,17 +4,14 @@
 
 
 
-
-`#include <navigation_client.h>`
-
-Inherited by [navigine::navigation_core::NavigationClientImpl](./classnavigine_1_1navigation__core_1_1_navigation_client_impl)
+Inherited by [NavigationClientImpl](./classnavigine_1_1navigation__core_1_1_navigation_client_impl)
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
 | virtual std::vector< [NavigationState](./classnavigine_1_1navigation__core_1_1_navigation_state) > | **[getStates](./classnavigine_1_1navigation__core_1_1_navigation_client#function-getstates)**() const =0 |
-| virtual std::vector< [NavigationOutput](./structnavigine_1_1navigation__core_1_1_navigation_output) > | **[navigate](./classnavigine_1_1navigation__core_1_1_navigation_client#function-navigate)**(const std::vector< [Measurement](./namespacenavigine_1_1navigation__core#using-measurement) > & navInput) =0 |
+| virtual std::vector< [NavigationOutput](./structnavigine_1_1navigation__core_1_1_navigation_output) > | **[navigate](./classnavigine_1_1navigation__core_1_1_navigation_client#function-navigate)**(const std::vector< [Measurement](./structnavigine_1_1navigation__core_1_1_measurement_data_with_time_stamp) > & navInput) =0 |
 | virtual | **[~NavigationClient](./classnavigine_1_1navigation__core_1_1_navigation_client#function-~navigationclient)**() |
 
 ## Public Functions Documentation
@@ -50,4 +47,4 @@ inline virtual ~NavigationClient()
 
 -------------------------------
 
-Updated on 2021-10-12 at 20:55:12 +0300
+Updated on 2021-10-13 at 17:06:55 +0300

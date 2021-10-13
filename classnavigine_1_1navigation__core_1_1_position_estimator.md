@@ -4,10 +4,7 @@
 
 
 
-
-`#include <position_estimator.h>`
-
-Inherited by [navigine::navigation_core::PositionEstimatorKnn](./classnavigine_1_1navigation__core_1_1_position_estimator_knn), [navigine::navigation_core::PositionEstimatorZone](./classnavigine_1_1navigation__core_1_1_position_estimator_zone)
+Inherited by [PositionEstimatorKnn](./classnavigine_1_1navigation__core_1_1_position_estimator_knn), [PositionEstimatorZone](./classnavigine_1_1navigation__core_1_1_position_estimator_zone)
 
 ## Public Functions
 
@@ -15,7 +12,7 @@ Inherited by [navigine::navigation_core::PositionEstimatorKnn](./classnavigine_1
 | -------------- | -------------- |
 | virtual | **[~PositionEstimator](./classnavigine_1_1navigation__core_1_1_position_estimator#function-~positionestimator)**() =default |
 | | **[PositionEstimator](./classnavigine_1_1navigation__core_1_1_position_estimator#function-positionestimator)**(const std::shared_ptr< [LevelCollector](./classnavigine_1_1navigation__core_1_1_level_collector) > & levelCollector) |
-| virtual [Position](./structnavigine_1_1navigation__core_1_1_position) | **[calculatePosition](./classnavigine_1_1navigation__core_1_1_position_estimator#function-calculateposition)**(const [Level](./classnavigine_1_1navigation__core_1_1_level) & level, long long ts, const [RadioMeasurementsData](./namespacenavigine_1_1navigation__core#using-radiomeasurementsdata) & radioMsr, const [MotionInfo](./structnavigine_1_1navigation__core_1_1_motion_info) & motionInfo, [NavigationStatus](./namespacenavigine_1_1navigation__core#enum-navigationstatus) & retStatus) =0 |
+| virtual [Position](./structnavigine_1_1navigation__core_1_1_position) | **[calculatePosition](./classnavigine_1_1navigation__core_1_1_position_estimator#function-calculateposition)**(const [Level](./classnavigine_1_1navigation__core_1_1_level) & level, long long ts, const RadioMeasurementsData & radioMsr, const [MotionInfo](./structnavigine_1_1navigation__core_1_1_motion_info) & motionInfo, NavigationStatus & retStatus) =0 |
 | virtual void | **[reInit](./classnavigine_1_1navigation__core_1_1_position_estimator#function-reinit)**() |
 | [NavigationState](./classnavigine_1_1navigation__core_1_1_navigation_state) | **[getParticleFilterState](./classnavigine_1_1navigation__core_1_1_position_estimator#function-getparticlefilterstate)**() const |
 
@@ -100,4 +97,4 @@ NavigationState mParticleFilterState;
 
 -------------------------------
 
-Updated on 2021-10-12 at 20:55:12 +0300
+Updated on 2021-10-13 at 17:06:56 +0300

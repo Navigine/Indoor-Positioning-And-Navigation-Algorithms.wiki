@@ -4,12 +4,9 @@
 
 
 
+Inherits from [XYPoint](./structnavigine_1_1navigation__core_1_1_x_y_point)
 
-`#include <xy_particle.h>`
-
-Inherits from [navigine::navigation_core::XYPoint](./structnavigine_1_1navigation__core_1_1_x_y_point)
-
-Inherited by [navigine::navigation_core::GraphParticle](./structnavigine_1_1navigation__core_1_1_graph_particle)
+Inherited by [GraphParticle](./structnavigine_1_1navigation__core_1_1_graph_particle)
 
 ## Public Functions
 
@@ -28,7 +25,7 @@ Inherited by [navigine::navigation_core::GraphParticle](./structnavigine_1_1navi
 
 ## Additional inherited members
 
-**Public Functions inherited from [navigine::navigation_core::XYPoint](./structnavigine_1_1navigation__core_1_1_x_y_point)**
+**Public Functions inherited from [XYPoint](./structnavigine_1_1navigation__core_1_1_x_y_point)**
 
 |                | Name           |
 | -------------- | -------------- |
@@ -81,4 +78,4 @@ double y;
 
 -------------------------------
 
-Updated on 2021-10-12 at 20:55:12 +0300
+Updated on 2021-10-13 at 17:06:56 +0300

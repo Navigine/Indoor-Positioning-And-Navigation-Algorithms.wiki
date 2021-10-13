@@ -4,9 +4,6 @@
 
 
 
-
-`#include <measurement_preprocessor.h>`
-
 Inherits from boost::static_visitor<>
 
 ## Public Functions
@@ -14,12 +11,12 @@ Inherits from boost::static_visitor<>
 |                | Name           |
 | -------------- | -------------- |
 | | **[MeasurementsPreprocessor](./classnavigine_1_1navigation__core_1_1_measurements_preprocessor#function-measurementspreprocessor)**(const std::shared_ptr< [LevelCollector](./classnavigine_1_1navigation__core_1_1_level_collector) > & levelCollector, const [NavigationSettings](./structnavigine_1_1navigation__core_1_1_navigation_settings) & navProps) |
-| void | **[updateMeasurements](./classnavigine_1_1navigation__core_1_1_measurements_preprocessor#function-updatemeasurements)**(const [Measurement](./namespacenavigine_1_1navigation__core#using-measurement) & navMsg) |
+| void | **[updateMeasurements](./classnavigine_1_1navigation__core_1_1_measurements_preprocessor#function-updatemeasurements)**(const [Measurement](./structnavigine_1_1navigation__core_1_1_measurement_data_with_time_stamp) & navMsg) |
 | long long | **[getCurrentTs](./classnavigine_1_1navigation__core_1_1_measurements_preprocessor#function-getcurrentts)**() const |
 | long long | **[getLastSignalTs](./classnavigine_1_1navigation__core_1_1_measurements_preprocessor#function-getlastsignalts)**() const |
-| [RadioMeasurementsData](./namespacenavigine_1_1navigation__core#using-radiomeasurementsdata) | **[extractRadioMeasurements](./classnavigine_1_1navigation__core_1_1_measurements_preprocessor#function-extractradiomeasurements)**(long long lastStepTime) |
+| RadioMeasurementsData | **[extractRadioMeasurements](./classnavigine_1_1navigation__core_1_1_measurements_preprocessor#function-extractradiomeasurements)**(long long lastStepTime) |
 | [SensorMeasurement](./structnavigine_1_1navigation__core_1_1_sensor_measurement) | **[getValidSensor](./classnavigine_1_1navigation__core_1_1_measurements_preprocessor#function-getvalidsensor)**() const |
-| [NmeaMeasurement](./namespacenavigine_1_1navigation__core#using-nmeameasurement) | **[getCurrentNmea](./classnavigine_1_1navigation__core_1_1_measurements_preprocessor#function-getcurrentnmea)**() const |
+| [NmeaMeasurement](./structnavigine_1_1navigation__core_1_1_measurement_data_with_time_stamp) | **[getCurrentNmea](./classnavigine_1_1navigation__core_1_1_measurements_preprocessor#function-getcurrentnmea)**() const |
 | void | **[operator()](./classnavigine_1_1navigation__core_1_1_measurements_preprocessor#function-operator())**(const [RadioMeasurementData](./structnavigine_1_1navigation__core_1_1_radio_measurement_data) & measurement) |
 | void | **[operator()](./classnavigine_1_1navigation__core_1_1_measurements_preprocessor#function-operator())**(const [SensorMeasurementData](./structnavigine_1_1navigation__core_1_1_sensor_measurement_data) & measurement) |
 | void | **[operator()](./classnavigine_1_1navigation__core_1_1_measurements_preprocessor#function-operator())**(const [NmeaMeasurementData](./structnavigine_1_1navigation__core_1_1_nmea_measurement_data) & measurement) |
@@ -150,4 +147,4 @@ std::vector< RadioMeasurement > extractRadioMeasurements()
 
 -------------------------------
 
-Updated on 2021-10-12 at 20:55:12 +0300
+Updated on 2021-10-13 at 17:06:55 +0300

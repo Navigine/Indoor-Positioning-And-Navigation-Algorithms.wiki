@@ -4,17 +4,14 @@
 
 
 
-
-`#include <position.h>`
-
-Inherits from [navigine::navigation_core::XYPoint](./structnavigine_1_1navigation__core_1_1_x_y_point)
+Inherits from [XYPoint](./structnavigine_1_1navigation__core_1_1_x_y_point)
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
 | | **[Position](./structnavigine_1_1navigation__core_1_1_position#function-position)**() |
-| | **[Position](./structnavigine_1_1navigation__core_1_1_position#function-position)**(double _x, double _y, LevelId _levelId, double _deviationM, long long _ts, bool _isEmpty, const [Provider](./namespacenavigine_1_1navigation__core#enum-provider) & _provider, double _heading) |
+| | **[Position](./structnavigine_1_1navigation__core_1_1_position#function-position)**(double _x, double _y, LevelId _levelId, double _deviationM, long long _ts, bool _isEmpty, const Provider & _provider, double _heading) |
 
 ## Public Attributes
 
@@ -24,7 +21,7 @@ Inherits from [navigine::navigation_core::XYPoint](./structnavigine_1_1navigatio
 | double | **[deviationM](./structnavigine_1_1navigation__core_1_1_position#variable-deviationm)**  |
 | long long | **[ts](./structnavigine_1_1navigation__core_1_1_position#variable-ts)**  |
 | bool | **[isEmpty](./structnavigine_1_1navigation__core_1_1_position#variable-isempty)**  |
-| [Provider](./namespacenavigine_1_1navigation__core#enum-provider) | **[provider](./structnavigine_1_1navigation__core_1_1_position#variable-provider)**  |
+| Provider | **[provider](./structnavigine_1_1navigation__core_1_1_position#variable-provider)**  |
 | double | **[heading](./structnavigine_1_1navigation__core_1_1_position#variable-heading)**  |
 | double | **[x](./structnavigine_1_1navigation__core_1_1_position#variable-x)**  |
 | double | **[y](./structnavigine_1_1navigation__core_1_1_position#variable-y)**  |
@@ -32,7 +29,7 @@ Inherits from [navigine::navigation_core::XYPoint](./structnavigine_1_1navigatio
 
 ## Additional inherited members
 
-**Public Functions inherited from [navigine::navigation_core::XYPoint](./structnavigine_1_1navigation__core_1_1_x_y_point)**
+**Public Functions inherited from [XYPoint](./structnavigine_1_1navigation__core_1_1_x_y_point)**
 
 |                | Name           |
 | -------------- | -------------- |
@@ -132,4 +129,4 @@ double precision = 0.0;
 
 -------------------------------
 
-Updated on 2021-10-12 at 20:55:12 +0300
+Updated on 2021-10-13 at 17:06:56 +0300
