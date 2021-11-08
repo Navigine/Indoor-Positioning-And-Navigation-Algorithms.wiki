@@ -1,15 +1,35 @@
 
-**Tutorials**
-
-* [[Getting Started|Getting-Started]]
+[Getting Started](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/Getting-Started)
 
 ---
+
+## **Algorithms**
+
+<!-- детекция шагов и определение их длин, комплиментарный фильтр Махони для получения ориентации, позиционирование по зонам, позиционирование по knn, 3 сигма фильтр для outdoor, fuse indoor и outdoor, ab и lstsq сглаживатели в постобработке, стандартная трилатерация -->
+
+<!-- todo add links here -->
+
+<!-- * **[Step detection & length estimation]()**
+* **[Complementary filter]()** -->
+
+<!-- * **[Pose estiamtion](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/)** -->
+* **[Zone positioning](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/algorithms/zone)**
+* **[KNN positioning](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/algorithms/knn)**
+
+<!-- * **[3-sigma filter for outdoor pose estimation]()**
+
+* **[Fuse indoor & outdoor position]()**
+* **[AB filter in navigation postprocessing]()**
+* **[LSTSQ smoothing in navigation postprocessing]()**
+* **[Trilateration]()** -->
+
+## **Library**
 
 **namespace [navigation_core](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/namespacenavigine_1_1navigation__core)**
 
 <!-- https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/ -->
 
-**Classes**
+### **Classes**
 
 * **[Barometer](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_barometer)**
 * **[ComplementaryFilter](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_complementary_filter)**
@@ -41,7 +61,7 @@
 * **[TriangleEdge](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_triangle_edge)**
 * **[Trilateration](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/classnavigine_1_1navigation__core_1_1_trilateration)**
 
-**Structures**
+### **Structures**
 
 * **[GpsPosition](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_gps_position)**
 * **[Magnitude](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/structnavigine_1_1navigation__core_1_1_magnitude)**
@@ -83,7 +103,6 @@
 * [[TriangleEdge|triangle_edge]]
 * [[Trilateration|trilateration]]
 
-
 * [[GpsPosition|gps_position]]
 * [[Magnitude|magnitude]]
 * [[Orientation|orientation]]
@@ -92,3 +111,8 @@
 * [[Step|step]]
 * [[TriangleVertex|triangle_vertex]]
 * [[TriangleVerticesWeights|triangle_vertices_weights]] -->
+
+
+## **Tutorials**
+
+* [Getting Started](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/Getting-Started)
