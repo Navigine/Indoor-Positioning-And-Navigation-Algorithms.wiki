@@ -155,6 +155,6 @@ observations. Example is below.
 
 Algorithm returns calculated position and precision calculated as:
 
-<p align="center"><img alt=" precision = \sqrt(\exp((A - \textit{nearestTxRssi}) / B)) + 1.0" src="https://render.githubusercontent.com/render/math?math=%20precision%20%3D%20%5Csqrt%28%5Cexp%28%28A%20-%20%5Ctextit%7BnearestTxRssi%7D%29%20%2F%20B%29%29%20%2B%201.0"/></p>
+<p align="center"><img alt="{precision} = \sqrt{\exp{(A - {nearestTxRssi}} / B)} + 1" src="https://render.githubusercontent.com/render/math?math=%7Bprecision%7D%20%3D%20%5Csqrt%7B%5Cexp%7B%28A%20-%20%7BnearestTxRssi%7D%7D%20%2F%20B%29%7D%20%2B%201"/></p>
 
 Expression above derives distance from log-distance path loss model.
