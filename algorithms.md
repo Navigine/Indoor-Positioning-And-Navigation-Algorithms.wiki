@@ -4,15 +4,14 @@ This wiki section is the reference for the set of different algorithms combined 
 
 ## Contents
 
-<!-- детекция шагов и определение их длин, комплиментарный фильтр Махони для получения ориентации, позиционирование по зонам, позиционирование по knn, 3 сигма фильтр для outdoor, fuse indoor и outdoor, ab и lstsq сглаживатели в постобработке, стандартная трилатерация -->
 
 <!-- todo add links here -->
 
 * **[Step detection & length estimation](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/algorithms/pedometer)**
 * **[Complementary filter](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/algorithms/compl-filter)**
-* Pose estiamtion
+* Pose estimation
   * **[Zone positioning](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/algorithms/knn)**
-  * **[KNN positioning](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/algorithms/position_estimator_zone)**
+  * **[KNN positioning](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/algorithms/zone)**
   * **[3-sigma filter for outdoor pose estimation](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/algorithms/3sigma)**
 * **[Fuse indoor & outdoor position](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/algorithms/fuse)**
 * **[AB filter in navigation postprocessing](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/algorithms/ab)**

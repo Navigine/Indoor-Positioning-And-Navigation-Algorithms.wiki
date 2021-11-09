@@ -1,4 +1,6 @@
 
+[Indoor-Positioning-And-Navigation-Algorithms](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/)
+
 [Getting Started](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/Getting-Started)
 
 ---
@@ -9,11 +11,11 @@
 
 <!-- todo add links here -->
 
-[Structure](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/algorithms/pedometer)
+[Structure](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/algorithms/)
 
 <!-- * **[Step detection & length estimation](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/algorithms/pedometer)** -->
 <!-- * **[Complementary filter](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/algorithms/compl-filter)** -->
-* Pose estiamtion
+* Pose estimation
   * **[Zone positioning](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/algorithms/knn)**
   * **[KNN positioning](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/algorithms/position_estimator_zone)**
   <!-- * **[3-sigma filter for outdoor pose estimation](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/algorithms/3sigma)** -->
