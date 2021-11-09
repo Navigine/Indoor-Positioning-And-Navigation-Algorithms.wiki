@@ -16,8 +16,8 @@
 <!-- * **[Step detection & length estimation](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/pedometer)** -->
 <!-- * **[Complementary filter](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/compl-filter)** -->
 * Pose estimation
-  * **[Zone positioning](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/knn)**
-  * **[KNN positioning](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/zone)**
+  * **[Zone positioning](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/zone)**
+  * **[KNN positioning](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/knn)**
   <!-- * **[3-sigma filter for outdoor pose estimation](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/3sigma)** -->
 <!-- * **[Fuse indoor & outdoor position](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/fuse)**
 * **[AB filter in navigation postprocessing](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/ab)**
