@@ -9,7 +9,7 @@
 |                | Name           |
 | -------------- | -------------- |
 | | **[Barometer](./classnavigine_1_1navigation__core_1_1_barometer#function-barometer)**() |
-| LevelId | **[checkLevelChange](./classnavigine_1_1navigation__core_1_1_barometer#function-checklevelchange)**(const LevelId & levelId, const [SensorMeasurement](./structnavigine_1_1navigation__core_1_1_sensor_measurement) & sensorMsr) |
+| LevelId | **[checkLevelChange](./classnavigine_1_1navigation__core_1_1_barometer#function-checklevelchange)**(const LevelId & levelId, const [SensorMeasurement](./structnavigine_1_1navigation__core_1_1_measurement_data_with_time_stamp) & sensorMsr) |
 
 ## Public Functions Documentation
 
@@ -32,4 +32,4 @@ LevelId checkLevelChange(
 
 -------------------------------
 
-Updated on 2021-10-13 at 17:06:55 +0300
+Updated on 2021-11-09 at 15:07:06 +0300

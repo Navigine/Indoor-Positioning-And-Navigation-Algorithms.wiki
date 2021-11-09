@@ -25,7 +25,6 @@ Inherits from [XYPoint](./structnavigine_1_1navigation__core_1_1_x_y_point)
 | double | **[heading](./structnavigine_1_1navigation__core_1_1_position#variable-heading)**  |
 | double | **[x](./structnavigine_1_1navigation__core_1_1_position#variable-x)**  |
 | double | **[y](./structnavigine_1_1navigation__core_1_1_position#variable-y)**  |
-| double | **[precision](./structnavigine_1_1navigation__core_1_1_position#variable-precision)**  |
 
 ## Additional inherited members
 
@@ -81,7 +80,7 @@ double deviationM;
 ### variable ts
 
 ```cpp
-long long ts = -1;
+long long ts;
 ```
 
 
@@ -109,24 +108,17 @@ double heading;
 ### variable x
 
 ```cpp
-double x = 0.0;
+double x;
 ```
 
 
 ### variable y
 
 ```cpp
-double y = 0.0;
-```
-
-
-### variable precision
-
-```cpp
-double precision = 0.0;
+double y;
 ```
 
 
 -------------------------------
 
-Updated on 2021-10-13 at 17:06:56 +0300
+Updated on 2021-11-09 at 15:07:06 +0300

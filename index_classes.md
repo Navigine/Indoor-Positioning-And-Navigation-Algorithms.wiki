@@ -3,11 +3,7 @@
 
 
 
-* **class [Beacon](./class_beacon)** 
-* **class [BeaconMeas](./class_beacon_meas)** 
-* **class [IBeacon](./class_i_beacon)** 
 * **struct [NavigationPoint](./struct_navigation_point)** 
-* **class [Trilateration](./class_trilateration)** 
 * **namespace [boost](./namespaceboost)** 
 * **namespace [navigine](./namespacenavigine)** 
     * **namespace [navigation_core](./namespacenavigine_1_1navigation__core)** 
@@ -27,7 +23,7 @@
         * **class [LevelEstimator](./classnavigine_1_1navigation__core_1_1_level_estimator)** 
         * **class [LevelEstimatorRadiomap](./classnavigine_1_1navigation__core_1_1_level_estimator_radiomap)** 
         * **class [LevelEstimatorTransmitters](./classnavigine_1_1navigation__core_1_1_level_estimator_transmitters)** 
-        * **class [LevelGeometry](./classnavigine_1_1navigation__core_1_1_level_geometry)** 
+        * **class [LevelGeometry](./classnavigine_1_1navigation__core_1_1_level_geometry)** <br>level geometry container 
         * **class [LevelHistory](./classnavigine_1_1navigation__core_1_1_level_history)** 
         * **struct [LevelSettings](./structnavigine_1_1navigation__core_1_1_level_settings)** 
         * **class [Likelihood](./classnavigine_1_1navigation__core_1_1_likelihood)** 
@@ -40,17 +36,14 @@
         * **struct [MotionInfo](./structnavigine_1_1navigation__core_1_1_motion_info)** 
         * **class [NavigationClient](./classnavigine_1_1navigation__core_1_1_navigation_client)** 
         * **class [NavigationClientImpl](./classnavigine_1_1navigation__core_1_1_navigation_client_impl)** 
-        * **struct [NavigationInput](./structnavigine_1_1navigation__core_1_1_navigation_input)** 
         * **struct [NavigationOutput](./structnavigine_1_1navigation__core_1_1_navigation_output)** 
         * **struct [NavigationSettings](./structnavigine_1_1navigation__core_1_1_navigation_settings)** 
         * **class [NavigationState](./classnavigine_1_1navigation__core_1_1_navigation_state)** 
         * **class [NavigationTimeSmoother](./classnavigine_1_1navigation__core_1_1_navigation_time_smoother)** 
-        * **class [NearestTransmitterPositionEstimator](./classnavigine_1_1navigation__core_1_1_nearest_transmitter_position_estimator)** 
         * **struct [NmeaMeasurementData](./structnavigine_1_1navigation__core_1_1_nmea_measurement_data)** 
         * **struct [Orientation](./structnavigine_1_1navigation__core_1_1_orientation)** 
         * **struct [PathlossModel](./structnavigine_1_1navigation__core_1_1_pathloss_model)** 
         * **class [Pedometer](./classnavigine_1_1navigation__core_1_1_pedometer)** 
-        * **struct [Point2D](./structnavigine_1_1navigation__core_1_1_point2_d)** 
         * **class [PolynomialFit](./classnavigine_1_1navigation__core_1_1_polynomial_fit)** 
         * **struct [Position](./structnavigine_1_1navigation__core_1_1_position)** 
         * **class [PositionEstimator](./classnavigine_1_1navigation__core_1_1_position_estimator)** 
@@ -62,14 +55,12 @@
         * **class [PositionSmootherAB](./classnavigine_1_1navigation__core_1_1_position_smoother_a_b)** 
         * **class [PositionSmootherLstsq](./classnavigine_1_1navigation__core_1_1_position_smoother_lstsq)** 
         * **class [Quaternion](./classnavigine_1_1navigation__core_1_1_quaternion)** 
-        * **struct [RadioMeasurement](./structnavigine_1_1navigation__core_1_1_radio_measurement)** 
         * **class [RadioMeasurementBuffer](./classnavigine_1_1navigation__core_1_1_radio_measurement_buffer)** 
         * **struct [RadioMeasurementData](./structnavigine_1_1navigation__core_1_1_radio_measurement_data)** 
         * **class [Radiomap](./classnavigine_1_1navigation__core_1_1_radiomap)** 
         * **struct [RefPointsTriangle](./structnavigine_1_1navigation__core_1_1_ref_points_triangle)** 
         * **struct [ReferencePoint](./structnavigine_1_1navigation__core_1_1_reference_point)** 
         * **class [SensorFusion](./classnavigine_1_1navigation__core_1_1_sensor_fusion)** 
-        * **struct [SensorMeasurement](./structnavigine_1_1navigation__core_1_1_sensor_measurement)** 
         * **struct [SensorMeasurementData](./structnavigine_1_1navigation__core_1_1_sensor_measurement_data)** 
         * **class [SigmaFilter](./classnavigine_1_1navigation__core_1_1_sigma_filter)** 
         * **struct [SignalStatistics](./structnavigine_1_1navigation__core_1_1_signal_statistics)** 
@@ -84,12 +75,10 @@
         * **struct [XYParticle](./structnavigine_1_1navigation__core_1_1_x_y_particle)** 
         * **struct [XYPoint](./structnavigine_1_1navigation__core_1_1_x_y_point)** 
         * **struct [XYZPoint](./structnavigine_1_1navigation__core_1_1_x_y_z_point)** 
-* **namespace [plot_angles](./namespaceplot__angles)** 
-* **namespace [plot_positions](./namespaceplot__positions)** 
 * **namespace [std](./namespacestd)** <br>STL namespace. 
 
 
 
 -------------------------------
 
-Updated on 2021-10-13 at 17:06:56 +0300
+Updated on 2021-11-09 at 15:07:06 +0300

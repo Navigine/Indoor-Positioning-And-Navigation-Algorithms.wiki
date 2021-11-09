@@ -1,4 +1,4 @@
-# include/navigine/navigation-core/logger.h
+# Indoor-Positioning-And-Navigation-Algorithms/include/navigine/navigation-core/logger.h
 
 
 
@@ -49,4 +49,4 @@ Copyright (c) 2019 Navigine.
 
 -------------------------------
 
-Updated on 2021-10-13 at 17:06:56 +0300
+Updated on 2021-11-09 at 15:07:06 +0300

@@ -9,7 +9,6 @@
 |                | Name           |
 | -------------- | -------------- |
 | | **[Orientation](./structnavigine_1_1navigation__core_1_1_orientation#function-orientation)**(double roll_, double pitch_, double yaw_, long long ts_) |
-| | **[Orientation](./structnavigine_1_1navigation__core_1_1_orientation#function-orientation)**(double roll_, double pitch_, double yaw_, long long ts_) |
 
 ## Public Attributes
 
@@ -21,18 +20,6 @@
 | long long | **[ts](./structnavigine_1_1navigation__core_1_1_orientation#variable-ts)**  |
 
 ## Public Functions Documentation
-
-### function Orientation
-
-```cpp
-inline Orientation(
-    double roll_,
-    double pitch_,
-    double yaw_,
-    long long ts_
-)
-```
-
 
 ### function Orientation
 
@@ -78,4 +65,4 @@ long long ts = 0;
 
 -------------------------------
 
-Updated on 2021-10-13 at 17:06:56 +0300
+Updated on 2021-11-09 at 15:07:06 +0300

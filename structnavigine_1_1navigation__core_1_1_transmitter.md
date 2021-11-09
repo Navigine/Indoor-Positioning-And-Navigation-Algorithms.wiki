@@ -4,12 +4,6 @@
 
  [More...](#detailed-description)
 
-## Public Types
-
-|                | Name           |
-| -------------- | -------------- |
-| enum class| **[Type](./structnavigine_1_1navigation__core_1_1_transmitter#enum-type)** { WIFI, BEACON} |
-
 ## Public Functions
 
 |                | Name           |
@@ -17,7 +11,6 @@
 | | **[Transmitter](./structnavigine_1_1navigation__core_1_1_transmitter#function-transmitter)**() =default |
 | | **[Transmitter](./structnavigine_1_1navigation__core_1_1_transmitter#function-transmitter)**(TransmitterId _id, Point _p, [PathlossModel](./structnavigine_1_1navigation__core_1_1_pathloss_model) _model, TransmitterType _type) |
 | bool | **[operator==](./structnavigine_1_1navigation__core_1_1_transmitter#function-operator==)**(const [Transmitter](./structnavigine_1_1navigation__core_1_1_transmitter) & tx) const |
-| bool | **[operator<](./structnavigine_1_1navigation__core_1_1_transmitter#function-operator<)**(const [Transmitter](./structnavigine_1_1navigation__core_1_1_transmitter) & tx) const |
 | bool | **[operator<](./structnavigine_1_1navigation__core_1_1_transmitter#function-operator<)**(const [Transmitter](./structnavigine_1_1navigation__core_1_1_transmitter) & tx) const |
 
 ## Public Attributes
@@ -28,10 +21,6 @@
 | Point | **[point](./structnavigine_1_1navigation__core_1_1_transmitter#variable-point)**  |
 | [PathlossModel](./structnavigine_1_1navigation__core_1_1_pathloss_model) | **[pathlossModel](./structnavigine_1_1navigation__core_1_1_transmitter#variable-pathlossmodel)**  |
 | TransmitterType | **[type](./structnavigine_1_1navigation__core_1_1_transmitter#variable-type)**  |
-| std::string | **[id](./structnavigine_1_1navigation__core_1_1_transmitter#variable-id)**  |
-| double | **[x](./structnavigine_1_1navigation__core_1_1_transmitter#variable-x)**  |
-| double | **[y](./structnavigine_1_1navigation__core_1_1_transmitter#variable-y)**  |
-| Type | **[type](./structnavigine_1_1navigation__core_1_1_transmitter#variable-type)**  |
 
 ## Detailed Description
 
@@ -39,18 +28,6 @@
 template <typename Point >
 struct navigine::navigation_core::Transmitter;
 ```
-
-## Public Types Documentation
-
-### enum Type
-
-| Enumerator | Value | Description |
-| ---------- | ----- | ----------- |
-| WIFI | |   |
-| BEACON | |   |
-
-
-
 
 ## Public Functions Documentation
 
@@ -77,15 +54,6 @@ inline Transmitter(
 
 ```cpp
 inline bool operator==(
-    const Transmitter & tx
-) const
-```
-
-
-### function operator<
-
-```cpp
-inline bool operator<(
     const Transmitter & tx
 ) const
 ```
@@ -130,34 +98,6 @@ TransmitterType type;
 ```
 
 
-### variable id
-
-```cpp
-std::string id;
-```
-
-
-### variable x
-
-```cpp
-double x;
-```
-
-
-### variable y
-
-```cpp
-double y;
-```
-
-
-### variable type
-
-```cpp
-Type type;
-```
-
-
 -------------------------------
 
-Updated on 2021-10-13 at 17:06:56 +0300
+Updated on 2021-11-09 at 15:07:06 +0300

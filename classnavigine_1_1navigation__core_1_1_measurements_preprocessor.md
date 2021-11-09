@@ -15,15 +15,11 @@ Inherits from boost::static_visitor<>
 | long long | **[getCurrentTs](./classnavigine_1_1navigation__core_1_1_measurements_preprocessor#function-getcurrentts)**() const |
 | long long | **[getLastSignalTs](./classnavigine_1_1navigation__core_1_1_measurements_preprocessor#function-getlastsignalts)**() const |
 | RadioMeasurementsData | **[extractRadioMeasurements](./classnavigine_1_1navigation__core_1_1_measurements_preprocessor#function-extractradiomeasurements)**(long long lastStepTime) |
-| [SensorMeasurement](./structnavigine_1_1navigation__core_1_1_sensor_measurement) | **[getValidSensor](./classnavigine_1_1navigation__core_1_1_measurements_preprocessor#function-getvalidsensor)**() const |
+| [SensorMeasurement](./structnavigine_1_1navigation__core_1_1_measurement_data_with_time_stamp) | **[getValidSensor](./classnavigine_1_1navigation__core_1_1_measurements_preprocessor#function-getvalidsensor)**() const |
 | [NmeaMeasurement](./structnavigine_1_1navigation__core_1_1_measurement_data_with_time_stamp) | **[getCurrentNmea](./classnavigine_1_1navigation__core_1_1_measurements_preprocessor#function-getcurrentnmea)**() const |
 | void | **[operator()](./classnavigine_1_1navigation__core_1_1_measurements_preprocessor#function-operator())**(const [RadioMeasurementData](./structnavigine_1_1navigation__core_1_1_radio_measurement_data) & measurement) |
 | void | **[operator()](./classnavigine_1_1navigation__core_1_1_measurements_preprocessor#function-operator())**(const [SensorMeasurementData](./structnavigine_1_1navigation__core_1_1_sensor_measurement_data) & measurement) |
 | void | **[operator()](./classnavigine_1_1navigation__core_1_1_measurements_preprocessor#function-operator())**(const [NmeaMeasurementData](./structnavigine_1_1navigation__core_1_1_nmea_measurement_data) & measurement) |
-| | **[MeasurementsPreprocessor](./classnavigine_1_1navigation__core_1_1_measurements_preprocessor#function-measurementspreprocessor)**(double sigAverageTimeSec =3.0, double sigWindowShiftSec =2.0, bool useWifi =true, bool useBle =true) |
-| void | **[update](./classnavigine_1_1navigation__core_1_1_measurements_preprocessor#function-update)**(const [RadioMeasurement](./structnavigine_1_1navigation__core_1_1_radio_measurement) & msr) |
-| long long | **[getCurrentTs](./classnavigine_1_1navigation__core_1_1_measurements_preprocessor#function-getcurrentts)**() const |
-| std::vector< [RadioMeasurement](./structnavigine_1_1navigation__core_1_1_radio_measurement) > | **[extractRadioMeasurements](./classnavigine_1_1navigation__core_1_1_measurements_preprocessor#function-extractradiomeasurements)**() |
 
 ## Public Functions Documentation
 
@@ -110,41 +106,6 @@ void operator()(
 ```
 
 
-### function MeasurementsPreprocessor
-
-```cpp
-MeasurementsPreprocessor(
-    double sigAverageTimeSec =3.0,
-    double sigWindowShiftSec =2.0,
-    bool useWifi =true,
-    bool useBle =true
-)
-```
-
-
-### function update
-
-```cpp
-void update(
-    const RadioMeasurement & msr
-)
-```
-
-
-### function getCurrentTs
-
-```cpp
-long long getCurrentTs() const
-```
-
-
-### function extractRadioMeasurements
-
-```cpp
-std::vector< RadioMeasurement > extractRadioMeasurements()
-```
-
-
 -------------------------------
 
-Updated on 2021-10-13 at 17:06:55 +0300
+Updated on 2021-11-09 at 15:07:06 +0300

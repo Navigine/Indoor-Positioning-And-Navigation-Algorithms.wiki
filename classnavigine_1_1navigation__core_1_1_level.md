@@ -8,10 +8,10 @@
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[Level](./classnavigine_1_1navigation__core_1_1_level#function-level)**(const LevelId & id, const [GeoPoint](./structnavigine_1_1navigation__core_1_1_geo_point) & bindingPoint) |
-| void | **[addTransmitters](./classnavigine_1_1navigation__core_1_1_level#function-addtransmitters)**(const XYZTransmitters & transmitters) |
-| void | **[setReferencePoints](./classnavigine_1_1navigation__core_1_1_level#function-setreferencepoints)**(const XYReferencePoints & referencePoints) |
-| void | **[setGraph](./classnavigine_1_1navigation__core_1_1_level#function-setgraph)**(const [Graph](./classnavigine_1_1navigation__core_1_1_graph)< [XYPoint](./structnavigine_1_1navigation__core_1_1_x_y_point) > & graph) |
+| | **[Level](./classnavigine_1_1navigation__core_1_1_level#function-level)**(const LevelId & id, const [GeoPoint](./structnavigine_1_1navigation__core_1_1_geo_point) & bindingPoint)<br>Construct a new [Level](./classnavigine_1_1navigation__core_1_1_level) object.  |
+| void | **[addTransmitters](./classnavigine_1_1navigation__core_1_1_level#function-addtransmitters)**(const XYZTransmitters & transmitters)<br>add transmitters location and parameters to the level map  |
+| void | **[setReferencePoints](./classnavigine_1_1navigation__core_1_1_level#function-setreferencepoints)**(const XYReferencePoints & referencePoints)<br>Set the Reference Points object.  |
+| void | **[setGraph](./classnavigine_1_1navigation__core_1_1_level#function-setgraph)**(const [Graph](./classnavigine_1_1navigation__core_1_1_graph)< [XYPoint](./structnavigine_1_1navigation__core_1_1_x_y_point) > & graph)<br>Add the [Graph](./classnavigine_1_1navigation__core_1_1_graph) object to the [Level](./classnavigine_1_1navigation__core_1_1_level).  |
 | void | **[setGeometry](./classnavigine_1_1navigation__core_1_1_level#function-setgeometry)**(const [LevelGeometry](./classnavigine_1_1navigation__core_1_1_level_geometry) & levelGeometry) |
 | const LevelId & | **[id](./classnavigine_1_1navigation__core_1_1_level#function-id)**() const |
 | const [GeoPoint](./structnavigine_1_1navigation__core_1_1_geo_point) & | **[bindingPoint](./classnavigine_1_1navigation__core_1_1_level#function-bindingpoint)**() const |
@@ -32,6 +32,13 @@ inline Level(
 )
 ```
 
+Construct a new [Level](./classnavigine_1_1navigation__core_1_1_level) object. 
+
+**Parameters**: 
+
+  * **id** - {type} 
+  * **bindingPoint** - {type} 
+
 
 ### function addTransmitters
 
@@ -40,6 +47,12 @@ void addTransmitters(
     const XYZTransmitters & transmitters
 )
 ```
+
+add transmitters location and parameters to the level map 
+
+**Parameters**: 
+
+  * **transmitters** - {type} 
 
 
 ### function setReferencePoints
@@ -50,6 +63,16 @@ void setReferencePoints(
 )
 ```
 
+Set the Reference Points object. 
+
+**Parameters**: 
+
+  * **referencePoints** - {type}
+
+
+
+used during integration phase when transmitters locations are not known 
+
 
 ### function setGraph
 
@@ -58,6 +81,16 @@ void setGraph(
     const Graph< XYPoint > & graph
 )
 ```
+
+Add the [Graph](./classnavigine_1_1navigation__core_1_1_graph) object to the [Level](./classnavigine_1_1navigation__core_1_1_level). 
+
+**Parameters**: 
+
+  * **graph** - {type}
+
+
+
+graph connects zones with allowed motion 
 
 
 ### function setGeometry
@@ -124,4 +157,4 @@ const LevelGeometry & geometry() const
 
 -------------------------------
 
-Updated on 2021-10-13 at 17:06:55 +0300
+Updated on 2021-11-09 at 15:07:06 +0300

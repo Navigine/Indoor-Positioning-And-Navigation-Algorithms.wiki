@@ -12,10 +12,7 @@
 |                | Name           |
 | -------------- | -------------- |
 | | **[Pedometer](./classnavigine_1_1navigation__core_1_1_pedometer#function-pedometer)**() =default |
-| void | **[update](./classnavigine_1_1navigation__core_1_1_pedometer#function-update)**(const [SensorMeasurement](./structnavigine_1_1navigation__core_1_1_sensor_measurement) & accMsr) |
-| std::deque< [Step](./structnavigine_1_1navigation__core_1_1_step) > | **[calculateSteps](./classnavigine_1_1navigation__core_1_1_pedometer#function-calculatesteps)**() |
-| | **[Pedometer](./classnavigine_1_1navigation__core_1_1_pedometer#function-pedometer)**() =default |
-| void | **[update](./classnavigine_1_1navigation__core_1_1_pedometer#function-update)**(const std::vector< [SensorMeasurement](./structnavigine_1_1navigation__core_1_1_sensor_measurement) > & accMsrs) |
+| void | **[update](./classnavigine_1_1navigation__core_1_1_pedometer#function-update)**(const [SensorMeasurement](./structnavigine_1_1navigation__core_1_1_measurement_data_with_time_stamp) & accMsr) |
 | std::deque< [Step](./structnavigine_1_1navigation__core_1_1_step) > | **[calculateSteps](./classnavigine_1_1navigation__core_1_1_pedometer#function-calculatesteps)**() |
 
 ## Detailed Description
@@ -52,29 +49,6 @@ std::deque< Step > calculateSteps()
 ```
 
 
-### function Pedometer
-
-```cpp
-Pedometer() =default
-```
-
-
-### function update
-
-```cpp
-void update(
-    const std::vector< SensorMeasurement > & accMsrs
-)
-```
-
-
-### function calculateSteps
-
-```cpp
-std::deque< Step > calculateSteps()
-```
-
-
 -------------------------------
 
-Updated on 2021-10-13 at 17:06:56 +0300
+Updated on 2021-11-09 at 15:07:06 +0300

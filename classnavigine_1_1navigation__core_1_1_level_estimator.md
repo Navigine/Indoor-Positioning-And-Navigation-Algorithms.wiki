@@ -12,7 +12,7 @@ Inherited by [LevelEstimatorRadiomap](./classnavigine_1_1navigation__core_1_1_le
 | -------------- | -------------- |
 | | **[LevelEstimator](./classnavigine_1_1navigation__core_1_1_level_estimator#function-levelestimator)**(const [NavigationSettings](./structnavigine_1_1navigation__core_1_1_navigation_settings) & navProps) |
 | virtual | **[~LevelEstimator](./classnavigine_1_1navigation__core_1_1_level_estimator#function-~levelestimator)**() |
-| LevelId | **[calculateLevel](./classnavigine_1_1navigation__core_1_1_level_estimator#function-calculatelevel)**(const RadioMeasurementsData & radioMsr, const [SensorMeasurement](./structnavigine_1_1navigation__core_1_1_sensor_measurement) & sensorMsr) |
+| LevelId | **[calculateLevel](./classnavigine_1_1navigation__core_1_1_level_estimator#function-calculatelevel)**(const RadioMeasurementsData & radioMsr, const [SensorMeasurement](./structnavigine_1_1navigation__core_1_1_measurement_data_with_time_stamp) & sensorMsr) |
 
 ## Protected Functions
 
@@ -64,4 +64,4 @@ virtual LevelId detectCurrentLevel(
 
 -------------------------------
 
-Updated on 2021-10-13 at 17:06:55 +0300
+Updated on 2021-11-09 at 15:07:06 +0300

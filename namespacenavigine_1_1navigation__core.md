@@ -21,7 +21,7 @@
 | class | **[navigine::navigation_core::LevelEstimator](./classnavigine_1_1navigation__core_1_1_level_estimator)**  |
 | class | **[navigine::navigation_core::LevelEstimatorRadiomap](./classnavigine_1_1navigation__core_1_1_level_estimator_radiomap)**  |
 | class | **[navigine::navigation_core::LevelEstimatorTransmitters](./classnavigine_1_1navigation__core_1_1_level_estimator_transmitters)**  |
-| class | **[navigine::navigation_core::LevelGeometry](./classnavigine_1_1navigation__core_1_1_level_geometry)**  |
+| class | **[navigine::navigation_core::LevelGeometry](./classnavigine_1_1navigation__core_1_1_level_geometry)** <br>level geometry container  |
 | class | **[navigine::navigation_core::LevelHistory](./classnavigine_1_1navigation__core_1_1_level_history)**  |
 | struct | **[navigine::navigation_core::LevelSettings](./structnavigine_1_1navigation__core_1_1_level_settings)**  |
 | class | **[navigine::navigation_core::Likelihood](./classnavigine_1_1navigation__core_1_1_likelihood)**  |
@@ -34,17 +34,14 @@
 | struct | **[navigine::navigation_core::MotionInfo](./structnavigine_1_1navigation__core_1_1_motion_info)**  |
 | class | **[navigine::navigation_core::NavigationClient](./classnavigine_1_1navigation__core_1_1_navigation_client)**  |
 | class | **[navigine::navigation_core::NavigationClientImpl](./classnavigine_1_1navigation__core_1_1_navigation_client_impl)**  |
-| struct | **[navigine::navigation_core::NavigationInput](./structnavigine_1_1navigation__core_1_1_navigation_input)**  |
 | struct | **[navigine::navigation_core::NavigationOutput](./structnavigine_1_1navigation__core_1_1_navigation_output)**  |
 | struct | **[navigine::navigation_core::NavigationSettings](./structnavigine_1_1navigation__core_1_1_navigation_settings)**  |
 | class | **[navigine::navigation_core::NavigationState](./classnavigine_1_1navigation__core_1_1_navigation_state)**  |
 | class | **[navigine::navigation_core::NavigationTimeSmoother](./classnavigine_1_1navigation__core_1_1_navigation_time_smoother)**  |
-| class | **[navigine::navigation_core::NearestTransmitterPositionEstimator](./classnavigine_1_1navigation__core_1_1_nearest_transmitter_position_estimator)**  |
 | struct | **[navigine::navigation_core::NmeaMeasurementData](./structnavigine_1_1navigation__core_1_1_nmea_measurement_data)**  |
 | struct | **[navigine::navigation_core::Orientation](./structnavigine_1_1navigation__core_1_1_orientation)**  |
 | struct | **[navigine::navigation_core::PathlossModel](./structnavigine_1_1navigation__core_1_1_pathloss_model)**  |
 | class | **[navigine::navigation_core::Pedometer](./classnavigine_1_1navigation__core_1_1_pedometer)**  |
-| struct | **[navigine::navigation_core::Point2D](./structnavigine_1_1navigation__core_1_1_point2_d)**  |
 | class | **[navigine::navigation_core::PolynomialFit](./classnavigine_1_1navigation__core_1_1_polynomial_fit)**  |
 | struct | **[navigine::navigation_core::Position](./structnavigine_1_1navigation__core_1_1_position)**  |
 | class | **[navigine::navigation_core::PositionEstimator](./classnavigine_1_1navigation__core_1_1_position_estimator)**  |
@@ -57,13 +54,11 @@
 | class | **[navigine::navigation_core::PositionSmootherLstsq](./classnavigine_1_1navigation__core_1_1_position_smoother_lstsq)**  |
 | class | **[navigine::navigation_core::Quaternion](./classnavigine_1_1navigation__core_1_1_quaternion)**  |
 | class | **[navigine::navigation_core::Radiomap](./classnavigine_1_1navigation__core_1_1_radiomap)**  |
-| struct | **[navigine::navigation_core::RadioMeasurement](./structnavigine_1_1navigation__core_1_1_radio_measurement)**  |
 | class | **[navigine::navigation_core::RadioMeasurementBuffer](./classnavigine_1_1navigation__core_1_1_radio_measurement_buffer)**  |
 | struct | **[navigine::navigation_core::RadioMeasurementData](./structnavigine_1_1navigation__core_1_1_radio_measurement_data)**  |
 | struct | **[navigine::navigation_core::ReferencePoint](./structnavigine_1_1navigation__core_1_1_reference_point)**  |
 | struct | **[navigine::navigation_core::RefPointsTriangle](./structnavigine_1_1navigation__core_1_1_ref_points_triangle)**  |
 | class | **[navigine::navigation_core::SensorFusion](./classnavigine_1_1navigation__core_1_1_sensor_fusion)**  |
-| struct | **[navigine::navigation_core::SensorMeasurement](./structnavigine_1_1navigation__core_1_1_sensor_measurement)**  |
 | struct | **[navigine::navigation_core::SensorMeasurementData](./structnavigine_1_1navigation__core_1_1_sensor_measurement_data)**  |
 | class | **[navigine::navigation_core::SigmaFilter](./classnavigine_1_1navigation__core_1_1_sigma_filter)**  |
 | struct | **[navigine::navigation_core::SignalStatistics](./structnavigine_1_1navigation__core_1_1_signal_statistics)**  |
@@ -110,8 +105,6 @@
 | using [MeasurementDataWithTimeStamp](./structnavigine_1_1navigation__core_1_1_measurement_data_with_time_stamp)< [SensorMeasurementData](./structnavigine_1_1navigation__core_1_1_sensor_measurement_data) > | **[SensorMeasurement](./namespacenavigine_1_1navigation__core#using-sensormeasurement)**  |
 | using [MeasurementDataWithTimeStamp](./structnavigine_1_1navigation__core_1_1_measurement_data_with_time_stamp)< [NmeaMeasurementData](./structnavigine_1_1navigation__core_1_1_nmea_measurement_data) > | **[NmeaMeasurement](./namespacenavigine_1_1navigation__core#using-nmeameasurement)**  |
 | using [MeasurementDataWithTimeStamp](./structnavigine_1_1navigation__core_1_1_measurement_data_with_time_stamp)< [RadioMeasurementData](./structnavigine_1_1navigation__core_1_1_radio_measurement_data) > | **[RadioMeasurement](./namespacenavigine_1_1navigation__core#using-radiomeasurement)**  |
-| using std::vector< [RadioMeasurement](./structnavigine_1_1navigation__core_1_1_radio_measurement) > | **[RadioMeasurements](./namespacenavigine_1_1navigation__core#using-radiomeasurements)**  |
-| typedef std::vector< [Transmitter](./structnavigine_1_1navigation__core_1_1_transmitter) > | **[Transmitters](./namespacenavigine_1_1navigation__core#typedef-transmitters)**  |
 
 ## Functions
 
@@ -145,7 +138,7 @@
 | bool | **[CheckIntersection](./namespacenavigine_1_1navigation__core#function-checkintersection)**(double ax, double ay, double bx, double by, double cx, double cy, double dx, double dy) |
 | bool | **[PointOnLine](./namespacenavigine_1_1navigation__core#function-pointonline)**(double x, double y, double x1, double y1, double x2, double y2) |
 | bool | **[XRayIntersectsLine](./namespacenavigine_1_1navigation__core#function-xrayintersectsline)**(double x, double y, double x1, double y1, double x2, double y2) |
-| std::map< LevelId, std::vector< [RefPointsTriangle](./structnavigine_1_1navigation__core_1_1_ref_points_triangle) > > | **[triangulate](./namespacenavigine_1_1navigation__core#function-triangulate)**(const std::shared_ptr< [LevelCollector](./classnavigine_1_1navigation__core_1_1_level_collector) > & levelCollector)<br>triangulate my paprams lzvnejvljbled  |
+| std::map< LevelId, std::vector< [RefPointsTriangle](./structnavigine_1_1navigation__core_1_1_ref_points_triangle) > > | **[triangulate](./namespacenavigine_1_1navigation__core#function-triangulate)**(const std::shared_ptr< [LevelCollector](./classnavigine_1_1navigation__core_1_1_level_collector) > & levelCollector) |
 | std::map< LevelId, std::multimap< TransmitterId, std::pair< ReferencePointId, [SignalStatistics](./structnavigine_1_1navigation__core_1_1_signal_statistics) > > > | **[getLevelsRadiomaps](./namespacenavigine_1_1navigation__core#function-getlevelsradiomaps)**(const std::shared_ptr< [LevelCollector](./classnavigine_1_1navigation__core_1_1_level_collector) > & levelCollector) |
 | std::map< LevelId, std::set< TransmitterId > > | **[getLevelReferenceTransmittersMap](./namespacenavigine_1_1navigation__core#function-getlevelreferencetransmittersmap)**(const std::shared_ptr< [LevelCollector](./classnavigine_1_1navigation__core_1_1_level_collector) > & levelCollector) |
 | std::map< ReferencePointId, double > | **[calcRpWeightsKnn](./namespacenavigine_1_1navigation__core#function-calcrpweightsknn)**(const std::multimap< TransmitterId, std::pair< ReferencePointId, [SignalStatistics](./structnavigine_1_1navigation__core_1_1_signal_statistics) > > & radiomap, const RadioMeasurementsData & msr, bool useDiffMode =true) |
@@ -164,8 +157,6 @@
 | [Quaternion](./classnavigine_1_1navigation__core_1_1_quaternion) | **[operator*](./namespacenavigine_1_1navigation__core#function-operator*)**(const double & scale, [Quaternion](./classnavigine_1_1navigation__core_1_1_quaternion) l_q) |
 | [Quaternion](./classnavigine_1_1navigation__core_1_1_quaternion) | **[operator*](./namespacenavigine_1_1navigation__core#function-operator*)**([Quaternion](./classnavigine_1_1navigation__core_1_1_quaternion) q1, const [Quaternion](./classnavigine_1_1navigation__core_1_1_quaternion) & q2) |
 | std::vector< [Triangle](./classnavigine_1_1navigation__core_1_1_triangle) > | **[TriangulateVertices](./namespacenavigine_1_1navigation__core#function-triangulatevertices)**(const std::vector< [TriangleVertex](./structnavigine_1_1navigation__core_1_1_triangle_vertex) > & vertices, double maxedge) |
-| bool | **[operator==](./namespacenavigine_1_1navigation__core#function-operator==)**(const [Vector3d](./structnavigine_1_1navigation__core_1_1_vector3d) & v1, const [Vector3d](./structnavigine_1_1navigation__core_1_1_vector3d) & v2) |
-| bool | **[operator!=](./namespacenavigine_1_1navigation__core#function-operator!=)**(const [Vector3d](./structnavigine_1_1navigation__core_1_1_vector3d) & v1, const [Vector3d](./structnavigine_1_1navigation__core_1_1_vector3d) & v2) |
 
 ## Attributes
 
@@ -395,20 +386,6 @@ using NmeaMeasurement =  MeasurementDataWithTimeStamp<NmeaMeasurementData>;
 
 ```cpp
 using RadioMeasurement =  MeasurementDataWithTimeStamp<RadioMeasurementData>;
-```
-
-
-### using RadioMeasurements
-
-```cpp
-using RadioMeasurements =  std::vector<RadioMeasurement>;
-```
-
-
-### typedef Transmitters
-
-```cpp
-typedef std::vector<Transmitter> Transmitters;
 ```
 
 
@@ -745,14 +722,6 @@ std::map< LevelId, std::vector< RefPointsTriangle > > triangulate(
 )
 ```
 
-triangulate my paprams lzvnejvljbled 
-
-**Parameters**: 
-
-  * **levelCollector** param odsoubod 
-
-
-**Return**: std::map<LevelId, std::vector<RefPointsTriangle>> 
 
 ### function getLevelsRadiomaps
 
@@ -946,26 +915,6 @@ std::vector< Triangle > TriangulateVertices(
 ```
 
 
-### function operator==
-
-```cpp
-inline bool operator==(
-    const Vector3d & v1,
-    const Vector3d & v2
-)
-```
-
-
-### function operator!=
-
-```cpp
-inline bool operator!=(
-    const Vector3d & v1,
-    const Vector3d & v2
-)
-```
-
-
 
 ## Attributes Documentation
 
@@ -1044,4 +993,4 @@ static const int INVALID_PARAMETER_IN_JSON_FILE = 27;
 
 -------------------------------
 
-Updated on 2021-10-13 at 17:06:55 +0300
+Updated on 2021-11-09 at 15:07:06 +0300

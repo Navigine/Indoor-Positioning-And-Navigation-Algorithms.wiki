@@ -11,7 +11,7 @@ Inherits from [LevelEstimator](./classnavigine_1_1navigation__core_1_1_level_est
 |                | Name           |
 | -------------- | -------------- |
 | | **[LevelEstimatorTransmitters](./classnavigine_1_1navigation__core_1_1_level_estimator_transmitters#function-levelestimatortransmitters)**(const std::shared_ptr< [LevelCollector](./classnavigine_1_1navigation__core_1_1_level_collector) > & levelCollector, const [NavigationSettings](./structnavigine_1_1navigation__core_1_1_navigation_settings) & navProps) |
-| LevelId | **[calculateLevel](./classnavigine_1_1navigation__core_1_1_level_estimator_transmitters#function-calculatelevel)**(const RadioMeasurementsData & radioMsr, const [SensorMeasurement](./structnavigine_1_1navigation__core_1_1_sensor_measurement) & sensorMsr) |
+| LevelId | **[calculateLevel](./classnavigine_1_1navigation__core_1_1_level_estimator_transmitters#function-calculatelevel)**(const RadioMeasurementsData & radioMsr, const [SensorMeasurement](./structnavigine_1_1navigation__core_1_1_measurement_data_with_time_stamp) & sensorMsr) |
 
 ## Protected Functions
 
@@ -67,4 +67,4 @@ virtual LevelId detectCurrentLevel(
 
 -------------------------------
 
-Updated on 2021-10-13 at 17:06:55 +0300
+Updated on 2021-11-09 at 15:07:06 +0300

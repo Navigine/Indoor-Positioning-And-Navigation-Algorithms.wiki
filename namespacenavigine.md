@@ -111,10 +111,6 @@ position_estimator_outdoor.h
 
 Copyright (c) 2018 Navigine.
 
-position_estimator_zone.h
-
-Copyright (c) 2017 Navigine.
-
 navigation_time_smoother.h
 
 Copyright (c) 2018 Navigine.
@@ -146,4 +142,4 @@ Copyright (c) 2018 Navigine.
 
 -------------------------------
 
-Updated on 2021-10-13 at 17:06:55 +0300
+Updated on 2021-11-09 at 15:07:06 +0300

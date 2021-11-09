@@ -11,11 +11,7 @@
 | | **[RadioMeasurementBuffer](./classnavigine_1_1navigation__core_1_1_radio_measurement_buffer#function-radiomeasurementbuffer)**(const [RadioMeasurementBuffer](./classnavigine_1_1navigation__core_1_1_radio_measurement_buffer) & ) =default |
 | | **[RadioMeasurementBuffer](./classnavigine_1_1navigation__core_1_1_radio_measurement_buffer#function-radiomeasurementbuffer)**(long long radioKeepPeriodMs, long long sigWindowShiftMs, long long stopDetectionTime, double rssiBias, bool useStops) |
 | RadioMeasurementsData | **[extractMeasurements](./classnavigine_1_1navigation__core_1_1_radio_measurement_buffer#function-extractmeasurements)**(long long lastStepTime) |
-| void | **[addMeasurement](./classnavigine_1_1navigation__core_1_1_radio_measurement_buffer#function-addmeasurement)**(const [RadioMeasurement](./structnavigine_1_1navigation__core_1_1_radio_measurement) & msr) |
-| | **[RadioMeasurementBuffer](./classnavigine_1_1navigation__core_1_1_radio_measurement_buffer#function-radiomeasurementbuffer)**() =default |
-| | **[RadioMeasurementBuffer](./classnavigine_1_1navigation__core_1_1_radio_measurement_buffer#function-radiomeasurementbuffer)**(long long sigWindowShiftMs, long long radioKeepPeriodMs) |
-| std::vector< [RadioMeasurement](./structnavigine_1_1navigation__core_1_1_radio_measurement) > | **[extractMeasurements](./classnavigine_1_1navigation__core_1_1_radio_measurement_buffer#function-extractmeasurements)**() |
-| void | **[addMeasurements](./classnavigine_1_1navigation__core_1_1_radio_measurement_buffer#function-addmeasurements)**(long long messageTs, const std::vector< [RadioMeasurement](./structnavigine_1_1navigation__core_1_1_radio_measurement) > & signalEntries) |
+| void | **[addMeasurement](./classnavigine_1_1navigation__core_1_1_radio_measurement_buffer#function-addmeasurement)**(const [RadioMeasurement](./structnavigine_1_1navigation__core_1_1_measurement_data_with_time_stamp) & msr) |
 
 ## Public Functions Documentation
 
@@ -59,40 +55,6 @@ void addMeasurement(
 ```
 
 
-### function RadioMeasurementBuffer
-
-```cpp
-RadioMeasurementBuffer() =default
-```
-
-
-### function RadioMeasurementBuffer
-
-```cpp
-RadioMeasurementBuffer(
-    long long sigWindowShiftMs,
-    long long radioKeepPeriodMs
-)
-```
-
-
-### function extractMeasurements
-
-```cpp
-std::vector< RadioMeasurement > extractMeasurements()
-```
-
-
-### function addMeasurements
-
-```cpp
-void addMeasurements(
-    long long messageTs,
-    const std::vector< RadioMeasurement > & signalEntries
-)
-```
-
-
 -------------------------------
 
-Updated on 2021-10-13 at 17:06:56 +0300
+Updated on 2021-11-09 at 15:07:06 +0300

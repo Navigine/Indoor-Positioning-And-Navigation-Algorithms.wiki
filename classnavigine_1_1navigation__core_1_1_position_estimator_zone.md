@@ -10,8 +10,8 @@ Inherits from [PositionEstimator](./classnavigine_1_1navigation__core_1_1_positi
 
 |                | Name           |
 | -------------- | -------------- |
-| | **[PositionEstimatorZone](./classnavigine_1_1navigation__core_1_1_position_estimator_zone#function-positionestimatorzone)**(const std::shared_ptr< [LevelCollector](./classnavigine_1_1navigation__core_1_1_level_collector) > & levelCollector, const [NavigationSettings](./structnavigine_1_1navigation__core_1_1_navigation_settings) & navProps) |
-| virtual [Position](./structnavigine_1_1navigation__core_1_1_position) | **[calculatePosition](./classnavigine_1_1navigation__core_1_1_position_estimator_zone#function-calculateposition)**(const [Level](./classnavigine_1_1navigation__core_1_1_level) & level, long long ts, const RadioMeasurementsData & radioMsr, const [MotionInfo](./structnavigine_1_1navigation__core_1_1_motion_info) & motionInfo, NavigationStatus & retStatus) override |
+| | **[PositionEstimatorZone](./classnavigine_1_1navigation__core_1_1_position_estimator_zone#function-positionestimatorzone)**(const std::shared_ptr< [LevelCollector](./classnavigine_1_1navigation__core_1_1_level_collector) > & levelCollector, const [NavigationSettings](./structnavigine_1_1navigation__core_1_1_navigation_settings) & navProps)<br>Construct a new [Position](./structnavigine_1_1navigation__core_1_1_position) Estimator Zone object.  |
+| virtual [Position](./structnavigine_1_1navigation__core_1_1_position) | **[calculatePosition](./classnavigine_1_1navigation__core_1_1_position_estimator_zone#function-calculateposition)**(const [Level](./classnavigine_1_1navigation__core_1_1_level) & level, long long ts, const RadioMeasurementsData & radioMsr, const [MotionInfo](./structnavigine_1_1navigation__core_1_1_motion_info) & motionInfo, NavigationStatus & retStatus) override<br>get position from state, observations and map data  |
 | virtual void | **[reInit](./classnavigine_1_1navigation__core_1_1_position_estimator_zone#function-reinit)**() |
 | [NavigationState](./classnavigine_1_1navigation__core_1_1_navigation_state) | **[getParticleFilterState](./classnavigine_1_1navigation__core_1_1_position_estimator_zone#function-getparticlefilterstate)**() const |
 
@@ -44,6 +44,13 @@ PositionEstimatorZone(
 )
 ```
 
+Construct a new [Position](./structnavigine_1_1navigation__core_1_1_position) Estimator Zone object. 
+
+**Parameters**: 
+
+  * **levelCollector** - {type} 
+  * **navProps** - {type} 
+
 
 ### function calculatePosition
 
@@ -57,6 +64,18 @@ virtual Position calculatePosition(
 ) override
 ```
 
+get position from state, observations and map data 
+
+**Parameters**: 
+
+  * **level** - {type} 
+  * **ts** - {type} 
+  * **radioMsr** - {type} 
+  * **motionInfo** - {type} 
+  * **retStatus** - {type} 
+
+
+**Return**: [Position](./structnavigine_1_1navigation__core_1_1_position)
 
 **Reimplements**: [navigine::navigation_core::PositionEstimator::calculatePosition](./classnavigine_1_1navigation__core_1_1_position_estimator#function-calculateposition)
 
@@ -100,4 +119,4 @@ NavigationState mParticleFilterState;
 
 -------------------------------
 
-Updated on 2021-10-13 at 17:06:56 +0300
+Updated on 2021-11-09 at 15:07:06 +0300

@@ -10,8 +10,6 @@
 | -------------- | -------------- |
 | | **[Step](./structnavigine_1_1navigation__core_1_1_step#function-step)**() |
 | | **[Step](./structnavigine_1_1navigation__core_1_1_step#function-step)**(long long stepTs, double stepLength) |
-| | **[Step](./structnavigine_1_1navigation__core_1_1_step#function-step)**() |
-| | **[Step](./structnavigine_1_1navigation__core_1_1_step#function-step)**(long long stepTs, double stepLength) |
 
 ## Public Attributes
 
@@ -21,23 +19,6 @@
 | double | **[len](./structnavigine_1_1navigation__core_1_1_step#variable-len)**  |
 
 ## Public Functions Documentation
-
-### function Step
-
-```cpp
-inline Step()
-```
-
-
-### function Step
-
-```cpp
-inline Step(
-    long long stepTs,
-    double stepLength
-)
-```
-
 
 ### function Step
 
@@ -74,4 +55,4 @@ double len;
 
 -------------------------------
 
-Updated on 2021-10-13 at 17:06:56 +0300
+Updated on 2021-11-09 at 15:07:06 +0300

@@ -13,7 +13,6 @@ Inherits from [PositionSmoother](./classnavigine_1_1navigation__core_1_1_positio
 | | **[PositionSmootherLstsq](./classnavigine_1_1navigation__core_1_1_position_smoother_lstsq#function-positionsmootherlstsq)**(const [NavigationSettings](./structnavigine_1_1navigation__core_1_1_navigation_settings) & navProps) |
 | virtual [Position](./structnavigine_1_1navigation__core_1_1_position) | **[smoothPosition](./classnavigine_1_1navigation__core_1_1_position_smoother_lstsq#function-smoothposition)**([Position](./structnavigine_1_1navigation__core_1_1_position) pos, const [Level](./classnavigine_1_1navigation__core_1_1_level) & level) override |
 | virtual void | **[reset](./classnavigine_1_1navigation__core_1_1_position_smoother_lstsq#function-reset)**([Position](./structnavigine_1_1navigation__core_1_1_position) pos) override |
-| [Position](./structnavigine_1_1navigation__core_1_1_position) | **[smoothPosition](./classnavigine_1_1navigation__core_1_1_position_smoother_lstsq#function-smoothposition)**([Position](./structnavigine_1_1navigation__core_1_1_position) pos) |
 
 ## Additional inherited members
 
@@ -22,7 +21,6 @@ Inherits from [PositionSmoother](./classnavigine_1_1navigation__core_1_1_positio
 |                | Name           |
 | -------------- | -------------- |
 | virtual | **[~PositionSmoother](./classnavigine_1_1navigation__core_1_1_position_smoother#function-~positionsmoother)**() |
-| | **[PositionSmoother](./classnavigine_1_1navigation__core_1_1_position_smoother#function-positionsmoother)**(double smoothing =0.5) |
 
 
 ## Public Functions Documentation
@@ -61,15 +59,6 @@ virtual void reset(
 **Reimplements**: [navigine::navigation_core::PositionSmoother::reset](./classnavigine_1_1navigation__core_1_1_position_smoother#function-reset)
 
 
-### function smoothPosition
-
-```cpp
-Position smoothPosition(
-    Position pos
-)
-```
-
-
 -------------------------------
 
-Updated on 2021-10-13 at 17:06:56 +0300
+Updated on 2021-11-09 at 15:07:06 +0300

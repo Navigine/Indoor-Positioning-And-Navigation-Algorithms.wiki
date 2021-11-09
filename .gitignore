@@ -1186,3 +1186,58 @@ build/xml/md__c_o_d_e__o_f__c_o_n_d_u_c_t.xml
 build/xml/md__c_o_n_t_r_i_b_u_t_i_n_g.xml
 build/xml/md_include_navigine_navigation_core__c_h_a_n_g_e_l_o_g.xml
 build/xml/md_standalone_algorithms__system_description.xml
+build/dox2md.log
+build/doxy_u.log
+build/doxy.log
+build/html/md__indoor__positioning__and__navigation__algorithms_include_navigine_navigation_core__c_h_a_n_g_e_l_o_g.html
+build/xml/complementary__filter_8h.xml
+build/xml/md__indoor__positioning__and__navigation__algorithms_include_navigine_navigation_core__c_h_a_n_g_e_l_o_g.xml
+build/xml/measurement__preprocessor_8h.xml
+build/xml/pedometer_8h.xml
+build/xml/position__smoother_8h.xml
+build/xml/quaternion_8h.xml
+build/xml/transmitter_8h.xml
+build/xml/trilateration_8h.xml
+build/xml/vector3d_8h.xml
+draft/knn.html
+draft/knn.pdf
+draft/notes.md
+draft/position_smoother_ab (copy).html
+draft/position_smoother_ab.adoc
+draft/position_smoother_ab.html
+draft/position_smoother_ab.pdf
+draft/position_smoother_ab.zip
+draft/zone_pose_estimator.zip
+draft/img/5-10-2021-16-22-13-PM.png
+draft/img/5-10-2021-16-22-26-PM.png
+draft/img/5-10-2021-18-28-47-PM.png
+draft/img/5-10-2021-18-29-06-PM.png
+draft/img/5-10-2021-18-29-11-PM.png
+draft/img/ConfigVisualiser-KSM-Soderkulla-noSmoothing.mp4.gif
+draft/img/ConfigVisualiserKSMSoderkulla.mp4.gif
+draft/img/ezgif.com-gif-maker(1).gif
+draft/img/ezgif.com-gif-maker(2).gif
+draft/img/increased-averaging-time.png
+draft/img/no-smoothing-bad-log.png
+draft/img/qtviz_screencast_00007.mp4
+draft/img/qtviz_screencast_00009.mp4
+draft/img/Screenshot from 2021-10-01 14-46-30.png
+draft/img/Screenshot from 2021-10-01 14-47-08.png
+draft/img/Screenshot from 2021-10-01 14-56-33.png
+draft/img/smoothed.png
+draft/zone_pose_estimator/position_estimator_zone (copy).html
+draft/zone_pose_estimator/position_estimator_zone (copy).md
+draft/zone_pose_estimator/position_estimator_zone.adoc
+draft/zone_pose_estimator/position_estimator_zone.html
+draft/zone_pose_estimator/position_estimator_zone.md
+draft/zone_pose_estimator/position_estimator_zone.xml
+draft/zone_pose_estimator/zone.md
+draft/zone_pose_estimator/img/5-10-2021-16-22-13-PM.png
+draft/zone_pose_estimator/img/5-10-2021-16-22-26-PM.png
+draft/zone_pose_estimator/img/ConfigVisualiser-KSM-Soderkulla-noSmoothing.mp4.gif
+draft/zone_pose_estimator/img/ConfigVisualiserKSMSoderkulla.mp4.gif
+draft/zone_pose_estimator/img/increased-averaging-time.png
+draft/zone_pose_estimator/img/no-smoothing-bad-log.png
+draft/zone_pose_estimator/img/Screenshot from 2021-10-01 14-46-30.png
+draft/zone_pose_estimator/img/Screenshot from 2021-10-01 14-47-08.png
+draft/zone_pose_estimator/img/Screenshot from 2021-10-01 14-56-33.png

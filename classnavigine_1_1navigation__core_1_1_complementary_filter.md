@@ -14,15 +14,8 @@
 | double | **[getDeviceAzimuth](./classnavigine_1_1navigation__core_1_1_complementary_filter#function-getdeviceazimuth)**() const |
 | double | **[getGyroHeading](./classnavigine_1_1navigation__core_1_1_complementary_filter#function-getgyroheading)**() const |
 | [Orientation](./structnavigine_1_1navigation__core_1_1_orientation) | **[getFusedOrientation](./classnavigine_1_1navigation__core_1_1_complementary_filter#function-getfusedorientation)**() const |
-| void | **[update](./classnavigine_1_1navigation__core_1_1_complementary_filter#function-update)**(const [SensorMeasurement](./structnavigine_1_1navigation__core_1_1_sensor_measurement) & msr) |
+| void | **[update](./classnavigine_1_1navigation__core_1_1_complementary_filter#function-update)**(const [SensorMeasurement](./structnavigine_1_1navigation__core_1_1_measurement_data_with_time_stamp) & msr) |
 | bool | **[isDeviceAzimuthOutdated](./classnavigine_1_1navigation__core_1_1_complementary_filter#function-isdeviceazimuthoutdated)**() const |
-| | **[ComplementaryFilter](./classnavigine_1_1navigation__core_1_1_complementary_filter#function-complementaryfilter)**() |
-| | **[ComplementaryFilter](./classnavigine_1_1navigation__core_1_1_complementary_filter#function-complementaryfilter)**(double Ka, double Km, double Ki) |
-| double | **[getMagneticAzimuth](./classnavigine_1_1navigation__core_1_1_complementary_filter#function-getmagneticazimuth)**() const |
-| double | **[getFusedAzimuth](./classnavigine_1_1navigation__core_1_1_complementary_filter#function-getfusedazimuth)**() const |
-| double | **[getDeviceAzimuth](./classnavigine_1_1navigation__core_1_1_complementary_filter#function-getdeviceazimuth)**() const |
-| [Orientation](./structnavigine_1_1navigation__core_1_1_orientation) | **[getFusedOrientation](./classnavigine_1_1navigation__core_1_1_complementary_filter#function-getfusedorientation)**() const |
-| void | **[update](./classnavigine_1_1navigation__core_1_1_complementary_filter#function-update)**(const [SensorMeasurement](./structnavigine_1_1navigation__core_1_1_sensor_measurement) & msr) |
 
 ## Public Functions Documentation
 
@@ -89,61 +82,6 @@ bool isDeviceAzimuthOutdated() const
 ```
 
 
-### function ComplementaryFilter
-
-```cpp
-inline ComplementaryFilter()
-```
-
-
-### function ComplementaryFilter
-
-```cpp
-inline ComplementaryFilter(
-    double Ka,
-    double Km,
-    double Ki
-)
-```
-
-
-### function getMagneticAzimuth
-
-```cpp
-double getMagneticAzimuth() const
-```
-
-
-### function getFusedAzimuth
-
-```cpp
-double getFusedAzimuth() const
-```
-
-
-### function getDeviceAzimuth
-
-```cpp
-double getDeviceAzimuth() const
-```
-
-
-### function getFusedOrientation
-
-```cpp
-Orientation getFusedOrientation() const
-```
-
-
-### function update
-
-```cpp
-void update(
-    const SensorMeasurement & msr
-)
-```
-
-
 -------------------------------
 
-Updated on 2021-10-13 at 17:06:55 +0300
+Updated on 2021-11-09 at 15:07:06 +0300
