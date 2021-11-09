@@ -8,11 +8,19 @@
 # Go to https://github.com/matusnovak/doxybook2/releases and download the precompiled binary in the zip file for your target platform. The binary file doxybook2.exe is located in the bin folder in the zip file, put it somewhere in your system and add it to the OS PATH environment variable.
 
 # make clear alternative, delete all except base files
+# backup important human created files here
 cp _Sidebar.md _Sidebar.md_
 cp Home.md Home.md_
+cp algorithms.md algorithms.md_ 
+cp Getting-Started.md Getting-Started.md_
+cp implementation.md implementation.md_
+
 find . -name "*.md" -type f -delete
 cp _Sidebar.md_ _Sidebar.md
 cp Home.md_ Home.md
+cp algorithms.md_ algorithms.md 
+cp Getting-Started.md_Getting-Started.md
+cp implementation.md_ implementation.md 
 
 DOX2MD=~/git/doxybook2/bin/doxybook2
 CPP_SOURCES=~/git/Indoor-Positioning-And-Navigation-Algorithms
