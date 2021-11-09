@@ -1,0 +1,526 @@
+file% line% warning
+/include/navigine/navigation-core/geolevel.h% 25% Compound navigine::navigation_core::GeoLevel is not documented.
+/include/navigine/navigation-core/geolevel.h% 27% Member id (variable) of struct navigine::navigation_core::GeoLevel is not documented.
+/include/navigine/navigation-core/geolevel.h% 28% Member transmitters (variable) of struct navigine::navigation_core::GeoLevel is not documented.
+/include/navigine/navigation-core/geolevel.h% 29% Member referencePoints (variable) of struct navigine::navigation_core::GeoLevel is not documented.
+/include/navigine/navigation-core/geolevel.h% 30% Member geometry (variable) of struct navigine::navigation_core::GeoLevel is not documented.
+/include/navigine/navigation-core/geolevel.h% 31% Member graph (variable) of struct navigine::navigation_core::GeoLevel is not documented.
+/include/navigine/navigation-core/geolevel.h% 32% Member altitude (variable) of struct navigine::navigation_core::GeoLevel is not documented.
+/include/navigine/navigation-core/graph_particle.h% 15% Compound navigine::navigation_core::GraphParticle is not documented.
+/include/navigine/navigation-core/graph_particle.h% 24% Member GraphParticle(int _edge, int _fromVertex, int _toVertex, double _percent, double _x, double _y, double _angle) (function) of struct navigine::navigation_core::GraphParticle is not documented.
+/include/navigine/navigation-core/graph_particle.h% 33% Member edgeId (variable) of struct navigine::navigation_core::GraphParticle is not documented.
+/include/navigine/navigation-core/graph_particle.h% 34% Member fromVertex (variable) of struct navigine::navigation_core::GraphParticle is not documented.
+/include/navigine/navigation-core/graph_particle.h% 35% Member toVertex (variable) of struct navigine::navigation_core::GraphParticle is not documented.
+/include/navigine/navigation-core/graph_particle.h% 36% Member percent (variable) of struct navigine::navigation_core::GraphParticle is not documented.
+/include/navigine/navigation-core/graph.h% 18% Compound navigine::navigation_core::Graph is not documented.
+/include/navigine/navigation-core/graph.h% 21% Compound navigine::navigation_core::Graph::Vertex is not documented.
+/include/navigine/navigation-core/graph.h% 28% Member VertexIterator (typedef) of class navigine::navigation_core::Graph is not documented.
+/include/navigine/navigation-core/graph.h% 29% Member EdgeIterator (typedef) of class navigine::navigation_core::Graph is not documented.
+/include/navigine/navigation-core/graph.h% 34% Member hasVertex(int id) const (function) of class navigine::navigation_core::Graph is not documented.
+/include/navigine/navigation-core/graph.h% 39% Member vertex(int id) const (function) of class navigine::navigation_core::Graph is not documented.
+/include/navigine/navigation-core/graph.h% 44% Member getVertex(int id) const (function) of class navigine::navigation_core::Graph is not documented.
+/include/navigine/navigation-core/graph.h% 49% Member vertexBegin() const (function) of class navigine::navigation_core::Graph is not documented.
+/include/navigine/navigation-core/graph.h% 54% Member vertexEnd() const (function) of class navigine::navigation_core::Graph is not documented.
+/include/navigine/navigation-core/graph.h% 59% Member edgesBegin() const (function) of class navigine::navigation_core::Graph is not documented.
+/include/navigine/navigation-core/graph.h% 64% Member edgesEnd() const (function) of class navigine::navigation_core::Graph is not documented.
+/include/navigine/navigation-core/graph.h% 69% Member addVertex(const Point &p) (function) of class navigine::navigation_core::Graph is not documented.
+/include/navigine/navigation-core/graph.h% 76% Member addEdge(int v1, int v2) (function) of class navigine::navigation_core::Graph is not documented.
+/include/navigine/navigation-core/level_collector.h% 26% Compound navigine::navigation_core::LevelCollector is not documented.
+/include/navigine/navigation-core/level_collector.h% 30% Member hasLevel(const LevelId &levelId) const (function) of class navigine::navigation_core::LevelCollector is not documented.
+/include/navigine/navigation-core/level_collector.h% 31% Member level(const LevelId &levelId) const (function) of class navigine::navigation_core::LevelCollector is not documented.
+/include/navigine/navigation-core/level_collector.h% 32% Member addGeoLevel(const GeoLevel &geoLevel) (function) of class navigine::navigation_core::LevelCollector is not documented.
+/include/navigine/navigation-core/level_collector.h% 33% Member levels() const (function) of class navigine::navigation_core::LevelCollector is not documented.
+/include/navigine/navigation-core/level_collector.h% 34% Member findLevelByTransmitterId(const TransmitterId &transmitterId) const (function) of class navigine::navigation_core::LevelCollector is not documented.
+/include/navigine/navigation-core/level_geometry.h% 42% Member allowedArea() const (function) of class navigine::navigation_core::LevelGeometry is not documented.
+/include/navigine/navigation-core/level_geometry.h% 43% Member boundingBox() const (function) of class navigine::navigation_core::LevelGeometry is not documented.
+/include/navigine/navigation-core/level.h% 30% Compound navigine::navigation_core::Level is not documented.
+/include/navigine/navigation-core/level.h% 62% Member setGeometry(const LevelGeometry &levelGeometry) (function) of class navigine::navigation_core::Level is not documented.
+/include/navigine/navigation-core/level.h% 64% Member id() const (function) of class navigine::navigation_core::Level is not documented.
+/include/navigine/navigation-core/level.h% 65% Member bindingPoint() const (function) of class navigine::navigation_core::Level is not documented.
+/include/navigine/navigation-core/level.h% 67% Member containsTransmitter(const TransmitterId &txId) const (function) of class navigine::navigation_core::Level is not documented.
+/include/navigine/navigation-core/level.h% 68% Member transmitter(const TransmitterId &txId) const (function) of class navigine::navigation_core::Level is not documented.
+/include/navigine/navigation-core/level.h% 70% Member radiomap() const (function) of class navigine::navigation_core::Level is not documented.
+/include/navigine/navigation-core/level.h% 71% Member graph() const (function) of class navigine::navigation_core::Level is not documented.
+/include/navigine/navigation-core/level.h% 72% Member geometry() const (function) of class navigine::navigation_core::Level is not documented.
+/include/navigine/navigation-core/location_point.h% 16% Compound navigine::navigation_core::LocationPoint is not documented.
+/include/navigine/navigation-core/location_point.h% 18% Member level (variable) of struct navigine::navigation_core::LocationPoint is not documented.
+/include/navigine/navigation-core/location_point.h% 19% Member x (variable) of struct navigine::navigation_core::LocationPoint is not documented.
+/include/navigine/navigation-core/location_point.h% 20% Member y (variable) of struct navigine::navigation_core::LocationPoint is not documented.
+/include/navigine/navigation-core/logger.h% 21% Compound navigine::navigation_core::Logger is not documented.
+/include/navigine/navigation-core/logger.h% 29% Member setLogFile(const std::string &logFile, const char *file=0) (function) of class navigine::navigation_core::Logger is not documented.
+/include/navigine/navigation-core/logger.h% 34% Member setDebugLevel(int level, const char *file=0) (function) of class navigine::navigation_core::Logger is not documented.
+/include/navigine/navigation-core/logger.h% 36% Member printDebugLevels(FILE *fp=stdout) (function) of class navigine::navigation_core::Logger is not documented.
+/include/navigine/navigation-core/logger.h% 37% Member printLogFiles(FILE *fp=stdout) (function) of class navigine::navigation_core::Logger is not documented.
+/include/navigine/navigation-core/logger.h% 38% Member setOutStream(FILE *os) (function) of class navigine::navigation_core::Logger is not documented.
+/include/navigine/navigation-core/logger.h% 46% Member print(int level, const char *file, int line, const char *fmt,...) const (function) of class navigine::navigation_core::Logger is not documented.
+/include/navigine/navigation-core/motion_info.h% 15% Compound navigine::navigation_core::MotionInfo is not documented.
+/include/navigine/navigation-core/motion_info.h% 30% Member isStepDetected (variable) of struct navigine::navigation_core::MotionInfo is not documented.
+/include/navigine/navigation-core/motion_info.h% 31% Member dtSec (variable) of struct navigine::navigation_core::MotionInfo is not documented.
+/include/navigine/navigation-core/motion_info.h% 32% Member deltaAngle (variable) of struct navigine::navigation_core::MotionInfo is not documented.
+/include/navigine/navigation-core/motion_info.h% 33% Member distance (variable) of struct navigine::navigation_core::MotionInfo is not documented.
+/include/navigine/navigation-core/motion_info.h% 34% Member stepCounter (variable) of struct navigine::navigation_core::MotionInfo is not documented.
+/include/navigine/navigation-core/motion_info.h% 35% Member heading (variable) of struct navigine::navigation_core::MotionInfo is not documented.
+/include/navigine/navigation-core/motion_info.h% 36% Member azimuth (variable) of struct navigine::navigation_core::MotionInfo is not documented.
+/include/navigine/navigation-core/motion_info.h% 37% Member lastMotionTs (variable) of struct navigine::navigation_core::MotionInfo is not documented.
+/include/navigine/navigation-core/motion_info.h% 38% Member isAzimuthValid (variable) of struct navigine::navigation_core::MotionInfo is not documented.
+/include/navigine/navigation-core/motion_info.h% 39% Member gyroHeading (variable) of struct navigine::navigation_core::MotionInfo is not documented.
+/include/navigine/navigation-core/navigation_client.h% 12% Compound navigine::navigation_core::NavigationClient is not documented.
+/include/navigine/navigation-core/navigation_client.h% 16% Member getStates() const =0 (function) of class navigine::navigation_core::NavigationClient is not documented.
+/include/navigine/navigation-core/navigation_client.h% 19% Member navigate(const std::vector< Measurement > &navInput)=0 (function) of class navigine::navigation_core::NavigationClient is not documented.
+/include/navigine/navigation-core/navigation_input.h% 22% Compound navigine::navigation_core::MeasurementDataWithTimeStamp is not documented.
+/include/navigine/navigation-core/navigation_input.h% 24% Member data (variable) of struct navigine::navigation_core::MeasurementDataWithTimeStamp is not documented.
+/include/navigine/navigation-core/navigation_input.h% 25% Member ts (variable) of struct navigine::navigation_core::MeasurementDataWithTimeStamp is not documented.
+/include/navigine/navigation-core/navigation_input.h% 28% Compound navigine::navigation_core::RadioMeasurementData is not documented.
+/include/navigine/navigation-core/navigation_input.h% 30% Member Type (enumeration) of struct navigine::navigation_core::RadioMeasurementData is not documented.
+/include/navigine/navigation-core/navigation_input.h% 38% Member type (variable) of struct navigine::navigation_core::RadioMeasurementData is not documented.
+/include/navigine/navigation-core/navigation_input.h% 39% Member id (variable) of struct navigine::navigation_core::RadioMeasurementData is not documented.
+/include/navigine/navigation-core/navigation_input.h% 40% Member rssi (variable) of struct navigine::navigation_core::RadioMeasurementData is not documented.
+/include/navigine/navigation-core/navigation_input.h% 41% Member power (variable) of struct navigine::navigation_core::RadioMeasurementData is not documented.
+/include/navigine/navigation-core/navigation_input.h% 42% Member distance (variable) of struct navigine::navigation_core::RadioMeasurementData is not documented.
+/include/navigine/navigation-core/navigation_input.h% 43% Member stddev (variable) of struct navigine::navigation_core::RadioMeasurementData is not documented.
+/include/navigine/navigation-core/navigation_input.h% 46% Compound navigine::navigation_core::SensorMeasurementData is not documented.
+/include/navigine/navigation-core/navigation_input.h% 48% Member Type (enumeration) of struct navigine::navigation_core::SensorMeasurementData is not documented.
+/include/navigine/navigation-core/navigation_input.h% 57% Member type (variable) of struct navigine::navigation_core::SensorMeasurementData is not documented.
+/include/navigine/navigation-core/navigation_input.h% 58% Member values (variable) of struct navigine::navigation_core::SensorMeasurementData is not documented.
+/include/navigine/navigation-core/navigation_input.h% 61% Compound navigine::navigation_core::NmeaMeasurementData is not documented.
+/include/navigine/navigation-core/navigation_input.h% 63% Member sentenceNumber (variable) of struct navigine::navigation_core::NmeaMeasurementData is not documented.
+/include/navigine/navigation-core/navigation_input.h% 64% Member satellitesNumber (variable) of struct navigine::navigation_core::NmeaMeasurementData is not documented.
+/include/navigine/navigation-core/navigation_output.h% 25% Compound navigine::navigation_core::NavigationOutput is not documented.
+/include/navigine/navigation-core/navigation_output.h% 27% Member status (variable) of struct navigine::navigation_core::NavigationOutput is not documented.
+/include/navigine/navigation-core/navigation_output.h% 29% Member posLevel (variable) of struct navigine::navigation_core::NavigationOutput is not documented.
+/include/navigine/navigation-core/navigation_output.h% 30% Member posLatitude (variable) of struct navigine::navigation_core::NavigationOutput is not documented.
+/include/navigine/navigation-core/navigation_output.h% 31% Member posLongitude (variable) of struct navigine::navigation_core::NavigationOutput is not documented.
+/include/navigine/navigation-core/navigation_output.h% 32% Member posAltitude (variable) of struct navigine::navigation_core::NavigationOutput is not documented.
+/include/navigine/navigation-core/navigation_output.h% 33% Member posR (variable) of struct navigine::navigation_core::NavigationOutput is not documented.
+/include/navigine/navigation-core/navigation_output.h% 34% Member posOrientation (variable) of struct navigine::navigation_core::NavigationOutput is not documented.
+/include/navigine/navigation-core/navigation_output.h% 35% Member provider (variable) of struct navigine::navigation_core::NavigationOutput is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 14% Compound navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 15% Member UseAlgorithm (enumeration) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 16% Member MeasurementType (enumeration) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 17% Member SignalsToUse (enumeration) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 19% Member useAlgorithm (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 20% Member lklCorrectionNoise (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 21% Member useEnuAzimuth (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 22% Member useDifferentionMode (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 23% Member useTxPower (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 24% Member useRadiomap (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 25% Member useStops (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 26% Member useTracking (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 27% Member stopDetectionTime (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 28% Member minDeviationM (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 29% Member averageMovSpeed (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 30% Member measurementType (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 32% Member useBestRefPointLevel (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 33% Member useBarometer (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 35% Member useUnknownTransmitters (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 36% Member sigCutOffRss (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 37% Member useClosestAps (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 38% Member numClosestAps (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 39% Member sigAveragingTime (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 40% Member sigWindowShift (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 41% Member signalsToUse (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 43% Member numParticles (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 44% Member minMsrNumForMutation (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 45% Member resamplingThreshold (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 46% Member minNumParticlesAlive (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 47% Member gyroNoiseDegree (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 48% Member stepNoiseDeviationMeters (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 49% Member useProjectionToWhiteArea (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 51% Member numParticlesAroundClosestAp (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 52% Member numParticlesToMutate (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 53% Member numSamplingAttempts (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 54% Member numInitializationAttempts (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 55% Member useUniformSampling (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 57% Member kNeighbors (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 58% Member useTriangles (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 59% Member useDiffMode (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 60% Member minNumOfMeasurementsForPositionCalculation (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 62% Member smoothing (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 63% Member deadReckoningTime (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 64% Member stopUpdateTime (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 65% Member graphProjDist (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 66% Member useStopsDistanceThresholdM (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 70% Member useSmoothing (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 71% Member useGraphProjection (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 72% Member useAccuracyForSmoothing (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 73% Member useSpeedConstraint (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 74% Member useBarriers (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 75% Member useTimeSmoothing (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 76% Member useAbFilter (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 78% Member useAltitude (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 79% Member useGps (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 80% Member useInstantGpsPosition (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 81% Member preferIndoorSolution (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 82% Member fuseGps (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 83% Member useGpsOutsideMap (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 84% Member useGpsSigmaFilter (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 85% Member sigmaFilterWindow (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 86% Member sigmaFilterDelta (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 87% Member minNumSats (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 89% Member priorDeviation (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 90% Member minGpsDeviation (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 91% Member maxGpsDeviation (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 92% Member fuseGpsBorderM (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 93% Member noSignalTimeThreshold (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 94% Member noActionTimeThreshold (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 95% Member positionIsTooOldSec (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 96% Member gpsValidTimeWindowSec (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 98% Member useCalculatedAzimuth (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 99% Member deviceAzimuthLifetimeSeconds (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 100% Member stepMultiplier (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 102% Member hasAccelerometer (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 103% Member hasGyroscope (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 105% Member wiFiRttOffset (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 108% Compound navigine::navigation_core::LevelSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 109% Member normalModeA (variable) of struct navigine::navigation_core::LevelSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 110% Member normalModeB (variable) of struct navigine::navigation_core::LevelSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 113% Compound navigine::navigation_core::NavigationSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 115% Member commonSettings (variable) of struct navigine::navigation_core::NavigationSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h% 116% Member levelsSettings (variable) of struct navigine::navigation_core::NavigationSettings is not documented.
+/include/navigine/navigation-core/navigation_state.h% 18% Compound navigine::navigation_core::NavigationState is not documented.
+/include/navigine/navigation-core/navigation_state.h% 23% Member NavigationState(const std::vector< XYParticle > &particles, const std::vector< double > &weights, const RadioMeasurementsData &radioMsr, const std::vector< XYParticle > &likelihoodPoints, const std::vector< double > &likelihoodWeights, double heading=0, double stepLen=0, int stepCounter=0) (function) of class navigine::navigation_core::NavigationState is not documented.
+/include/navigine/navigation-core/navigation_state.h% 41% Member setStepCounter(double stepCounter) (function) of class navigine::navigation_core::NavigationState is not documented.
+/include/navigine/navigation-core/navigation_state.h% 42% Member setStepLen(double stepLen) (function) of class navigine::navigation_core::NavigationState is not documented.
+/include/navigine/navigation-core/navigation_state.h% 43% Member setIndoorPosition(const XYPoint &pos) (function) of class navigine::navigation_core::NavigationState is not documented.
+/include/navigine/navigation-core/navigation_state.h% 44% Member setOutdoorPosition(const XYPoint &pos) (function) of class navigine::navigation_core::NavigationState is not documented.
+/include/navigine/navigation-core/navigation_state.h% 46% Member getIndoorPosition(void) const (function) of class navigine::navigation_core::NavigationState is not documented.
+/include/navigine/navigation-core/navigation_state.h% 47% Member getOutdoorPosition(void) const (function) of class navigine::navigation_core::NavigationState is not documented.
+/include/navigine/navigation-core/navigation_state.h% 48% Member getStepCounter(void) const (function) of class navigine::navigation_core::NavigationState is not documented.
+/include/navigine/navigation-core/navigation_state.h% 49% Member getHeading(void) const (function) of class navigine::navigation_core::NavigationState is not documented.
+/include/navigine/navigation-core/navigation_state.h% 50% Member getStepLen(void) const (function) of class navigine::navigation_core::NavigationState is not documented.
+/include/navigine/navigation-core/navigation_state.h% 51% Member getParticles(void) const (function) of class navigine::navigation_core::NavigationState is not documented.
+/include/navigine/navigation-core/navigation_state.h% 52% Member getParticleWeights(void) const (function) of class navigine::navigation_core::NavigationState is not documented.
+/include/navigine/navigation-core/navigation_state.h% 53% Member getLevelRadioMeasurements(void) const (function) of class navigine::navigation_core::NavigationState is not documented.
+/include/navigine/navigation-core/navigation_state.h% 54% Member getLikelihoodMapPoints(void) const (function) of class navigine::navigation_core::NavigationState is not documented.
+/include/navigine/navigation-core/navigation_state.h% 55% Member getLikelihoodMapWeights(void) const (function) of class navigine::navigation_core::NavigationState is not documented.
+/include/navigine/navigation-core/point.h% 13% Compound navigine::navigation_core::GeoPoint is not documented.
+/include/navigine/navigation-core/point.h% 20% Member GeoPoint(double _latitude, double _longitude) (function) of struct navigine::navigation_core::GeoPoint is not documented.
+/include/navigine/navigation-core/point.h% 25% Member latitude (variable) of struct navigine::navigation_core::GeoPoint is not documented.
+/include/navigine/navigation-core/point.h% 26% Member longitude (variable) of struct navigine::navigation_core::GeoPoint is not documented.
+/include/navigine/navigation-core/point.h% 29% Compound navigine::navigation_core::GeoPoint3D is not documented.
+/include/navigine/navigation-core/point.h% 37% Member GeoPoint3D(double _latitude, double _longitude, double _altitude) (function) of struct navigine::navigation_core::GeoPoint3D is not documented.
+/include/navigine/navigation-core/point.h% 43% Member latitude (variable) of struct navigine::navigation_core::GeoPoint3D is not documented.
+/include/navigine/navigation-core/point.h% 44% Member longitude (variable) of struct navigine::navigation_core::GeoPoint3D is not documented.
+/include/navigine/navigation-core/point.h% 45% Member altitude (variable) of struct navigine::navigation_core::GeoPoint3D is not documented.
+/include/navigine/navigation-core/point.h% 48% Compound navigine::navigation_core::XYPoint is not documented.
+/include/navigine/navigation-core/point.h% 55% Member XYPoint(double _x, double _y) (function) of struct navigine::navigation_core::XYPoint is not documented.
+/include/navigine/navigation-core/point.h% 60% Member x (variable) of struct navigine::navigation_core::XYPoint is not documented.
+/include/navigine/navigation-core/point.h% 60% Member x (variable) of struct navigine::navigation_core::XYPoint is not documented.
+/include/navigine/navigation-core/point.h% 60% Member x (variable) of struct navigine::navigation_core::XYPoint is not documented.
+/include/navigine/navigation-core/point.h% 60% Member x (variable) of struct navigine::navigation_core::XYPoint is not documented.
+/include/navigine/navigation-core/point.h% 61% Member y (variable) of struct navigine::navigation_core::XYPoint is not documented.
+/include/navigine/navigation-core/point.h% 61% Member y (variable) of struct navigine::navigation_core::XYPoint is not documented.
+/include/navigine/navigation-core/point.h% 61% Member y (variable) of struct navigine::navigation_core::XYPoint is not documented.
+/include/navigine/navigation-core/point.h% 61% Member y (variable) of struct navigine::navigation_core::XYPoint is not documented.
+/include/navigine/navigation-core/point.h% 64% Compound navigine::navigation_core::XYZPoint is not documented.
+/include/navigine/navigation-core/point.h% 72% Member XYZPoint(double _x, double _y, double _z) (function) of struct navigine::navigation_core::XYZPoint is not documented.
+/include/navigine/navigation-core/point.h% 78% Member x (variable) of struct navigine::navigation_core::XYZPoint is not documented.
+/include/navigine/navigation-core/point.h% 79% Member y (variable) of struct navigine::navigation_core::XYZPoint is not documented.
+/include/navigine/navigation-core/point.h% 80% Member z (variable) of struct navigine::navigation_core::XYZPoint is not documented.
+/include/navigine/navigation-core/radiomap.h% 18% Compound navigine::navigation_core::Radiomap is not documented.
+/include/navigine/navigation-core/radiomap.h% 21% Member Radiomap(const XYReferencePoints &referencePoints={}) (function) of class navigine::navigation_core::Radiomap is not documented.
+/include/navigine/navigation-core/radiomap.h% 23% Member referencePoints() const (function) of class navigine::navigation_core::Radiomap is not documented.
+/include/navigine/navigation-core/radiomap.h% 25% Member getReferencePoint(const ReferencePointId &refPointId) const (function) of class navigine::navigation_core::Radiomap is not documented.
+/include/navigine/navigation-core/radiomap.h% 26% Member hasReferencePoint(const ReferencePointId &refPointId) const (function) of class navigine::navigation_core::Radiomap is not documented.
+/include/navigine/navigation-core/reference_point.h% 18% Compound navigine::navigation_core::SignalStatistics is not documented.
+/include/navigine/navigation-core/reference_point.h% 20% Member type (variable) of struct navigine::navigation_core::SignalStatistics is not documented.
+/include/navigine/navigation-core/reference_point.h% 21% Member mean (variable) of struct navigine::navigation_core::SignalStatistics is not documented.
+/include/navigine/navigation-core/reference_point.h% 22% Member variance (variable) of struct navigine::navigation_core::SignalStatistics is not documented.
+/include/navigine/navigation-core/reference_point.h% 23% Member nMeasurements (variable) of struct navigine::navigation_core::SignalStatistics is not documented.
+/include/navigine/navigation-core/reference_point.h% 25% Member addMeasurement(double meas) (function) of struct navigine::navigation_core::SignalStatistics is not documented.
+/include/navigine/navigation-core/reference_point.h% 31% Compound navigine::navigation_core::ReferencePoint is not documented.
+/include/navigine/navigation-core/reference_point.h% 33% Member ReferencePoint(ReferencePointId _id, Point _point, const std::map< TransmitterId, SignalStatistics > &_fingerprints) (function) of struct navigine::navigation_core::ReferencePoint is not documented.
+/include/navigine/navigation-core/reference_point.h% 42% Member id (variable) of struct navigine::navigation_core::ReferencePoint is not documented.
+/include/navigine/navigation-core/reference_point.h% 43% Member point (variable) of struct navigine::navigation_core::ReferencePoint is not documented.
+/include/navigine/navigation-core/reference_point.h% 44% Member fingerprints (variable) of struct navigine::navigation_core::ReferencePoint is not documented.
+/include/navigine/navigation-core/transmitter.h% 12% Compound navigine::navigation_core::PathlossModel is not documented.
+/include/navigine/navigation-core/transmitter.h% 14% Member A (variable) of struct navigine::navigation_core::PathlossModel is not documented.
+/include/navigine/navigation-core/transmitter.h% 15% Member B (variable) of struct navigine::navigation_core::PathlossModel is not documented.
+/include/navigine/navigation-core/transmitter.h% 16% Member power (variable) of struct navigine::navigation_core::PathlossModel is not documented.
+/include/navigine/navigation-core/transmitter.h% 18% Member operator()(double r) const (function) of struct navigine::navigation_core::PathlossModel is not documented.
+/include/navigine/navigation-core/transmitter.h% 29% Compound navigine::navigation_core::Transmitter is not documented.
+/include/navigine/navigation-core/transmitter.h% 33% Member Transmitter(TransmitterId _id, Point _p, PathlossModel _model, TransmitterType _type) (function) of struct navigine::navigation_core::Transmitter is not documented.
+/include/navigine/navigation-core/transmitter.h% 40% Member id (variable) of struct navigine::navigation_core::Transmitter is not documented.
+/include/navigine/navigation-core/transmitter.h% 41% Member point (variable) of struct navigine::navigation_core::Transmitter is not documented.
+/include/navigine/navigation-core/transmitter.h% 42% Member pathlossModel (variable) of struct navigine::navigation_core::Transmitter is not documented.
+/include/navigine/navigation-core/transmitter.h% 43% Member type (variable) of struct navigine::navigation_core::Transmitter is not documented.
+/include/navigine/navigation-core/transmitter.h% 45% Member operator==(const Transmitter &tx) const (function) of struct navigine::navigation_core::Transmitter is not documented.
+/include/navigine/navigation-core/transmitter.h% 46% Member operator<(const Transmitter &tx) const (function) of struct navigine::navigation_core::Transmitter is not documented.
+/include/navigine/navigation-core/vector3d.h% 15% Compound navigine::navigation_core::Vector3d is not documented.
+/include/navigine/navigation-core/vector3d.h% 17% Member x (variable) of struct navigine::navigation_core::Vector3d is not documented.
+/include/navigine/navigation-core/vector3d.h% 18% Member y (variable) of struct navigine::navigation_core::Vector3d is not documented.
+/include/navigine/navigation-core/vector3d.h% 19% Member z (variable) of struct navigine::navigation_core::Vector3d is not documented.
+/include/navigine/navigation-core/vector3d.h% 22% Member Vector3d(double _x, double _y, double _z) (function) of struct navigine::navigation_core::Vector3d is not documented.
+/include/navigine/navigation-core/vector3d.h% 24% Member magnitude() const (function) of struct navigine::navigation_core::Vector3d is not documented.
+/include/navigine/navigation-core/vector3d.h% 25% Member normalized() const (function) of struct navigine::navigation_core::Vector3d is not documented.
+/include/navigine/navigation-core/vector3d.h% 26% Member normalize() (function) of struct navigine::navigation_core::Vector3d is not documented.
+/include/navigine/navigation-core/vector3d.h% 27% Member isNull() const (function) of struct navigine::navigation_core::Vector3d is not documented.
+/include/navigine/navigation-core/vector3d.h% 29% Member crossProduct(const Vector3d &v1, const Vector3d &v2) (function) of struct navigine::navigation_core::Vector3d is not documented.
+/include/navigine/navigation-core/vector3d.h% 30% Member dotProduct(const Vector3d &v1, const Vector3d &v2) (function) of struct navigine::navigation_core::Vector3d is not documented.
+/include/navigine/navigation-core/vector3d.h% 32% Member operator==(const Vector3d &v2) (function) of struct navigine::navigation_core::Vector3d is not documented.
+/include/navigine/navigation-core/vector3d.h% 33% Member operator!=(const Vector3d &v2) (function) of struct navigine::navigation_core::Vector3d is not documented.
+/include/navigine/navigation-core/vector3d.h% 35% Member operator+=(const Vector3d &v2) (function) of struct navigine::navigation_core::Vector3d is not documented.
+/include/navigine/navigation-core/vector3d.h% 36% Member operator-=(const Vector3d &v2) (function) of struct navigine::navigation_core::Vector3d is not documented.
+/include/navigine/navigation-core/vector3d.h% 38% Member operator*=(double multiplier) (function) of struct navigine::navigation_core::Vector3d is not documented.
+/include/navigine/navigation-core/vector3d.h% 39% Member operator/=(double divisor) (function) of struct navigine::navigation_core::Vector3d is not documented.
+/include/navigine/navigation-core/xy_particle.h% 15% Compound navigine::navigation_core::XYParticle is not documented.
+/include/navigine/navigation-core/xy_particle.h% 22% Member XYParticle(double _x, double _y, double _angle) (function) of struct navigine::navigation_core::XYParticle is not documented.
+/include/navigine/navigation-core/xy_particle.h% 27% Member angle (variable) of struct navigine::navigation_core::XYParticle is not documented.
+/include/navigine/navigation-core/xy_particle.h% 27% Member angle (variable) of struct navigine::navigation_core::XYParticle is not documented.
+/src/device_properties.h% 9% Compound navigine::navigation_core::DeviceProperties is not documented.
+/src/device_properties.h% 14% Member DeviceProperties(const std::string &_id, const std::string &_model, bool _hasAcc=false, bool _hasGyro=false, bool _hasMagn=false, bool _hasBaro=false) (function) of class navigine::navigation_core::DeviceProperties is not documented.
+/src/device_properties.h% 28% Member getId(void) const (function) of class navigine::navigation_core::DeviceProperties is not documented.
+/src/device_properties.h% 29% Member getModel(void) const (function) of class navigine::navigation_core::DeviceProperties is not documented.
+/src/device_properties.h% 30% Member hasAccel(void) const (function) of class navigine::navigation_core::DeviceProperties is not documented.
+/src/device_properties.h% 31% Member hasGyro(void) const (function) of class navigine::navigation_core::DeviceProperties is not documented.
+/src/device_properties.h% 32% Member hasMagn(void) const (function) of class navigine::navigation_core::DeviceProperties is not documented.
+/src/device_properties.h% 33% Member hasBaro(void) const (function) of class navigine::navigation_core::DeviceProperties is not documented.
+/src/knn/knn_utils.h% 22% Compound navigine::navigation_core::RefPointsTriangle is not documented.
+/src/knn/knn_utils.h% 24% Member rp1 (variable) of struct navigine::navigation_core::RefPointsTriangle is not documented.
+/src/knn/knn_utils.h% 25% Member rp2 (variable) of struct navigine::navigation_core::RefPointsTriangle is not documented.
+/src/knn/knn_utils.h% 26% Member rp3 (variable) of struct navigine::navigation_core::RefPointsTriangle is not documented.
+/src/knn/knn_utils.h% 29% Compound navigine::navigation_core::TriangleVerticesWeights is not documented.
+/src/knn/knn_utils.h% 31% Member w1 (variable) of struct navigine::navigation_core::TriangleVerticesWeights is not documented.
+/src/knn/knn_utils.h% 32% Member w2 (variable) of struct navigine::navigation_core::TriangleVerticesWeights is not documented.
+/src/knn/knn_utils.h% 33% Member w3 (variable) of struct navigine::navigation_core::TriangleVerticesWeights is not documented.
+/src/level_estimator/barometer.h% 20% Compound navigine::navigation_core::Barometer is not documented.
+/src/level_estimator/barometer.h% 24% Member checkLevelChange(const LevelId &levelId, const SensorMeasurement &sensorMsr) (function) of class navigine::navigation_core::Barometer is not documented.
+/src/level_estimator/level_estimator_radiomap.h% 15% Compound navigine::navigation_core::LevelEstimatorRadiomap is not documented.
+/src/level_estimator/level_estimator_radiomap.h% 18% Member LevelEstimatorRadiomap(const std::shared_ptr< LevelCollector > &levelCollector, const NavigationSettings &navProps) (function) of class navigine::navigation_core::LevelEstimatorRadiomap is not documented.
+/src/level_estimator/level_estimator_radiomap.h% 23% Member detectCurrentLevel(const RadioMeasurementsData &radioMsr) override (function) of class navigine::navigation_core::LevelEstimatorRadiomap is not documented.
+/src/level_estimator/level_estimator_radiomap.h% 23% parameters of member navigine::navigation_core::LevelEstimatorRadiomap::detectCurrentLevel are not (all) documented
+/src/level_estimator/level_estimator_transmitters.h% 15% Compound navigine::navigation_core::LevelEstimatorTransmitters is not documented.
+/src/level_estimator/level_estimator_transmitters.h% 18% Member LevelEstimatorTransmitters(const std::shared_ptr< LevelCollector > &levelCollector, const NavigationSettings &navProps) (function) of class navigine::navigation_core::LevelEstimatorTransmitters is not documented.
+/src/level_estimator/level_estimator_transmitters.h% 23% Member detectCurrentLevel(const RadioMeasurementsData &radioMsr) override (function) of class navigine::navigation_core::LevelEstimatorTransmitters is not documented.
+/src/level_estimator/level_estimator_transmitters.h% 23% parameters of member navigine::navigation_core::LevelEstimatorTransmitters::detectCurrentLevel are not (all) documented
+/src/level_estimator/level_estimator.h% 22% Compound navigine::navigation_core::LevelEstimator is not documented.
+/src/level_estimator/level_estimator.h% 25% Member LevelEstimator(const NavigationSettings &navProps) (function) of class navigine::navigation_core::LevelEstimator is not documented.
+/src/level_estimator/level_estimator.h% 27% Member calculateLevel(const RadioMeasurementsData &radioMsr, const SensorMeasurement &sensorMsr) (function) of class navigine::navigation_core::LevelEstimator is not documented.
+/src/level_estimator/level_estimator.h% 27% Member calculateLevel(const RadioMeasurementsData &radioMsr, const SensorMeasurement &sensorMsr) (function) of class navigine::navigation_core::LevelEstimator is not documented.
+/src/level_estimator/level_estimator.h% 27% Member calculateLevel(const RadioMeasurementsData &radioMsr, const SensorMeasurement &sensorMsr) (function) of class navigine::navigation_core::LevelEstimator is not documented.
+/src/level_estimator/level_estimator.h% 32% Member detectCurrentLevel(const RadioMeasurementsData &radioMsr)=0 (function) of class navigine::navigation_core::LevelEstimator is not documented.
+/src/level_estimator/level_history.h% 17% Compound navigine::navigation_core::LevelHistory is not documented.
+/src/level_estimator/level_history.h% 21% Member detectLevelUsingHistory(const LevelId &detectedLevelId) (function) of class navigine::navigation_core::LevelHistory is not documented.
+/src/likelihood/likelihood_radiomap.h% 13% Compound navigine::navigation_core::LikelihoodRadiomap is not documented.
+/src/likelihood/likelihood_radiomap.h% 16% Member LikelihoodRadiomap(const std::shared_ptr< LevelCollector > &levelCollector, const NavigationSettings &navProps) (function) of class navigine::navigation_core::LikelihoodRadiomap is not documented.
+/src/likelihood/likelihood_radiomap.h% 20% Member calculateWeights(const Level &level, const RadioMeasurementsData &radioMsr, const std::vector< XYParticle > &particles) override (function) of class navigine::navigation_core::LikelihoodRadiomap is not documented.
+/src/likelihood/likelihood_radiomap.h% 20% parameters of member navigine::navigation_core::LikelihoodRadiomap::calculateWeights are not (all) documented
+/src/likelihood/likelihood_radiomap.h% 26% parameters of member navigine::navigation_core::LikelihoodRadiomap::doPreliminaryCalculations are not (all) documented
+/src/likelihood/likelihood_radiomap.h% 30% parameters of member navigine::navigation_core::LikelihoodRadiomap::getWeight are not (all) documented
+/src/likelihood/likelihood_radiomap.h% 30% return type of member navigine::navigation_core::LikelihoodRadiomap::getWeight is not documented
+/src/likelihood/likelihood_radiomap.h% 36% parameters of member navigine::navigation_core::LikelihoodRadiomap::calculateSamplingCenters are not (all) documented
+/src/likelihood/likelihood_radiomap.h% 36% return type of member navigine::navigation_core::LikelihoodRadiomap::calculateSamplingCenters is not documented
+/src/likelihood/likelihood_radiomap.h% 41% Member hasSufficientMeasurementsForUpdate(const Level &level, const RadioMeasurementsData &radioMsr) const override (function) of class navigine::navigation_core::LikelihoodRadiomap is not documented.
+/src/likelihood/likelihood_radiomap.h% 41% parameters of member navigine::navigation_core::LikelihoodRadiomap::hasSufficientMeasurementsForUpdate are not (all) documented
+/src/likelihood/likelihood_radiomap.h% 46% Member hasSufficientMeasurementsForMutation(const Level &level, const RadioMeasurementsData &radioMsr) const override (function) of class navigine::navigation_core::LikelihoodRadiomap is not documented.
+/src/likelihood/likelihood_radiomap.h% 46% parameters of member navigine::navigation_core::LikelihoodRadiomap::hasSufficientMeasurementsForMutation are not (all) documented
+/src/likelihood/likelihood_radiomap.h% 50% Member getLikelihoodModel(void) override (function) of class navigine::navigation_core::LikelihoodRadiomap is not documented.
+/src/likelihood/likelihood_radiomap.h% 50% parameters of member navigine::navigation_core::LikelihoodRadiomap::getLikelihoodModel are not (all) documented
+/src/likelihood/likelihood_radiomap.h% 52% Member getOnlyCorrectlyIntersectedMeasurements(const Level &level, const RadioMeasurementsData &radioMsr) const override (function) of class navigine::navigation_core::LikelihoodRadiomap is not documented.
+/src/likelihood/likelihood_radiomap.h% 52% parameters of member navigine::navigation_core::LikelihoodRadiomap::getOnlyCorrectlyIntersectedMeasurements are not (all) documented
+/src/likelihood/likelihood.h% 19% Compound navigine::navigation_core::Likelihood is not documented.
+/src/likelihood/likelihood.h% 23% Member calculateWeights(const Level &levelCollector, const RadioMeasurementsData &msr, const std::vector< XYParticle > &particles)=0 (function) of class navigine::navigation_core::Likelihood is not documented.
+/src/likelihood/likelihood.h% 32% parameters of member navigine::navigation_core::Likelihood::doPreliminaryCalculations are not (all) documented
+/src/likelihood/likelihood.h% 39% parameters of member navigine::navigation_core::Likelihood::getWeight are not (all) documented
+/src/likelihood/likelihood.h% 39% return type of member navigine::navigation_core::Likelihood::getWeight is not documented
+/src/likelihood/likelihood.h% 44% Member hasSufficientMeasurementsForUpdate(const Level &level, const RadioMeasurementsData &radioMsr) const =0 (function) of class navigine::navigation_core::Likelihood is not documented.
+/src/likelihood/likelihood.h% 48% Member hasSufficientMeasurementsForMutation(const Level &level, const RadioMeasurementsData &radioMsr) const =0 (function) of class navigine::navigation_core::Likelihood is not documented.
+/src/likelihood/likelihood.h% 58% parameters of member navigine::navigation_core::Likelihood::calculateSamplingCenters are not (all) documented
+/src/likelihood/likelihood.h% 58% return type of member navigine::navigation_core::Likelihood::calculateSamplingCenters is not documented
+/src/likelihood/likelihood.h% 62% Member getLikelihoodModel(void)=0 (function) of class navigine::navigation_core::Likelihood is not documented.
+/src/likelihood/likelihood.h% 64% Member getOnlyCorrectlyIntersectedMeasurements(const Level &level, const RadioMeasurementsData &radioMsr) const =0 (function) of class navigine::navigation_core::Likelihood is not documented.
+/src/measurements/measurement_preprocessor.h% 19% Compound navigine::navigation_core::RadioMeasurementBuffer is not documented.
+/src/measurements/measurement_preprocessor.h% 22% Member RadioMeasurementBuffer(const RadioMeasurementBuffer &)=default (function) of class navigine::navigation_core::RadioMeasurementBuffer is not documented.
+/src/measurements/measurement_preprocessor.h% 24% Member RadioMeasurementBuffer(long long radioKeepPeriodMs, long long sigWindowShiftMs, long long stopDetectionTime, double rssiBias, bool useStops) (function) of class navigine::navigation_core::RadioMeasurementBuffer is not documented.
+/src/measurements/measurement_preprocessor.h% 30% Member extractMeasurements(long long lastStepTime) (function) of class navigine::navigation_core::RadioMeasurementBuffer is not documented.
+/src/measurements/measurement_preprocessor.h% 32% Member addMeasurement(const RadioMeasurement &msr) (function) of class navigine::navigation_core::RadioMeasurementBuffer is not documented.
+/src/measurements/measurement_preprocessor.h% 48% Compound navigine::navigation_core::MeasurementsPreprocessor is not documented.
+/src/measurements/measurement_preprocessor.h% 51% Member MeasurementsPreprocessor(const std::shared_ptr< LevelCollector > &levelCollector, const NavigationSettings &navProps) (function) of class navigine::navigation_core::MeasurementsPreprocessor is not documented.
+/src/measurements/measurement_preprocessor.h% 56% Member updateMeasurements(const Measurement &navMsg) (function) of class navigine::navigation_core::MeasurementsPreprocessor is not documented.
+/src/measurements/measurement_preprocessor.h% 57% Member getCurrentTs() const (function) of class navigine::navigation_core::MeasurementsPreprocessor is not documented.
+/src/measurements/measurement_preprocessor.h% 58% Member getLastSignalTs() const (function) of class navigine::navigation_core::MeasurementsPreprocessor is not documented.
+/src/measurements/measurement_preprocessor.h% 59% Member extractRadioMeasurements(long long lastStepTime) (function) of class navigine::navigation_core::MeasurementsPreprocessor is not documented.
+/src/measurements/measurement_preprocessor.h% 60% Member getValidSensor() const (function) of class navigine::navigation_core::MeasurementsPreprocessor is not documented.
+/src/measurements/measurement_preprocessor.h% 61% Member getCurrentNmea() const (function) of class navigine::navigation_core::MeasurementsPreprocessor is not documented.
+/src/measurements/measurement_preprocessor.h% 63% Member operator()(const RadioMeasurementData &measurement) (function) of class navigine::navigation_core::MeasurementsPreprocessor is not documented.
+/src/measurements/measurement_preprocessor.h% 64% Member operator()(const SensorMeasurementData &measurement) (function) of class navigine::navigation_core::MeasurementsPreprocessor is not documented.
+/src/measurements/measurement_preprocessor.h% 65% Member operator()(const NmeaMeasurementData &measurement) (function) of class navigine::navigation_core::MeasurementsPreprocessor is not documented.
+/src/navigation_client_impl.h% 20% Compound navigine::navigation_core::NavigationClientImpl is not documented.
+/src/navigation_client_impl.h% 23% Member NavigationClientImpl(const std::shared_ptr< navigine::navigation_core::LevelCollector > &levelCollector, const NavigationSettings &navProps) (function) of class navigine::navigation_core::NavigationClientImpl is not documented.
+/src/navigation_client_impl.h% 28% Member getStates() const override (function) of class navigine::navigation_core::NavigationClientImpl is not documented.
+/src/navigation_client_impl.h% 28% parameters of member navigine::navigation_core::NavigationClientImpl::getStates are not (all) documented
+/src/navigation_client_impl.h% 31% Member navigate(const std::vector< Measurement > &navBatchInput) override (function) of class navigine::navigation_core::NavigationClientImpl is not documented.
+/src/navigation_client_impl.h% 31% parameters of member navigine::navigation_core::NavigationClientImpl::navigate are not (all) documented
+/src/position_estimator/position_estimator_knn.h% 18% Compound navigine::navigation_core::PositionEstimatorKnn is not documented.
+/src/position_estimator/position_estimator_knn.h% 21% Member PositionEstimatorKnn(const std::shared_ptr< LevelCollector > &levelCollector, const NavigationSettings &navProps) (function) of class navigine::navigation_core::PositionEstimatorKnn is not documented.
+/src/position_estimator/position_estimator_knn.h% 25% Member calculatePosition(const Level &level, long long ts, const RadioMeasurementsData &radioMsr, const MotionInfo &motionInfo, NavigationStatus &retStatus) override (function) of class navigine::navigation_core::PositionEstimatorKnn is not documented.
+/src/position_estimator/position_estimator_knn.h% 25% parameters of member navigine::navigation_core::PositionEstimatorKnn::calculatePosition are not (all) documented
+/src/position_estimator/position_estimator_outdoor.h% 22% Compound navigine::navigation_core::GpsPosition is not documented.
+/src/position_estimator/position_estimator_outdoor.h% 24% Member GpsPosition(double _latitude, double _longitude, double _deviation, long long _ts) (function) of struct navigine::navigation_core::GpsPosition is not documented.
+/src/position_estimator/position_estimator_outdoor.h% 38% Member latitude (variable) of struct navigine::navigation_core::GpsPosition is not documented.
+/src/position_estimator/position_estimator_outdoor.h% 39% Member longitude (variable) of struct navigine::navigation_core::GpsPosition is not documented.
+/src/position_estimator/position_estimator_outdoor.h% 40% Member altitude (variable) of struct navigine::navigation_core::GpsPosition is not documented.
+/src/position_estimator/position_estimator_outdoor.h% 41% Member deviation (variable) of struct navigine::navigation_core::GpsPosition is not documented.
+/src/position_estimator/position_estimator_outdoor.h% 42% Member ts (variable) of struct navigine::navigation_core::GpsPosition is not documented.
+/src/position_estimator/position_estimator_outdoor.h% 43% Member isEmpty (variable) of struct navigine::navigation_core::GpsPosition is not documented.
+/src/position_estimator/position_estimator_outdoor.h% 46% Compound navigine::navigation_core::SigmaFilter is not documented.
+/src/position_estimator/position_estimator_outdoor.h% 49% Member SigmaFilter(const unsigned int &sigmaWindow, const double &sigmaDelta) (function) of class navigine::navigation_core::SigmaFilter is not documented.
+/src/position_estimator/position_estimator_outdoor.h% 56% Member add(const XYPoint &point) (function) of class navigine::navigation_core::SigmaFilter is not documented.
+/src/position_estimator/position_estimator_outdoor.h% 57% Member clear() (function) of class navigine::navigation_core::SigmaFilter is not documented.
+/src/position_estimator/position_estimator_outdoor.h% 65% Compound navigine::navigation_core::PositionEstimatorOutdoor is not documented.
+/src/position_estimator/position_estimator_outdoor.h% 68% Member PositionEstimatorOutdoor(const std::shared_ptr< LevelCollector > &levelCollector, const NavigationSettings &navProps) (function) of class navigine::navigation_core::PositionEstimatorOutdoor is not documented.
+/src/position_estimator/position_estimator_outdoor.h% 72% Member calculatePosition(long long ts, const SensorMeasurement &sensorMsr, const NmeaMeasurement &nmeaMsr, const bool flagIndoorPos) (function) of class navigine::navigation_core::PositionEstimatorOutdoor is not documented.
+/src/position_estimator/position_estimator_zone.h% 19% Compound navigine::navigation_core::PositionEstimatorZone is not documented.
+/src/position_estimator/position_estimator.h% 16% Compound navigine::navigation_core::PositionEstimator is not documented.
+/src/position_estimator/position_estimator.h% 21% Member PositionEstimator(const std::shared_ptr< LevelCollector > &levelCollector) (function) of class navigine::navigation_core::PositionEstimator is not documented.
+/src/position_estimator/position_estimator.h% 27% Member calculatePosition(const Level &level, long long ts, const RadioMeasurementsData &radioMsr, const MotionInfo &motionInfo, NavigationStatus &retStatus)=0 (function) of class navigine::navigation_core::PositionEstimator is not documented.
+/src/position_estimator/position_estimator.h% 27% parameters of member navigine::navigation_core::PositionEstimator::calculatePosition are not (all) documented
+/src/position_estimator/position_estimator.h% 34% Member reInit() (function) of class navigine::navigation_core::PositionEstimator is not documented.
+/src/position_estimator/position_estimator.h% 34% Member reInit() (function) of class navigine::navigation_core::PositionEstimator is not documented.
+/src/position_estimator/position_estimator.h% 34% Member reInit() (function) of class navigine::navigation_core::PositionEstimator is not documented.
+/src/position_estimator/position_estimator.h% 36% Member getParticleFilterState() const (function) of class navigine::navigation_core::PositionEstimator is not documented.
+/src/position_estimator/position_estimator.h% 36% Member getParticleFilterState() const (function) of class navigine::navigation_core::PositionEstimator is not documented.
+/src/position_estimator/position_estimator.h% 36% Member getParticleFilterState() const (function) of class navigine::navigation_core::PositionEstimator is not documented.
+/src/position_estimator/position_estimator.h% 39% Member mLevelIndex (variable) of class navigine::navigation_core::PositionEstimator is not documented.
+/src/position_estimator/position_estimator.h% 39% Member mLevelIndex (variable) of class navigine::navigation_core::PositionEstimator is not documented.
+/src/position_estimator/position_estimator.h% 39% Member mLevelIndex (variable) of class navigine::navigation_core::PositionEstimator is not documented.
+/src/position_estimator/position_estimator.h% 40% Member mPosition (variable) of class navigine::navigation_core::PositionEstimator is not documented.
+/src/position_estimator/position_estimator.h% 40% Member mPosition (variable) of class navigine::navigation_core::PositionEstimator is not documented.
+/src/position_estimator/position_estimator.h% 40% Member mPosition (variable) of class navigine::navigation_core::PositionEstimator is not documented.
+/src/position_estimator/position_estimator.h% 41% Member mParticleFilterState (variable) of class navigine::navigation_core::PositionEstimator is not documented.
+/src/position_estimator/position_estimator.h% 41% Member mParticleFilterState (variable) of class navigine::navigation_core::PositionEstimator is not documented.
+/src/position_estimator/position_estimator.h% 41% Member mParticleFilterState (variable) of class navigine::navigation_core::PositionEstimator is not documented.
+/src/position_postprocessor/navigation_time_smoother.h% 15% Compound navigine::navigation_core::NavigationTimeSmoother is not documented.
+/src/position_postprocessor/navigation_time_smoother.h% 19% Member getTimeSmoothedPosition(const Position &lastKnownPosition, long long currentTs) (function) of class navigine::navigation_core::NavigationTimeSmoother is not documented.
+/src/position_postprocessor/polynomial_fit.h% 22% Compound navigine::navigation_core::PolynomialFit is not documented.
+/src/position_postprocessor/polynomial_fit.h% 25% Member PolynomialFit(int power=1, double timeInterval=2.0, double timeShift=0.7, double newWeight=0.2) (function) of class navigine::navigation_core::PolynomialFit is not documented.
+/src/position_postprocessor/polynomial_fit.h% 27% Member addSequencePoint(double x, double y) (function) of class navigine::navigation_core::PolynomialFit is not documented.
+/src/position_postprocessor/polynomial_fit.h% 28% Member predict(double x) (function) of class navigine::navigation_core::PolynomialFit is not documented.
+/src/position_postprocessor/polynomial_fit.h% 29% Member clear() (function) of class navigine::navigation_core::PolynomialFit is not documented.
+/src/position_postprocessor/position_postprocessor.h% 15% Compound navigine::navigation_core::PositionPostprocessor is not documented.
+/src/position_postprocessor/position_postprocessor.h% 19% Member PositionPostprocessor(const NavigationSettings &navProps) (function) of class navigine::navigation_core::PositionPostprocessor is not documented.
+/src/position_postprocessor/position_postprocessor.h% 21% Member getProcessedPosition(const Position &fusedPos, long long ts, const MotionInfo &motionInfo, const Level &level) (function) of class navigine::navigation_core::PositionPostprocessor is not documented.
+/src/position_postprocessor/position_postprocessor.h% 25% Member fusePositions(long long curTs, const Position &indoorPos, const Position &outdoorPos, const NavigationStatus &navStatus) (function) of class navigine::navigation_core::PositionPostprocessor is not documented.
+/src/position_postprocessor/position_postprocessor.h% 26% Member fillIndoorOutdoorPositionStates(const Position &indoorPos, const Position &outdoorPos) (function) of class navigine::navigation_core::PositionPostprocessor is not documented.
+/src/position_postprocessor/position_postprocessor.h% 27% Member getIndoorPosition() (function) of class navigine::navigation_core::PositionPostprocessor is not documented.
+/src/position_postprocessor/position_postprocessor.h% 28% Member getOutdoorPosition() (function) of class navigine::navigation_core::PositionPostprocessor is not documented.
+/src/position_postprocessor/position_smoother_ab.h% 9% Compound navigine::navigation_core::PositionSmootherAB is not documented.
+/src/position_postprocessor/position_smoother_ab.h% 12% Member PositionSmootherAB(const NavigationSettings &navProps) (function) of class navigine::navigation_core::PositionSmootherAB is not documented.
+/src/position_postprocessor/position_smoother_ab.h% 13% Member smoothPosition(Position pos, const Level &level) override (function) of class navigine::navigation_core::PositionSmootherAB is not documented.
+/src/position_postprocessor/position_smoother_ab.h% 13% parameters of member navigine::navigation_core::PositionSmootherAB::smoothPosition are not (all) documented
+/src/position_postprocessor/position_smoother_ab.h% 14% Member reset(Position pos) override (function) of class navigine::navigation_core::PositionSmootherAB is not documented.
+/src/position_postprocessor/position_smoother_ab.h% 14% parameters of member navigine::navigation_core::PositionSmootherAB::reset are not (all) documented
+/src/position_postprocessor/position_smoother_lstsq.h% 10% Compound navigine::navigation_core::PositionSmootherLstsq is not documented.
+/src/position_postprocessor/position_smoother_lstsq.h% 13% Member PositionSmootherLstsq(const NavigationSettings &navProps) (function) of class navigine::navigation_core::PositionSmootherLstsq is not documented.
+/src/position_postprocessor/position_smoother_lstsq.h% 14% Member smoothPosition(Position pos, const Level &level) override (function) of class navigine::navigation_core::PositionSmootherLstsq is not documented.
+/src/position_postprocessor/position_smoother_lstsq.h% 14% parameters of member navigine::navigation_core::PositionSmootherLstsq::smoothPosition are not (all) documented
+/src/position_postprocessor/position_smoother_lstsq.h% 15% Member reset(Position pos) override (function) of class navigine::navigation_core::PositionSmootherLstsq is not documented.
+/src/position_postprocessor/position_smoother_lstsq.h% 15% parameters of member navigine::navigation_core::PositionSmootherLstsq::reset are not (all) documented
+/src/position_postprocessor/position_smoother.h% 11% Compound navigine::navigation_core::PositionSmoother is not documented.
+/src/position_postprocessor/position_smoother.h% 15% Member smoothPosition(Position pos, const Level &level)=0 (function) of class navigine::navigation_core::PositionSmoother is not documented.
+/src/position_postprocessor/position_smoother.h% 16% Member reset(Position pos)=0 (function) of class navigine::navigation_core::PositionSmoother is not documented.
+/src/position.h% 18% Compound navigine::navigation_core::Position is not documented.
+/src/position.h% 30% Member Position(double _x, double _y, LevelId _levelId, double _deviationM, long long _ts, bool _isEmpty, const Provider &_provider, double _heading) (function) of struct navigine::navigation_core::Position is not documented.
+/src/position.h% 43% Member levelId (variable) of struct navigine::navigation_core::Position is not documented.
+/src/position.h% 44% Member deviationM (variable) of struct navigine::navigation_core::Position is not documented.
+/src/position.h% 45% Member ts (variable) of struct navigine::navigation_core::Position is not documented.
+/src/position.h% 46% Member isEmpty (variable) of struct navigine::navigation_core::Position is not documented.
+/src/position.h% 47% Member provider (variable) of struct navigine::navigation_core::Position is not documented.
+/src/position.h% 48% Member heading (variable) of struct navigine::navigation_core::Position is not documented.
+/src/sensor_fusion/complementary_filter.h% 23% Compound navigine::navigation_core::Orientation is not documented.
+/src/sensor_fusion/complementary_filter.h% 25% Member roll (variable) of struct navigine::navigation_core::Orientation is not documented.
+/src/sensor_fusion/complementary_filter.h% 26% Member pitch (variable) of struct navigine::navigation_core::Orientation is not documented.
+/src/sensor_fusion/complementary_filter.h% 27% Member yaw (variable) of struct navigine::navigation_core::Orientation is not documented.
+/src/sensor_fusion/complementary_filter.h% 28% Member ts (variable) of struct navigine::navigation_core::Orientation is not documented.
+/src/sensor_fusion/complementary_filter.h% 29% Member Orientation(double roll_, double pitch_, double yaw_, long long ts_) (function) of struct navigine::navigation_core::Orientation is not documented.
+/src/sensor_fusion/complementary_filter.h% 36% Compound navigine::navigation_core::ComplementaryFilter is not documented.
+/src/sensor_fusion/complementary_filter.h% 39% Member ComplementaryFilter(const NavigationSettings &navProps, const double Ka=0.1, const double Km=0.05, const double Ki=0.0) (function) of class navigine::navigation_core::ComplementaryFilter is not documented.
+/src/sensor_fusion/complementary_filter.h% 46% Member getMagneticAzimuth() const (function) of class navigine::navigation_core::ComplementaryFilter is not documented.
+/src/sensor_fusion/complementary_filter.h% 47% Member getFusedAzimuth() const (function) of class navigine::navigation_core::ComplementaryFilter is not documented.
+/src/sensor_fusion/complementary_filter.h% 48% Member getDeviceAzimuth() const (function) of class navigine::navigation_core::ComplementaryFilter is not documented.
+/src/sensor_fusion/complementary_filter.h% 49% Member getGyroHeading() const (function) of class navigine::navigation_core::ComplementaryFilter is not documented.
+/src/sensor_fusion/complementary_filter.h% 50% Member getFusedOrientation() const (function) of class navigine::navigation_core::ComplementaryFilter is not documented.
+/src/sensor_fusion/complementary_filter.h% 51% Member update(const SensorMeasurement &msr) (function) of class navigine::navigation_core::ComplementaryFilter is not documented.
+/src/sensor_fusion/complementary_filter.h% 52% Member isDeviceAzimuthOutdated() const (function) of class navigine::navigation_core::ComplementaryFilter is not documented.
+/src/sensor_fusion/pedometer.h% 19% Compound navigine::navigation_core::Step is not documented.
+/src/sensor_fusion/pedometer.h% 21% Member ts (variable) of struct navigine::navigation_core::Step is not documented.
+/src/sensor_fusion/pedometer.h% 22% Member len (variable) of struct navigine::navigation_core::Step is not documented.
+/src/sensor_fusion/pedometer.h% 24% Member Step(long long stepTs, double stepLength) (function) of struct navigine::navigation_core::Step is not documented.
+/src/sensor_fusion/pedometer.h% 27% Compound navigine::navigation_core::Magnitude is not documented.
+/src/sensor_fusion/pedometer.h% 29% Member ts (variable) of struct navigine::navigation_core::Magnitude is not documented.
+/src/sensor_fusion/pedometer.h% 30% Member value (variable) of struct navigine::navigation_core::Magnitude is not documented.
+/src/sensor_fusion/pedometer.h% 32% Member Magnitude(long long msrTs, double magnitudeValue) (function) of struct navigine::navigation_core::Magnitude is not documented.
+/src/sensor_fusion/pedometer.h% 45% Member update(const SensorMeasurement &accMsr) (function) of class navigine::navigation_core::Pedometer is not documented.
+/src/sensor_fusion/pedometer.h% 46% Member calculateSteps() (function) of class navigine::navigation_core::Pedometer is not documented.
+/src/sensor_fusion/quaternion.h% 20% Compound navigine::navigation_core::Quaternion is not documented.
+/src/sensor_fusion/quaternion.h% 23% Member w (variable) of class navigine::navigation_core::Quaternion is not documented.
+/src/sensor_fusion/quaternion.h% 24% Member x (variable) of class navigine::navigation_core::Quaternion is not documented.
+/src/sensor_fusion/quaternion.h% 25% Member y (variable) of class navigine::navigation_core::Quaternion is not documented.
+/src/sensor_fusion/quaternion.h% 26% Member z (variable) of class navigine::navigation_core::Quaternion is not documented.
+/src/sensor_fusion/quaternion.h% 30% Member Quaternion(double _w, double x, double _y, double _z) (function) of class navigine::navigation_core::Quaternion is not documented.
+/src/sensor_fusion/quaternion.h% 31% Member Quaternion(double _x, double _y, double _z) (function) of class navigine::navigation_core::Quaternion is not documented.
+/src/sensor_fusion/quaternion.h% 32% Member Quaternion(const Vector3d &vec) (function) of class navigine::navigation_core::Quaternion is not documented.
+/src/sensor_fusion/quaternion.h% 34% Member normalized() const (function) of class navigine::navigation_core::Quaternion is not documented.
+/src/sensor_fusion/quaternion.h% 35% Member conj() const (function) of class navigine::navigation_core::Quaternion is not documented.
+/src/sensor_fusion/quaternion.h% 36% Member toVector3d() const (function) of class navigine::navigation_core::Quaternion is not documented.
+/src/sensor_fusion/quaternion.h% 38% Member toEuler() const (function) of class navigine::navigation_core::Quaternion is not documented.
+/src/sensor_fusion/quaternion.h% 40% Member operator+=(const Quaternion &r_q) (function) of class navigine::navigation_core::Quaternion is not documented.
+/src/sensor_fusion/quaternion.h% 41% Member operator-=(const Quaternion &r_q) (function) of class navigine::navigation_core::Quaternion is not documented.
+/src/sensor_fusion/quaternion.h% 42% Member operator*=(const double &scale) (function) of class navigine::navigation_core::Quaternion is not documented.
+/src/sensor_fusion/quaternion.h% 43% Member operator*=(const Quaternion &r_q) (function) of class navigine::navigation_core::Quaternion is not documented.
+/src/sensor_fusion/sensor_fusion.h% 22% Compound navigine::navigation_core::SensorFusion is not documented.
+/src/sensor_fusion/sensor_fusion.h% 25% Member SensorFusion(const NavigationSettings &navProps) (function) of class navigine::navigation_core::SensorFusion is not documented.
+/src/sensor_fusion/sensor_fusion.h% 26% Member calculateDisplacement(const SensorMeasurement &msr, long long tsMs) (function) of class navigine::navigation_core::SensorFusion is not documented.
+/src/triangulation.h% 14% Compound navigine::navigation_core::TriangleVertex is not documented.
+/src/triangulation.h% 16% Member TriangleVertex(double x_, double y_, ReferencePointId id_) (function) of struct navigine::navigation_core::TriangleVertex is not documented.
+/src/triangulation.h% 19% Member operator==(const TriangleVertex &v) const (function) of struct navigine::navigation_core::TriangleVertex is not documented.
+/src/triangulation.h% 20% Member operator!=(const TriangleVertex &v) const (function) of struct navigine::navigation_core::TriangleVertex is not documented.
+/src/triangulation.h% 21% Member operator<(const TriangleVertex &v) const (function) of struct navigine::navigation_core::TriangleVertex is not documented.
+/src/triangulation.h% 22% Member operator>(const TriangleVertex &v) const (function) of struct navigine::navigation_core::TriangleVertex is not documented.
+/src/triangulation.h% 23% Member operator<=(const TriangleVertex &v) const (function) of struct navigine::navigation_core::TriangleVertex is not documented.
+/src/triangulation.h% 24% Member operator>=(const TriangleVertex &v) const (function) of struct navigine::navigation_core::TriangleVertex is not documented.
+/src/triangulation.h% 26% Member x (variable) of struct navigine::navigation_core::TriangleVertex is not documented.
+/src/triangulation.h% 27% Member y (variable) of struct navigine::navigation_core::TriangleVertex is not documented.
+/src/triangulation.h% 28% Member id (variable) of struct navigine::navigation_core::TriangleVertex is not documented.
+/src/triangulation.h% 31% Compound navigine::navigation_core::TriangleEdge is not documented.
+/src/triangulation.h% 34% Member TriangleEdge(const TriangleVertex &a, const TriangleVertex &b) (function) of class navigine::navigation_core::TriangleEdge is not documented.
+/src/triangulation.h% 38% Member begin() const (function) of class navigine::navigation_core::TriangleEdge is not documented.
+/src/triangulation.h% 39% Member end() const (function) of class navigine::navigation_core::TriangleEdge is not documented.
+/src/triangulation.h% 41% Member length() const (function) of class navigine::navigation_core::TriangleEdge is not documented.
+/src/triangulation.h% 44% Member operator==(const TriangleEdge &e) const (function) of class navigine::navigation_core::TriangleEdge is not documented.
+/src/triangulation.h% 45% Member operator!=(const TriangleEdge &e) const (function) of class navigine::navigation_core::TriangleEdge is not documented.
+/src/triangulation.h% 46% Member operator<(const TriangleEdge &e) const (function) of class navigine::navigation_core::TriangleEdge is not documented.
+/src/triangulation.h% 47% Member operator>(const TriangleEdge &e) const (function) of class navigine::navigation_core::TriangleEdge is not documented.
+/src/triangulation.h% 48% Member operator<=(const TriangleEdge &e) const (function) of class navigine::navigation_core::TriangleEdge is not documented.
+/src/triangulation.h% 49% Member operator>=(const TriangleEdge &e) const (function) of class navigine::navigation_core::TriangleEdge is not documented.
+/src/triangulation.h% 56% Compound navigine::navigation_core::Triangle is not documented.
+/src/triangulation.h% 59% Member Triangle(const TriangleVertex &a, const TriangleVertex &b, const TriangleVertex &c) (function) of class navigine::navigation_core::Triangle is not documented.
+/src/triangulation.h% 65% Member getA() const (function) of class navigine::navigation_core::Triangle is not documented.
+/src/triangulation.h% 66% Member getB() const (function) of class navigine::navigation_core::Triangle is not documented.
+/src/triangulation.h% 67% Member getC() const (function) of class navigine::navigation_core::Triangle is not documented.
+/src/triangulation.h% 69% Member getAB() const (function) of class navigine::navigation_core::Triangle is not documented.
+/src/triangulation.h% 70% Member getBA() const (function) of class navigine::navigation_core::Triangle is not documented.
+/src/triangulation.h% 72% Member getBC() const (function) of class navigine::navigation_core::Triangle is not documented.
+/src/triangulation.h% 73% Member getCB() const (function) of class navigine::navigation_core::Triangle is not documented.
+/src/triangulation.h% 75% Member getAC() const (function) of class navigine::navigation_core::Triangle is not documented.
+/src/triangulation.h% 76% Member getCA() const (function) of class navigine::navigation_core::Triangle is not documented.
+/src/triangulation.h% 78% Member operator==(const Triangle &t) const (function) of class navigine::navigation_core::Triangle is not documented.
+/src/triangulation.h% 79% Member operator!=(const Triangle &t) const (function) of class navigine::navigation_core::Triangle is not documented.
+/src/triangulation.h% 80% Member operator<(const Triangle &t) const (function) of class navigine::navigation_core::Triangle is not documented.
+/src/triangulation.h% 81% Member operator>(const Triangle &t) const (function) of class navigine::navigation_core::Triangle is not documented.
+/src/triangulation.h% 82% Member operator<=(const Triangle &t) const (function) of class navigine::navigation_core::Triangle is not documented.
+/src/triangulation.h% 83% Member operator>=(const Triangle &t) const (function) of class navigine::navigation_core::Triangle is not documented.
+/src/triangulation.h% 85% Member square() const (function) of class navigine::navigation_core::Triangle is not documented.
+/src/triangulation.h% 90% Member sinA() const (function) of class navigine::navigation_core::Triangle is not documented.
+/src/triangulation.h% 95% Member sinB() const (function) of class navigine::navigation_core::Triangle is not documented.
+/src/triangulation.h% 100% Member sinC() const (function) of class navigine::navigation_core::Triangle is not documented.
+/src/triangulation.h% 105% Member circumcircle_contains(const TriangleVertex &X) const (function) of class navigine::navigation_core::Triangle is not documented.
+/src/trilateration.h% 8% Compound navigine::navigation_core::Trilateration is not documented.
+/src/trilateration.h% 11% Member calculateAltitude(const Level &level, const RadioMeasurementsData &radioMeasurements) (function) of class navigine::navigation_core::Trilateration is not documented.
+/tools/verification/helpers.h% 10% Compound NavigationPoint is not documented.
+/tools/verification/helpers.h% 14% Member NavigationPoint(long long _timeMs, double _lat, double _lng, double _angle, const navigine::navigation_core::LevelId &_level) (function) of struct NavigationPoint is not documented.
+/tools/verification/helpers.h% 23% Member timeMs (variable) of struct NavigationPoint is not documented.
+/tools/verification/helpers.h% 24% Member lat (variable) of struct NavigationPoint is not documented.
+/tools/verification/helpers.h% 25% Member lng (variable) of struct NavigationPoint is not documented.
+/tools/verification/helpers.h% 26% Member angle (variable) of struct NavigationPoint is not documented.
+/tools/verification/helpers.h% 28% Member level (variable) of struct NavigationPoint is not documented.

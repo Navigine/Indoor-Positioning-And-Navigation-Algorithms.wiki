@@ -1,0 +1,525 @@
+/tools/verification/helpers.h| 10 | warning: Compound NavigationPoint is not documented.
+/src/level_estimator/barometer.h| 20 | warning: Compound navigine::navigation_core::Barometer is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 14 | warning: Compound navigine::navigation_core::CommonSettings is not documented.
+/src/sensor_fusion/complementary_filter.h| 36 | warning: Compound navigine::navigation_core::ComplementaryFilter is not documented.
+/src/device_properties.h| 9 | warning: Compound navigine::navigation_core::DeviceProperties is not documented.
+/include/navigine/navigation-core/geolevel.h| 25 | warning: Compound navigine::navigation_core::GeoLevel is not documented.
+/include/navigine/navigation-core/point.h| 13 | warning: Compound navigine::navigation_core::GeoPoint is not documented.
+/include/navigine/navigation-core/point.h| 29 | warning: Compound navigine::navigation_core::GeoPoint3D is not documented.
+/src/position_estimator/position_estimator_outdoor.h| 22 | warning: Compound navigine::navigation_core::GpsPosition is not documented.
+/include/navigine/navigation-core/graph.h| 18 | warning: Compound navigine::navigation_core::Graph is not documented.
+/include/navigine/navigation-core/graph.h| 21 | warning: Compound navigine::navigation_core::Graph::Vertex is not documented.
+/include/navigine/navigation-core/graph_particle.h| 15 | warning: Compound navigine::navigation_core::GraphParticle is not documented.
+/include/navigine/navigation-core/level.h| 30 | warning: Compound navigine::navigation_core::Level is not documented.
+/include/navigine/navigation-core/level_collector.h| 26 | warning: Compound navigine::navigation_core::LevelCollector is not documented.
+/src/level_estimator/level_estimator.h| 22 | warning: Compound navigine::navigation_core::LevelEstimator is not documented.
+/src/level_estimator/level_estimator_radiomap.h| 15 | warning: Compound navigine::navigation_core::LevelEstimatorRadiomap is not documented.
+/src/level_estimator/level_estimator_transmitters.h| 15 | warning: Compound navigine::navigation_core::LevelEstimatorTransmitters is not documented.
+/src/level_estimator/level_history.h| 17 | warning: Compound navigine::navigation_core::LevelHistory is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 108 | warning: Compound navigine::navigation_core::LevelSettings is not documented.
+/src/likelihood/likelihood.h| 19 | warning: Compound navigine::navigation_core::Likelihood is not documented.
+/src/likelihood/likelihood_radiomap.h| 13 | warning: Compound navigine::navigation_core::LikelihoodRadiomap is not documented.
+/include/navigine/navigation-core/location_point.h| 16 | warning: Compound navigine::navigation_core::LocationPoint is not documented.
+/include/navigine/navigation-core/logger.h| 21 | warning: Compound navigine::navigation_core::Logger is not documented.
+/src/sensor_fusion/pedometer.h| 27 | warning: Compound navigine::navigation_core::Magnitude is not documented.
+/include/navigine/navigation-core/navigation_input.h| 22 | warning: Compound navigine::navigation_core::MeasurementDataWithTimeStamp is not documented.
+/src/measurements/measurement_preprocessor.h| 48 | warning: Compound navigine::navigation_core::MeasurementsPreprocessor is not documented.
+/include/navigine/navigation-core/motion_info.h| 15 | warning: Compound navigine::navigation_core::MotionInfo is not documented.
+/include/navigine/navigation-core/navigation_client.h| 12 | warning: Compound navigine::navigation_core::NavigationClient is not documented.
+/src/navigation_client_impl.h| 20 | warning: Compound navigine::navigation_core::NavigationClientImpl is not documented.
+/include/navigine/navigation-core/navigation_output.h| 25 | warning: Compound navigine::navigation_core::NavigationOutput is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 113 | warning: Compound navigine::navigation_core::NavigationSettings is not documented.
+/include/navigine/navigation-core/navigation_state.h| 18 | warning: Compound navigine::navigation_core::NavigationState is not documented.
+/src/position_postprocessor/navigation_time_smoother.h| 15 | warning: Compound navigine::navigation_core::NavigationTimeSmoother is not documented.
+/include/navigine/navigation-core/navigation_input.h| 61 | warning: Compound navigine::navigation_core::NmeaMeasurementData is not documented.
+/src/sensor_fusion/complementary_filter.h| 23 | warning: Compound navigine::navigation_core::Orientation is not documented.
+/include/navigine/navigation-core/transmitter.h| 12 | warning: Compound navigine::navigation_core::PathlossModel is not documented.
+/src/position_postprocessor/polynomial_fit.h| 22 | warning: Compound navigine::navigation_core::PolynomialFit is not documented.
+/src/position.h| 18 | warning: Compound navigine::navigation_core::Position is not documented.
+/src/position_estimator/position_estimator.h| 16 | warning: Compound navigine::navigation_core::PositionEstimator is not documented.
+/src/position_estimator/position_estimator_knn.h| 18 | warning: Compound navigine::navigation_core::PositionEstimatorKnn is not documented.
+/src/position_estimator/position_estimator_outdoor.h| 65 | warning: Compound navigine::navigation_core::PositionEstimatorOutdoor is not documented.
+/src/position_estimator/position_estimator_zone.h| 19 | warning: Compound navigine::navigation_core::PositionEstimatorZone is not documented.
+/src/position_postprocessor/position_postprocessor.h| 15 | warning: Compound navigine::navigation_core::PositionPostprocessor is not documented.
+/src/position_postprocessor/position_smoother.h| 11 | warning: Compound navigine::navigation_core::PositionSmoother is not documented.
+/src/position_postprocessor/position_smoother_ab.h| 9 | warning: Compound navigine::navigation_core::PositionSmootherAB is not documented.
+/src/position_postprocessor/position_smoother_lstsq.h| 10 | warning: Compound navigine::navigation_core::PositionSmootherLstsq is not documented.
+/src/sensor_fusion/quaternion.h| 20 | warning: Compound navigine::navigation_core::Quaternion is not documented.
+/src/measurements/measurement_preprocessor.h| 19 | warning: Compound navigine::navigation_core::RadioMeasurementBuffer is not documented.
+/include/navigine/navigation-core/navigation_input.h| 28 | warning: Compound navigine::navigation_core::RadioMeasurementData is not documented.
+/include/navigine/navigation-core/radiomap.h| 18 | warning: Compound navigine::navigation_core::Radiomap is not documented.
+/src/knn/knn_utils.h| 22 | warning: Compound navigine::navigation_core::RefPointsTriangle is not documented.
+/include/navigine/navigation-core/reference_point.h| 31 | warning: Compound navigine::navigation_core::ReferencePoint is not documented.
+/src/sensor_fusion/sensor_fusion.h| 22 | warning: Compound navigine::navigation_core::SensorFusion is not documented.
+/include/navigine/navigation-core/navigation_input.h| 46 | warning: Compound navigine::navigation_core::SensorMeasurementData is not documented.
+/src/position_estimator/position_estimator_outdoor.h| 46 | warning: Compound navigine::navigation_core::SigmaFilter is not documented.
+/include/navigine/navigation-core/reference_point.h| 18 | warning: Compound navigine::navigation_core::SignalStatistics is not documented.
+/src/sensor_fusion/pedometer.h| 19 | warning: Compound navigine::navigation_core::Step is not documented.
+/include/navigine/navigation-core/transmitter.h| 29 | warning: Compound navigine::navigation_core::Transmitter is not documented.
+/src/triangulation.h| 56 | warning: Compound navigine::navigation_core::Triangle is not documented.
+/src/triangulation.h| 31 | warning: Compound navigine::navigation_core::TriangleEdge is not documented.
+/src/triangulation.h| 14 | warning: Compound navigine::navigation_core::TriangleVertex is not documented.
+/src/knn/knn_utils.h| 29 | warning: Compound navigine::navigation_core::TriangleVerticesWeights is not documented.
+/src/trilateration.h| 8 | warning: Compound navigine::navigation_core::Trilateration is not documented.
+/include/navigine/navigation-core/vector3d.h| 15 | warning: Compound navigine::navigation_core::Vector3d is not documented.
+/include/navigine/navigation-core/xy_particle.h| 15 | warning: Compound navigine::navigation_core::XYParticle is not documented.
+/include/navigine/navigation-core/point.h| 48 | warning: Compound navigine::navigation_core::XYPoint is not documented.
+/include/navigine/navigation-core/point.h| 64 | warning: Compound navigine::navigation_core::XYZPoint is not documented.
+/tools/verification/helpers.h| 14 | warning: Member NavigationPoint(long long _timeMs, double _lat, double _lng, double _angle, const navigine::navigation_core::LevelId &_level) (function) of struct NavigationPoint is not documented.
+/tools/verification/helpers.h| 23 | warning: Member timeMs (variable) of struct NavigationPoint is not documented.
+/tools/verification/helpers.h| 24 | warning: Member lat (variable) of struct NavigationPoint is not documented.
+/tools/verification/helpers.h| 25 | warning: Member lng (variable) of struct NavigationPoint is not documented.
+/tools/verification/helpers.h| 26 | warning: Member angle (variable) of struct NavigationPoint is not documented.
+/tools/verification/helpers.h| 28 | warning: Member level (variable) of struct NavigationPoint is not documented.
+/src/level_estimator/barometer.h| 24 | warning: Member checkLevelChange(const LevelId &levelId, const SensorMeasurement &sensorMsr) (function) of class navigine::navigation_core::Barometer is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 15 | warning: Member UseAlgorithm (enumeration) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 16 | warning: Member MeasurementType (enumeration) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 17 | warning: Member SignalsToUse (enumeration) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 19 | warning: Member useAlgorithm (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 20 | warning: Member lklCorrectionNoise (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 21 | warning: Member useEnuAzimuth (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 22 | warning: Member useDifferentionMode (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 23 | warning: Member useTxPower (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 24 | warning: Member useRadiomap (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 25 | warning: Member useStops (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 26 | warning: Member useTracking (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 27 | warning: Member stopDetectionTime (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 28 | warning: Member minDeviationM (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 29 | warning: Member averageMovSpeed (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 30 | warning: Member measurementType (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 32 | warning: Member useBestRefPointLevel (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 33 | warning: Member useBarometer (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 35 | warning: Member useUnknownTransmitters (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 36 | warning: Member sigCutOffRss (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 37 | warning: Member useClosestAps (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 38 | warning: Member numClosestAps (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 39 | warning: Member sigAveragingTime (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 40 | warning: Member sigWindowShift (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 41 | warning: Member signalsToUse (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 43 | warning: Member numParticles (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 44 | warning: Member minMsrNumForMutation (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 45 | warning: Member resamplingThreshold (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 46 | warning: Member minNumParticlesAlive (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 47 | warning: Member gyroNoiseDegree (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 48 | warning: Member stepNoiseDeviationMeters (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 49 | warning: Member useProjectionToWhiteArea (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 51 | warning: Member numParticlesAroundClosestAp (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 52 | warning: Member numParticlesToMutate (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 53 | warning: Member numSamplingAttempts (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 54 | warning: Member numInitializationAttempts (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 55 | warning: Member useUniformSampling (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 57 | warning: Member kNeighbors (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 58 | warning: Member useTriangles (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 59 | warning: Member useDiffMode (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 60 | warning: Member minNumOfMeasurementsForPositionCalculation (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 62 | warning: Member smoothing (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 63 | warning: Member deadReckoningTime (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 64 | warning: Member stopUpdateTime (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 65 | warning: Member graphProjDist (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 66 | warning: Member useStopsDistanceThresholdM (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 70 | warning: Member useSmoothing (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 71 | warning: Member useGraphProjection (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 72 | warning: Member useAccuracyForSmoothing (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 73 | warning: Member useSpeedConstraint (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 74 | warning: Member useBarriers (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 75 | warning: Member useTimeSmoothing (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 76 | warning: Member useAbFilter (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 78 | warning: Member useAltitude (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 79 | warning: Member useGps (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 80 | warning: Member useInstantGpsPosition (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 81 | warning: Member preferIndoorSolution (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 82 | warning: Member fuseGps (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 83 | warning: Member useGpsOutsideMap (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 84 | warning: Member useGpsSigmaFilter (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 85 | warning: Member sigmaFilterWindow (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 86 | warning: Member sigmaFilterDelta (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 87 | warning: Member minNumSats (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 89 | warning: Member priorDeviation (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 90 | warning: Member minGpsDeviation (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 91 | warning: Member maxGpsDeviation (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 92 | warning: Member fuseGpsBorderM (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 93 | warning: Member noSignalTimeThreshold (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 94 | warning: Member noActionTimeThreshold (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 95 | warning: Member positionIsTooOldSec (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 96 | warning: Member gpsValidTimeWindowSec (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 98 | warning: Member useCalculatedAzimuth (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 99 | warning: Member deviceAzimuthLifetimeSeconds (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 100 | warning: Member stepMultiplier (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 102 | warning: Member hasAccelerometer (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 103 | warning: Member hasGyroscope (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 105 | warning: Member wiFiRttOffset (variable) of struct navigine::navigation_core::CommonSettings is not documented.
+/src/sensor_fusion/complementary_filter.h| 39 | warning: Member ComplementaryFilter(const NavigationSettings &navProps, const double Ka=0.1, const double Km=0.05, const double Ki=0.0) (function) of class navigine::navigation_core::ComplementaryFilter is not documented.
+/src/sensor_fusion/complementary_filter.h| 46 | warning: Member getMagneticAzimuth() const (function) of class navigine::navigation_core::ComplementaryFilter is not documented.
+/src/sensor_fusion/complementary_filter.h| 47 | warning: Member getFusedAzimuth() const (function) of class navigine::navigation_core::ComplementaryFilter is not documented.
+/src/sensor_fusion/complementary_filter.h| 48 | warning: Member getDeviceAzimuth() const (function) of class navigine::navigation_core::ComplementaryFilter is not documented.
+/src/sensor_fusion/complementary_filter.h| 49 | warning: Member getGyroHeading() const (function) of class navigine::navigation_core::ComplementaryFilter is not documented.
+/src/sensor_fusion/complementary_filter.h| 50 | warning: Member getFusedOrientation() const (function) of class navigine::navigation_core::ComplementaryFilter is not documented.
+/src/sensor_fusion/complementary_filter.h| 51 | warning: Member update(const SensorMeasurement &msr) (function) of class navigine::navigation_core::ComplementaryFilter is not documented.
+/src/sensor_fusion/complementary_filter.h| 52 | warning: Member isDeviceAzimuthOutdated() const (function) of class navigine::navigation_core::ComplementaryFilter is not documented.
+/src/device_properties.h| 14 | warning: Member DeviceProperties(const std::string &_id, const std::string &_model, bool _hasAcc=false, bool _hasGyro=false, bool _hasMagn=false, bool _hasBaro=false) (function) of class navigine::navigation_core::DeviceProperties is not documented.
+/src/device_properties.h| 28 | warning: Member getId(void) const (function) of class navigine::navigation_core::DeviceProperties is not documented.
+/src/device_properties.h| 29 | warning: Member getModel(void) const (function) of class navigine::navigation_core::DeviceProperties is not documented.
+/src/device_properties.h| 30 | warning: Member hasAccel(void) const (function) of class navigine::navigation_core::DeviceProperties is not documented.
+/src/device_properties.h| 31 | warning: Member hasGyro(void) const (function) of class navigine::navigation_core::DeviceProperties is not documented.
+/src/device_properties.h| 32 | warning: Member hasMagn(void) const (function) of class navigine::navigation_core::DeviceProperties is not documented.
+/src/device_properties.h| 33 | warning: Member hasBaro(void) const (function) of class navigine::navigation_core::DeviceProperties is not documented.
+/include/navigine/navigation-core/geolevel.h| 27 | warning: Member id (variable) of struct navigine::navigation_core::GeoLevel is not documented.
+/include/navigine/navigation-core/geolevel.h| 28 | warning: Member transmitters (variable) of struct navigine::navigation_core::GeoLevel is not documented.
+/include/navigine/navigation-core/geolevel.h| 29 | warning: Member referencePoints (variable) of struct navigine::navigation_core::GeoLevel is not documented.
+/include/navigine/navigation-core/geolevel.h| 30 | warning: Member geometry (variable) of struct navigine::navigation_core::GeoLevel is not documented.
+/include/navigine/navigation-core/geolevel.h| 31 | warning: Member graph (variable) of struct navigine::navigation_core::GeoLevel is not documented.
+/include/navigine/navigation-core/geolevel.h| 32 | warning: Member altitude (variable) of struct navigine::navigation_core::GeoLevel is not documented.
+/include/navigine/navigation-core/point.h| 20 | warning: Member GeoPoint(double _latitude, double _longitude) (function) of struct navigine::navigation_core::GeoPoint is not documented.
+/include/navigine/navigation-core/point.h| 25 | warning: Member latitude (variable) of struct navigine::navigation_core::GeoPoint is not documented.
+/include/navigine/navigation-core/point.h| 26 | warning: Member longitude (variable) of struct navigine::navigation_core::GeoPoint is not documented.
+/include/navigine/navigation-core/point.h| 37 | warning: Member GeoPoint3D(double _latitude, double _longitude, double _altitude) (function) of struct navigine::navigation_core::GeoPoint3D is not documented.
+/include/navigine/navigation-core/point.h| 43 | warning: Member latitude (variable) of struct navigine::navigation_core::GeoPoint3D is not documented.
+/include/navigine/navigation-core/point.h| 44 | warning: Member longitude (variable) of struct navigine::navigation_core::GeoPoint3D is not documented.
+/include/navigine/navigation-core/point.h| 45 | warning: Member altitude (variable) of struct navigine::navigation_core::GeoPoint3D is not documented.
+/src/position_estimator/position_estimator_outdoor.h| 24 | warning: Member GpsPosition(double _latitude, double _longitude, double _deviation, long long _ts) (function) of struct navigine::navigation_core::GpsPosition is not documented.
+/src/position_estimator/position_estimator_outdoor.h| 38 | warning: Member latitude (variable) of struct navigine::navigation_core::GpsPosition is not documented.
+/src/position_estimator/position_estimator_outdoor.h| 39 | warning: Member longitude (variable) of struct navigine::navigation_core::GpsPosition is not documented.
+/src/position_estimator/position_estimator_outdoor.h| 40 | warning: Member altitude (variable) of struct navigine::navigation_core::GpsPosition is not documented.
+/src/position_estimator/position_estimator_outdoor.h| 41 | warning: Member deviation (variable) of struct navigine::navigation_core::GpsPosition is not documented.
+/src/position_estimator/position_estimator_outdoor.h| 42 | warning: Member ts (variable) of struct navigine::navigation_core::GpsPosition is not documented.
+/src/position_estimator/position_estimator_outdoor.h| 43 | warning: Member isEmpty (variable) of struct navigine::navigation_core::GpsPosition is not documented.
+/include/navigine/navigation-core/graph.h| 28 | warning: Member VertexIterator (typedef) of class navigine::navigation_core::Graph is not documented.
+/include/navigine/navigation-core/graph.h| 29 | warning: Member EdgeIterator (typedef) of class navigine::navigation_core::Graph is not documented.
+/include/navigine/navigation-core/graph.h| 34 | warning: Member hasVertex(int id) const (function) of class navigine::navigation_core::Graph is not documented.
+/include/navigine/navigation-core/graph.h| 39 | warning: Member vertex(int id) const (function) of class navigine::navigation_core::Graph is not documented.
+/include/navigine/navigation-core/graph.h| 44 | warning: Member getVertex(int id) const (function) of class navigine::navigation_core::Graph is not documented.
+/include/navigine/navigation-core/graph.h| 49 | warning: Member vertexBegin() const (function) of class navigine::navigation_core::Graph is not documented.
+/include/navigine/navigation-core/graph.h| 54 | warning: Member vertexEnd() const (function) of class navigine::navigation_core::Graph is not documented.
+/include/navigine/navigation-core/graph.h| 59 | warning: Member edgesBegin() const (function) of class navigine::navigation_core::Graph is not documented.
+/include/navigine/navigation-core/graph.h| 64 | warning: Member edgesEnd() const (function) of class navigine::navigation_core::Graph is not documented.
+/include/navigine/navigation-core/graph.h| 69 | warning: Member addVertex(const Point &p) (function) of class navigine::navigation_core::Graph is not documented.
+/include/navigine/navigation-core/graph.h| 76 | warning: Member addEdge(int v1, int v2) (function) of class navigine::navigation_core::Graph is not documented.
+/include/navigine/navigation-core/graph_particle.h| 24 | warning: Member GraphParticle(int _edge, int _fromVertex, int _toVertex, double _percent, double _x, double _y, double _angle) (function) of struct navigine::navigation_core::GraphParticle is not documented.
+/include/navigine/navigation-core/graph_particle.h| 33 | warning: Member edgeId (variable) of struct navigine::navigation_core::GraphParticle is not documented.
+/include/navigine/navigation-core/graph_particle.h| 34 | warning: Member fromVertex (variable) of struct navigine::navigation_core::GraphParticle is not documented.
+/include/navigine/navigation-core/graph_particle.h| 35 | warning: Member toVertex (variable) of struct navigine::navigation_core::GraphParticle is not documented.
+/include/navigine/navigation-core/graph_particle.h| 36 | warning: Member percent (variable) of struct navigine::navigation_core::GraphParticle is not documented.
+/include/navigine/navigation-core/xy_particle.h| 27 | warning: Member angle (variable) of struct navigine::navigation_core::XYParticle is not documented.
+/include/navigine/navigation-core/point.h| 60 | warning: Member x (variable) of struct navigine::navigation_core::XYPoint is not documented.
+/include/navigine/navigation-core/point.h| 61 | warning: Member y (variable) of struct navigine::navigation_core::XYPoint is not documented.
+/include/navigine/navigation-core/level.h| 62 | warning: Member setGeometry(const LevelGeometry &levelGeometry) (function) of class navigine::navigation_core::Level is not documented.
+/include/navigine/navigation-core/level.h| 64 | warning: Member id() const (function) of class navigine::navigation_core::Level is not documented.
+/include/navigine/navigation-core/level.h| 65 | warning: Member bindingPoint() const (function) of class navigine::navigation_core::Level is not documented.
+/include/navigine/navigation-core/level.h| 67 | warning: Member containsTransmitter(const TransmitterId &txId) const (function) of class navigine::navigation_core::Level is not documented.
+/include/navigine/navigation-core/level.h| 68 | warning: Member transmitter(const TransmitterId &txId) const (function) of class navigine::navigation_core::Level is not documented.
+/include/navigine/navigation-core/level.h| 70 | warning: Member radiomap() const (function) of class navigine::navigation_core::Level is not documented.
+/include/navigine/navigation-core/level.h| 71 | warning: Member graph() const (function) of class navigine::navigation_core::Level is not documented.
+/include/navigine/navigation-core/level.h| 72 | warning: Member geometry() const (function) of class navigine::navigation_core::Level is not documented.
+/include/navigine/navigation-core/level_collector.h| 30 | warning: Member hasLevel(const LevelId &levelId) const (function) of class navigine::navigation_core::LevelCollector is not documented.
+/include/navigine/navigation-core/level_collector.h| 31 | warning: Member level(const LevelId &levelId) const (function) of class navigine::navigation_core::LevelCollector is not documented.
+/include/navigine/navigation-core/level_collector.h| 32 | warning: Member addGeoLevel(const GeoLevel &geoLevel) (function) of class navigine::navigation_core::LevelCollector is not documented.
+/include/navigine/navigation-core/level_collector.h| 33 | warning: Member levels() const (function) of class navigine::navigation_core::LevelCollector is not documented.
+/include/navigine/navigation-core/level_collector.h| 34 | warning: Member findLevelByTransmitterId(const TransmitterId &transmitterId) const (function) of class navigine::navigation_core::LevelCollector is not documented.
+/src/level_estimator/level_estimator.h| 25 | warning: Member LevelEstimator(const NavigationSettings &navProps) (function) of class navigine::navigation_core::LevelEstimator is not documented.
+/src/level_estimator/level_estimator.h| 27 | warning: Member calculateLevel(const RadioMeasurementsData &radioMsr, const SensorMeasurement &sensorMsr) (function) of class navigine::navigation_core::LevelEstimator is not documented.
+/src/level_estimator/level_estimator.h| 32 | warning: Member detectCurrentLevel(const RadioMeasurementsData &radioMsr)=0 (function) of class navigine::navigation_core::LevelEstimator is not documented.
+/src/level_estimator/level_estimator_radiomap.h| 18 | warning: Member LevelEstimatorRadiomap(const std::shared_ptr< LevelCollector > &levelCollector, const NavigationSettings &navProps) (function) of class navigine::navigation_core::LevelEstimatorRadiomap is not documented.
+/src/level_estimator/level_estimator.h| 27 | warning: Member calculateLevel(const RadioMeasurementsData &radioMsr, const SensorMeasurement &sensorMsr) (function) of class navigine::navigation_core::LevelEstimator is not documented.
+/src/level_estimator/level_estimator_radiomap.h| 23 | warning: Member detectCurrentLevel(const RadioMeasurementsData &radioMsr) override (function) of class navigine::navigation_core::LevelEstimatorRadiomap is not documented.
+/src/level_estimator/level_estimator_radiomap.h| 23 | warning: parameters of member navigine::navigation_core::LevelEstimatorRadiomap::detectCurrentLevel are not (all) documented
+/src/level_estimator/level_estimator_transmitters.h| 18 | warning: Member LevelEstimatorTransmitters(const std::shared_ptr< LevelCollector > &levelCollector, const NavigationSettings &navProps) (function) of class navigine::navigation_core::LevelEstimatorTransmitters is not documented.
+/src/level_estimator/level_estimator.h| 27 | warning: Member calculateLevel(const RadioMeasurementsData &radioMsr, const SensorMeasurement &sensorMsr) (function) of class navigine::navigation_core::LevelEstimator is not documented.
+/src/level_estimator/level_estimator_transmitters.h| 23 | warning: Member detectCurrentLevel(const RadioMeasurementsData &radioMsr) override (function) of class navigine::navigation_core::LevelEstimatorTransmitters is not documented.
+/src/level_estimator/level_estimator_transmitters.h| 23 | warning: parameters of member navigine::navigation_core::LevelEstimatorTransmitters::detectCurrentLevel are not (all) documented
+/include/navigine/navigation-core/level_geometry.h| 42 | warning: Member allowedArea() const (function) of class navigine::navigation_core::LevelGeometry is not documented.
+/include/navigine/navigation-core/level_geometry.h| 43 | warning: Member boundingBox() const (function) of class navigine::navigation_core::LevelGeometry is not documented.
+/src/level_estimator/level_history.h| 21 | warning: Member detectLevelUsingHistory(const LevelId &detectedLevelId) (function) of class navigine::navigation_core::LevelHistory is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 109 | warning: Member normalModeA (variable) of struct navigine::navigation_core::LevelSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 110 | warning: Member normalModeB (variable) of struct navigine::navigation_core::LevelSettings is not documented.
+/src/likelihood/likelihood.h| 23 | warning: Member calculateWeights(const Level &levelCollector, const RadioMeasurementsData &msr, const std::vector< XYParticle > &particles)=0 (function) of class navigine::navigation_core::Likelihood is not documented.
+/src/likelihood/likelihood.h| 44 | warning: Member hasSufficientMeasurementsForUpdate(const Level &level, const RadioMeasurementsData &radioMsr) const =0 (function) of class navigine::navigation_core::Likelihood is not documented.
+/src/likelihood/likelihood.h| 48 | warning: Member hasSufficientMeasurementsForMutation(const Level &level, const RadioMeasurementsData &radioMsr) const =0 (function) of class navigine::navigation_core::Likelihood is not documented.
+/src/likelihood/likelihood.h| 62 | warning: Member getLikelihoodModel(void)=0 (function) of class navigine::navigation_core::Likelihood is not documented.
+/src/likelihood/likelihood.h| 64 | warning: Member getOnlyCorrectlyIntersectedMeasurements(const Level &level, const RadioMeasurementsData &radioMsr) const =0 (function) of class navigine::navigation_core::Likelihood is not documented.
+/src/likelihood/likelihood.h| 58 | warning: parameters of member navigine::navigation_core::Likelihood::calculateSamplingCenters are not (all) documented
+/src/likelihood/likelihood.h| 58 | warning: return type of member navigine::navigation_core::Likelihood::calculateSamplingCenters is not documented
+/src/likelihood/likelihood.h| 32 | warning: parameters of member navigine::navigation_core::Likelihood::doPreliminaryCalculations are not (all) documented
+/src/likelihood/likelihood.h| 39 | warning: parameters of member navigine::navigation_core::Likelihood::getWeight are not (all) documented
+/src/likelihood/likelihood.h| 39 | warning: return type of member navigine::navigation_core::Likelihood::getWeight is not documented
+/src/likelihood/likelihood_radiomap.h| 16 | warning: Member LikelihoodRadiomap(const std::shared_ptr< LevelCollector > &levelCollector, const NavigationSettings &navProps) (function) of class navigine::navigation_core::LikelihoodRadiomap is not documented.
+/src/likelihood/likelihood_radiomap.h| 20 | warning: Member calculateWeights(const Level &level, const RadioMeasurementsData &radioMsr, const std::vector< XYParticle > &particles) override (function) of class navigine::navigation_core::LikelihoodRadiomap is not documented.
+/src/likelihood/likelihood_radiomap.h| 41 | warning: Member hasSufficientMeasurementsForUpdate(const Level &level, const RadioMeasurementsData &radioMsr) const override (function) of class navigine::navigation_core::LikelihoodRadiomap is not documented.
+/src/likelihood/likelihood_radiomap.h| 46 | warning: Member hasSufficientMeasurementsForMutation(const Level &level, const RadioMeasurementsData &radioMsr) const override (function) of class navigine::navigation_core::LikelihoodRadiomap is not documented.
+/src/likelihood/likelihood_radiomap.h| 50 | warning: Member getLikelihoodModel(void) override (function) of class navigine::navigation_core::LikelihoodRadiomap is not documented.
+/src/likelihood/likelihood_radiomap.h| 52 | warning: Member getOnlyCorrectlyIntersectedMeasurements(const Level &level, const RadioMeasurementsData &radioMsr) const override (function) of class navigine::navigation_core::LikelihoodRadiomap is not documented.
+/src/likelihood/likelihood_radiomap.h| 36 | warning: parameters of member navigine::navigation_core::LikelihoodRadiomap::calculateSamplingCenters are not (all) documented
+/src/likelihood/likelihood_radiomap.h| 36 | warning: return type of member navigine::navigation_core::LikelihoodRadiomap::calculateSamplingCenters is not documented
+/src/likelihood/likelihood_radiomap.h| 20 | warning: parameters of member navigine::navigation_core::LikelihoodRadiomap::calculateWeights are not (all) documented
+/src/likelihood/likelihood_radiomap.h| 26 | warning: parameters of member navigine::navigation_core::LikelihoodRadiomap::doPreliminaryCalculations are not (all) documented
+/src/likelihood/likelihood_radiomap.h| 50 | warning: parameters of member navigine::navigation_core::LikelihoodRadiomap::getLikelihoodModel are not (all) documented
+/src/likelihood/likelihood_radiomap.h| 52 | warning: parameters of member navigine::navigation_core::LikelihoodRadiomap::getOnlyCorrectlyIntersectedMeasurements are not (all) documented
+/src/likelihood/likelihood_radiomap.h| 30 | warning: parameters of member navigine::navigation_core::LikelihoodRadiomap::getWeight are not (all) documented
+/src/likelihood/likelihood_radiomap.h| 30 | warning: return type of member navigine::navigation_core::LikelihoodRadiomap::getWeight is not documented
+/src/likelihood/likelihood_radiomap.h| 46 | warning: parameters of member navigine::navigation_core::LikelihoodRadiomap::hasSufficientMeasurementsForMutation are not (all) documented
+/src/likelihood/likelihood_radiomap.h| 41 | warning: parameters of member navigine::navigation_core::LikelihoodRadiomap::hasSufficientMeasurementsForUpdate are not (all) documented
+/include/navigine/navigation-core/location_point.h| 18 | warning: Member level (variable) of struct navigine::navigation_core::LocationPoint is not documented.
+/include/navigine/navigation-core/location_point.h| 19 | warning: Member x (variable) of struct navigine::navigation_core::LocationPoint is not documented.
+/include/navigine/navigation-core/location_point.h| 20 | warning: Member y (variable) of struct navigine::navigation_core::LocationPoint is not documented.
+/include/navigine/navigation-core/logger.h| 29 | warning: Member setLogFile(const std::string &logFile, const char *file=0) (function) of class navigine::navigation_core::Logger is not documented.
+/include/navigine/navigation-core/logger.h| 34 | warning: Member setDebugLevel(int level, const char *file=0) (function) of class navigine::navigation_core::Logger is not documented.
+/include/navigine/navigation-core/logger.h| 36 | warning: Member printDebugLevels(FILE *fp=stdout) (function) of class navigine::navigation_core::Logger is not documented.
+/include/navigine/navigation-core/logger.h| 37 | warning: Member printLogFiles(FILE *fp=stdout) (function) of class navigine::navigation_core::Logger is not documented.
+/include/navigine/navigation-core/logger.h| 38 | warning: Member setOutStream(FILE *os) (function) of class navigine::navigation_core::Logger is not documented.
+/include/navigine/navigation-core/logger.h| 46 | warning: Member print(int level, const char *file, int line, const char *fmt,...) const (function) of class navigine::navigation_core::Logger is not documented.
+/src/sensor_fusion/pedometer.h| 32 | warning: Member Magnitude(long long msrTs, double magnitudeValue) (function) of struct navigine::navigation_core::Magnitude is not documented.
+/src/sensor_fusion/pedometer.h| 29 | warning: Member ts (variable) of struct navigine::navigation_core::Magnitude is not documented.
+/src/sensor_fusion/pedometer.h| 30 | warning: Member value (variable) of struct navigine::navigation_core::Magnitude is not documented.
+/include/navigine/navigation-core/navigation_input.h| 24 | warning: Member data (variable) of struct navigine::navigation_core::MeasurementDataWithTimeStamp is not documented.
+/include/navigine/navigation-core/navigation_input.h| 25 | warning: Member ts (variable) of struct navigine::navigation_core::MeasurementDataWithTimeStamp is not documented.
+/src/measurements/measurement_preprocessor.h| 51 | warning: Member MeasurementsPreprocessor(const std::shared_ptr< LevelCollector > &levelCollector, const NavigationSettings &navProps) (function) of class navigine::navigation_core::MeasurementsPreprocessor is not documented.
+/src/measurements/measurement_preprocessor.h| 56 | warning: Member updateMeasurements(const Measurement &navMsg) (function) of class navigine::navigation_core::MeasurementsPreprocessor is not documented.
+/src/measurements/measurement_preprocessor.h| 57 | warning: Member getCurrentTs() const (function) of class navigine::navigation_core::MeasurementsPreprocessor is not documented.
+/src/measurements/measurement_preprocessor.h| 58 | warning: Member getLastSignalTs() const (function) of class navigine::navigation_core::MeasurementsPreprocessor is not documented.
+/src/measurements/measurement_preprocessor.h| 59 | warning: Member extractRadioMeasurements(long long lastStepTime) (function) of class navigine::navigation_core::MeasurementsPreprocessor is not documented.
+/src/measurements/measurement_preprocessor.h| 60 | warning: Member getValidSensor() const (function) of class navigine::navigation_core::MeasurementsPreprocessor is not documented.
+/src/measurements/measurement_preprocessor.h| 61 | warning: Member getCurrentNmea() const (function) of class navigine::navigation_core::MeasurementsPreprocessor is not documented.
+/src/measurements/measurement_preprocessor.h| 63 | warning: Member operator()(const RadioMeasurementData &measurement) (function) of class navigine::navigation_core::MeasurementsPreprocessor is not documented.
+/src/measurements/measurement_preprocessor.h| 64 | warning: Member operator()(const SensorMeasurementData &measurement) (function) of class navigine::navigation_core::MeasurementsPreprocessor is not documented.
+/src/measurements/measurement_preprocessor.h| 65 | warning: Member operator()(const NmeaMeasurementData &measurement) (function) of class navigine::navigation_core::MeasurementsPreprocessor is not documented.
+/include/navigine/navigation-core/motion_info.h| 30 | warning: Member isStepDetected (variable) of struct navigine::navigation_core::MotionInfo is not documented.
+/include/navigine/navigation-core/motion_info.h| 31 | warning: Member dtSec (variable) of struct navigine::navigation_core::MotionInfo is not documented.
+/include/navigine/navigation-core/motion_info.h| 32 | warning: Member deltaAngle (variable) of struct navigine::navigation_core::MotionInfo is not documented.
+/include/navigine/navigation-core/motion_info.h| 33 | warning: Member distance (variable) of struct navigine::navigation_core::MotionInfo is not documented.
+/include/navigine/navigation-core/motion_info.h| 34 | warning: Member stepCounter (variable) of struct navigine::navigation_core::MotionInfo is not documented.
+/include/navigine/navigation-core/motion_info.h| 35 | warning: Member heading (variable) of struct navigine::navigation_core::MotionInfo is not documented.
+/include/navigine/navigation-core/motion_info.h| 36 | warning: Member azimuth (variable) of struct navigine::navigation_core::MotionInfo is not documented.
+/include/navigine/navigation-core/motion_info.h| 37 | warning: Member lastMotionTs (variable) of struct navigine::navigation_core::MotionInfo is not documented.
+/include/navigine/navigation-core/motion_info.h| 38 | warning: Member isAzimuthValid (variable) of struct navigine::navigation_core::MotionInfo is not documented.
+/include/navigine/navigation-core/motion_info.h| 39 | warning: Member gyroHeading (variable) of struct navigine::navigation_core::MotionInfo is not documented.
+/include/navigine/navigation-core/navigation_client.h| 16 | warning: Member getStates() const =0 (function) of class navigine::navigation_core::NavigationClient is not documented.
+/include/navigine/navigation-core/navigation_client.h| 19 | warning: Member navigate(const std::vector< Measurement > &navInput)=0 (function) of class navigine::navigation_core::NavigationClient is not documented.
+/src/navigation_client_impl.h| 23 | warning: Member NavigationClientImpl(const std::shared_ptr< navigine::navigation_core::LevelCollector > &levelCollector, const NavigationSettings &navProps) (function) of class navigine::navigation_core::NavigationClientImpl is not documented.
+/src/navigation_client_impl.h| 28 | warning: Member getStates() const override (function) of class navigine::navigation_core::NavigationClientImpl is not documented.
+/src/navigation_client_impl.h| 31 | warning: Member navigate(const std::vector< Measurement > &navBatchInput) override (function) of class navigine::navigation_core::NavigationClientImpl is not documented.
+/src/navigation_client_impl.h| 28 | warning: parameters of member navigine::navigation_core::NavigationClientImpl::getStates are not (all) documented
+/src/navigation_client_impl.h| 31 | warning: parameters of member navigine::navigation_core::NavigationClientImpl::navigate are not (all) documented
+/include/navigine/navigation-core/navigation_output.h| 27 | warning: Member status (variable) of struct navigine::navigation_core::NavigationOutput is not documented.
+/include/navigine/navigation-core/navigation_output.h| 29 | warning: Member posLevel (variable) of struct navigine::navigation_core::NavigationOutput is not documented.
+/include/navigine/navigation-core/navigation_output.h| 30 | warning: Member posLatitude (variable) of struct navigine::navigation_core::NavigationOutput is not documented.
+/include/navigine/navigation-core/navigation_output.h| 31 | warning: Member posLongitude (variable) of struct navigine::navigation_core::NavigationOutput is not documented.
+/include/navigine/navigation-core/navigation_output.h| 32 | warning: Member posAltitude (variable) of struct navigine::navigation_core::NavigationOutput is not documented.
+/include/navigine/navigation-core/navigation_output.h| 33 | warning: Member posR (variable) of struct navigine::navigation_core::NavigationOutput is not documented.
+/include/navigine/navigation-core/navigation_output.h| 34 | warning: Member posOrientation (variable) of struct navigine::navigation_core::NavigationOutput is not documented.
+/include/navigine/navigation-core/navigation_output.h| 35 | warning: Member provider (variable) of struct navigine::navigation_core::NavigationOutput is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 115 | warning: Member commonSettings (variable) of struct navigine::navigation_core::NavigationSettings is not documented.
+/include/navigine/navigation-core/navigation_settings.h| 116 | warning: Member levelsSettings (variable) of struct navigine::navigation_core::NavigationSettings is not documented.
+/include/navigine/navigation-core/navigation_state.h| 23 | warning: Member NavigationState(const std::vector< XYParticle > &particles, const std::vector< double > &weights, const RadioMeasurementsData &radioMsr, const std::vector< XYParticle > &likelihoodPoints, const std::vector< double > &likelihoodWeights, double heading=0, double stepLen=0, int stepCounter=0) (function) of class navigine::navigation_core::NavigationState is not documented.
+/include/navigine/navigation-core/navigation_state.h| 41 | warning: Member setStepCounter(double stepCounter) (function) of class navigine::navigation_core::NavigationState is not documented.
+/include/navigine/navigation-core/navigation_state.h| 42 | warning: Member setStepLen(double stepLen) (function) of class navigine::navigation_core::NavigationState is not documented.
+/include/navigine/navigation-core/navigation_state.h| 43 | warning: Member setIndoorPosition(const XYPoint &pos) (function) of class navigine::navigation_core::NavigationState is not documented.
+/include/navigine/navigation-core/navigation_state.h| 44 | warning: Member setOutdoorPosition(const XYPoint &pos) (function) of class navigine::navigation_core::NavigationState is not documented.
+/include/navigine/navigation-core/navigation_state.h| 46 | warning: Member getIndoorPosition(void) const (function) of class navigine::navigation_core::NavigationState is not documented.
+/include/navigine/navigation-core/navigation_state.h| 47 | warning: Member getOutdoorPosition(void) const (function) of class navigine::navigation_core::NavigationState is not documented.
+/include/navigine/navigation-core/navigation_state.h| 48 | warning: Member getStepCounter(void) const (function) of class navigine::navigation_core::NavigationState is not documented.
+/include/navigine/navigation-core/navigation_state.h| 49 | warning: Member getHeading(void) const (function) of class navigine::navigation_core::NavigationState is not documented.
+/include/navigine/navigation-core/navigation_state.h| 50 | warning: Member getStepLen(void) const (function) of class navigine::navigation_core::NavigationState is not documented.
+/include/navigine/navigation-core/navigation_state.h| 51 | warning: Member getParticles(void) const (function) of class navigine::navigation_core::NavigationState is not documented.
+/include/navigine/navigation-core/navigation_state.h| 52 | warning: Member getParticleWeights(void) const (function) of class navigine::navigation_core::NavigationState is not documented.
+/include/navigine/navigation-core/navigation_state.h| 53 | warning: Member getLevelRadioMeasurements(void) const (function) of class navigine::navigation_core::NavigationState is not documented.
+/include/navigine/navigation-core/navigation_state.h| 54 | warning: Member getLikelihoodMapPoints(void) const (function) of class navigine::navigation_core::NavigationState is not documented.
+/include/navigine/navigation-core/navigation_state.h| 55 | warning: Member getLikelihoodMapWeights(void) const (function) of class navigine::navigation_core::NavigationState is not documented.
+/src/position_postprocessor/navigation_time_smoother.h| 19 | warning: Member getTimeSmoothedPosition(const Position &lastKnownPosition, long long currentTs) (function) of class navigine::navigation_core::NavigationTimeSmoother is not documented.
+/include/navigine/navigation-core/navigation_input.h| 63 | warning: Member sentenceNumber (variable) of struct navigine::navigation_core::NmeaMeasurementData is not documented.
+/include/navigine/navigation-core/navigation_input.h| 64 | warning: Member satellitesNumber (variable) of struct navigine::navigation_core::NmeaMeasurementData is not documented.
+/src/sensor_fusion/complementary_filter.h| 29 | warning: Member Orientation(double roll_, double pitch_, double yaw_, long long ts_) (function) of struct navigine::navigation_core::Orientation is not documented.
+/src/sensor_fusion/complementary_filter.h| 25 | warning: Member roll (variable) of struct navigine::navigation_core::Orientation is not documented.
+/src/sensor_fusion/complementary_filter.h| 26 | warning: Member pitch (variable) of struct navigine::navigation_core::Orientation is not documented.
+/src/sensor_fusion/complementary_filter.h| 27 | warning: Member yaw (variable) of struct navigine::navigation_core::Orientation is not documented.
+/src/sensor_fusion/complementary_filter.h| 28 | warning: Member ts (variable) of struct navigine::navigation_core::Orientation is not documented.
+/include/navigine/navigation-core/transmitter.h| 18 | warning: Member operator()(double r) const (function) of struct navigine::navigation_core::PathlossModel is not documented.
+/include/navigine/navigation-core/transmitter.h| 14 | warning: Member A (variable) of struct navigine::navigation_core::PathlossModel is not documented.
+/include/navigine/navigation-core/transmitter.h| 15 | warning: Member B (variable) of struct navigine::navigation_core::PathlossModel is not documented.
+/include/navigine/navigation-core/transmitter.h| 16 | warning: Member power (variable) of struct navigine::navigation_core::PathlossModel is not documented.
+/src/sensor_fusion/pedometer.h| 45 | warning: Member update(const SensorMeasurement &accMsr) (function) of class navigine::navigation_core::Pedometer is not documented.
+/src/sensor_fusion/pedometer.h| 46 | warning: Member calculateSteps() (function) of class navigine::navigation_core::Pedometer is not documented.
+/src/position_postprocessor/polynomial_fit.h| 25 | warning: Member PolynomialFit(int power=1, double timeInterval=2.0, double timeShift=0.7, double newWeight=0.2) (function) of class navigine::navigation_core::PolynomialFit is not documented.
+/src/position_postprocessor/polynomial_fit.h| 27 | warning: Member addSequencePoint(double x, double y) (function) of class navigine::navigation_core::PolynomialFit is not documented.
+/src/position_postprocessor/polynomial_fit.h| 28 | warning: Member predict(double x) (function) of class navigine::navigation_core::PolynomialFit is not documented.
+/src/position_postprocessor/polynomial_fit.h| 29 | warning: Member clear() (function) of class navigine::navigation_core::PolynomialFit is not documented.
+/src/position.h| 30 | warning: Member Position(double _x, double _y, LevelId _levelId, double _deviationM, long long _ts, bool _isEmpty, const Provider &_provider, double _heading) (function) of struct navigine::navigation_core::Position is not documented.
+/src/position.h| 43 | warning: Member levelId (variable) of struct navigine::navigation_core::Position is not documented.
+/src/position.h| 44 | warning: Member deviationM (variable) of struct navigine::navigation_core::Position is not documented.
+/src/position.h| 45 | warning: Member ts (variable) of struct navigine::navigation_core::Position is not documented.
+/src/position.h| 46 | warning: Member isEmpty (variable) of struct navigine::navigation_core::Position is not documented.
+/src/position.h| 47 | warning: Member provider (variable) of struct navigine::navigation_core::Position is not documented.
+/src/position.h| 48 | warning: Member heading (variable) of struct navigine::navigation_core::Position is not documented.
+/include/navigine/navigation-core/point.h| 60 | warning: Member x (variable) of struct navigine::navigation_core::XYPoint is not documented.
+/include/navigine/navigation-core/point.h| 61 | warning: Member y (variable) of struct navigine::navigation_core::XYPoint is not documented.
+/src/position_estimator/position_estimator.h| 21 | warning: Member PositionEstimator(const std::shared_ptr< LevelCollector > &levelCollector) (function) of class navigine::navigation_core::PositionEstimator is not documented.
+/src/position_estimator/position_estimator.h| 27 | warning: Member calculatePosition(const Level &level, long long ts, const RadioMeasurementsData &radioMsr, const MotionInfo &motionInfo, NavigationStatus &retStatus)=0 (function) of class navigine::navigation_core::PositionEstimator is not documented.
+/src/position_estimator/position_estimator.h| 34 | warning: Member reInit() (function) of class navigine::navigation_core::PositionEstimator is not documented.
+/src/position_estimator/position_estimator.h| 36 | warning: Member getParticleFilterState() const (function) of class navigine::navigation_core::PositionEstimator is not documented.
+/src/position_estimator/position_estimator.h| 39 | warning: Member mLevelIndex (variable) of class navigine::navigation_core::PositionEstimator is not documented.
+/src/position_estimator/position_estimator.h| 40 | warning: Member mPosition (variable) of class navigine::navigation_core::PositionEstimator is not documented.
+/src/position_estimator/position_estimator.h| 41 | warning: Member mParticleFilterState (variable) of class navigine::navigation_core::PositionEstimator is not documented.
+/src/position_estimator/position_estimator.h| 27 | warning: parameters of member navigine::navigation_core::PositionEstimator::calculatePosition are not (all) documented
+/src/position_estimator/position_estimator_knn.h| 21 | warning: Member PositionEstimatorKnn(const std::shared_ptr< LevelCollector > &levelCollector, const NavigationSettings &navProps) (function) of class navigine::navigation_core::PositionEstimatorKnn is not documented.
+/src/position_estimator/position_estimator_knn.h| 25 | warning: Member calculatePosition(const Level &level, long long ts, const RadioMeasurementsData &radioMsr, const MotionInfo &motionInfo, NavigationStatus &retStatus) override (function) of class navigine::navigation_core::PositionEstimatorKnn is not documented.
+/src/position_estimator/position_estimator.h| 34 | warning: Member reInit() (function) of class navigine::navigation_core::PositionEstimator is not documented.
+/src/position_estimator/position_estimator.h| 36 | warning: Member getParticleFilterState() const (function) of class navigine::navigation_core::PositionEstimator is not documented.
+/src/position_estimator/position_estimator.h| 39 | warning: Member mLevelIndex (variable) of class navigine::navigation_core::PositionEstimator is not documented.
+/src/position_estimator/position_estimator.h| 40 | warning: Member mPosition (variable) of class navigine::navigation_core::PositionEstimator is not documented.
+/src/position_estimator/position_estimator.h| 41 | warning: Member mParticleFilterState (variable) of class navigine::navigation_core::PositionEstimator is not documented.
+/src/position_estimator/position_estimator_knn.h| 25 | warning: parameters of member navigine::navigation_core::PositionEstimatorKnn::calculatePosition are not (all) documented
+/src/position_estimator/position_estimator_outdoor.h| 68 | warning: Member PositionEstimatorOutdoor(const std::shared_ptr< LevelCollector > &levelCollector, const NavigationSettings &navProps) (function) of class navigine::navigation_core::PositionEstimatorOutdoor is not documented.
+/src/position_estimator/position_estimator_outdoor.h| 72 | warning: Member calculatePosition(long long ts, const SensorMeasurement &sensorMsr, const NmeaMeasurement &nmeaMsr, const bool flagIndoorPos) (function) of class navigine::navigation_core::PositionEstimatorOutdoor is not documented.
+/src/position_estimator/position_estimator.h| 34 | warning: Member reInit() (function) of class navigine::navigation_core::PositionEstimator is not documented.
+/src/position_estimator/position_estimator.h| 36 | warning: Member getParticleFilterState() const (function) of class navigine::navigation_core::PositionEstimator is not documented.
+/src/position_estimator/position_estimator.h| 39 | warning: Member mLevelIndex (variable) of class navigine::navigation_core::PositionEstimator is not documented.
+/src/position_estimator/position_estimator.h| 40 | warning: Member mPosition (variable) of class navigine::navigation_core::PositionEstimator is not documented.
+/src/position_estimator/position_estimator.h| 41 | warning: Member mParticleFilterState (variable) of class navigine::navigation_core::PositionEstimator is not documented.
+/src/position_postprocessor/position_postprocessor.h| 19 | warning: Member PositionPostprocessor(const NavigationSettings &navProps) (function) of class navigine::navigation_core::PositionPostprocessor is not documented.
+/src/position_postprocessor/position_postprocessor.h| 21 | warning: Member getProcessedPosition(const Position &fusedPos, long long ts, const MotionInfo &motionInfo, const Level &level) (function) of class navigine::navigation_core::PositionPostprocessor is not documented.
+/src/position_postprocessor/position_postprocessor.h| 25 | warning: Member fusePositions(long long curTs, const Position &indoorPos, const Position &outdoorPos, const NavigationStatus &navStatus) (function) of class navigine::navigation_core::PositionPostprocessor is not documented.
+/src/position_postprocessor/position_postprocessor.h| 26 | warning: Member fillIndoorOutdoorPositionStates(const Position &indoorPos, const Position &outdoorPos) (function) of class navigine::navigation_core::PositionPostprocessor is not documented.
+/src/position_postprocessor/position_postprocessor.h| 27 | warning: Member getIndoorPosition() (function) of class navigine::navigation_core::PositionPostprocessor is not documented.
+/src/position_postprocessor/position_postprocessor.h| 28 | warning: Member getOutdoorPosition() (function) of class navigine::navigation_core::PositionPostprocessor is not documented.
+/src/position_postprocessor/position_smoother.h| 15 | warning: Member smoothPosition(Position pos, const Level &level)=0 (function) of class navigine::navigation_core::PositionSmoother is not documented.
+/src/position_postprocessor/position_smoother.h| 16 | warning: Member reset(Position pos)=0 (function) of class navigine::navigation_core::PositionSmoother is not documented.
+/src/position_postprocessor/position_smoother_ab.h| 12 | warning: Member PositionSmootherAB(const NavigationSettings &navProps) (function) of class navigine::navigation_core::PositionSmootherAB is not documented.
+/src/position_postprocessor/position_smoother_ab.h| 13 | warning: Member smoothPosition(Position pos, const Level &level) override (function) of class navigine::navigation_core::PositionSmootherAB is not documented.
+/src/position_postprocessor/position_smoother_ab.h| 14 | warning: Member reset(Position pos) override (function) of class navigine::navigation_core::PositionSmootherAB is not documented.
+/src/position_postprocessor/position_smoother_ab.h| 14 | warning: parameters of member navigine::navigation_core::PositionSmootherAB::reset are not (all) documented
+/src/position_postprocessor/position_smoother_ab.h| 13 | warning: parameters of member navigine::navigation_core::PositionSmootherAB::smoothPosition are not (all) documented
+/src/position_postprocessor/position_smoother_lstsq.h| 13 | warning: Member PositionSmootherLstsq(const NavigationSettings &navProps) (function) of class navigine::navigation_core::PositionSmootherLstsq is not documented.
+/src/position_postprocessor/position_smoother_lstsq.h| 14 | warning: Member smoothPosition(Position pos, const Level &level) override (function) of class navigine::navigation_core::PositionSmootherLstsq is not documented.
+/src/position_postprocessor/position_smoother_lstsq.h| 15 | warning: Member reset(Position pos) override (function) of class navigine::navigation_core::PositionSmootherLstsq is not documented.
+/src/position_postprocessor/position_smoother_lstsq.h| 15 | warning: parameters of member navigine::navigation_core::PositionSmootherLstsq::reset are not (all) documented
+/src/position_postprocessor/position_smoother_lstsq.h| 14 | warning: parameters of member navigine::navigation_core::PositionSmootherLstsq::smoothPosition are not (all) documented
+/src/sensor_fusion/quaternion.h| 30 | warning: Member Quaternion(double _w, double x, double _y, double _z) (function) of class navigine::navigation_core::Quaternion is not documented.
+/src/sensor_fusion/quaternion.h| 31 | warning: Member Quaternion(double _x, double _y, double _z) (function) of class navigine::navigation_core::Quaternion is not documented.
+/src/sensor_fusion/quaternion.h| 32 | warning: Member Quaternion(const Vector3d &vec) (function) of class navigine::navigation_core::Quaternion is not documented.
+/src/sensor_fusion/quaternion.h| 34 | warning: Member normalized() const (function) of class navigine::navigation_core::Quaternion is not documented.
+/src/sensor_fusion/quaternion.h| 35 | warning: Member conj() const (function) of class navigine::navigation_core::Quaternion is not documented.
+/src/sensor_fusion/quaternion.h| 36 | warning: Member toVector3d() const (function) of class navigine::navigation_core::Quaternion is not documented.
+/src/sensor_fusion/quaternion.h| 38 | warning: Member toEuler() const (function) of class navigine::navigation_core::Quaternion is not documented.
+/src/sensor_fusion/quaternion.h| 40 | warning: Member operator+=(const Quaternion &r_q) (function) of class navigine::navigation_core::Quaternion is not documented.
+/src/sensor_fusion/quaternion.h| 41 | warning: Member operator-=(const Quaternion &r_q) (function) of class navigine::navigation_core::Quaternion is not documented.
+/src/sensor_fusion/quaternion.h| 42 | warning: Member operator*=(const double &scale) (function) of class navigine::navigation_core::Quaternion is not documented.
+/src/sensor_fusion/quaternion.h| 43 | warning: Member operator*=(const Quaternion &r_q) (function) of class navigine::navigation_core::Quaternion is not documented.
+/src/sensor_fusion/quaternion.h| 23 | warning: Member w (variable) of class navigine::navigation_core::Quaternion is not documented.
+/src/sensor_fusion/quaternion.h| 24 | warning: Member x (variable) of class navigine::navigation_core::Quaternion is not documented.
+/src/sensor_fusion/quaternion.h| 25 | warning: Member y (variable) of class navigine::navigation_core::Quaternion is not documented.
+/src/sensor_fusion/quaternion.h| 26 | warning: Member z (variable) of class navigine::navigation_core::Quaternion is not documented.
+/include/navigine/navigation-core/radiomap.h| 21 | warning: Member Radiomap(const XYReferencePoints &referencePoints={}) (function) of class navigine::navigation_core::Radiomap is not documented.
+/include/navigine/navigation-core/radiomap.h| 23 | warning: Member referencePoints() const (function) of class navigine::navigation_core::Radiomap is not documented.
+/include/navigine/navigation-core/radiomap.h| 25 | warning: Member getReferencePoint(const ReferencePointId &refPointId) const (function) of class navigine::navigation_core::Radiomap is not documented.
+/include/navigine/navigation-core/radiomap.h| 26 | warning: Member hasReferencePoint(const ReferencePointId &refPointId) const (function) of class navigine::navigation_core::Radiomap is not documented.
+/src/measurements/measurement_preprocessor.h| 22 | warning: Member RadioMeasurementBuffer(const RadioMeasurementBuffer &)=default (function) of class navigine::navigation_core::RadioMeasurementBuffer is not documented.
+/src/measurements/measurement_preprocessor.h| 24 | warning: Member RadioMeasurementBuffer(long long radioKeepPeriodMs, long long sigWindowShiftMs, long long stopDetectionTime, double rssiBias, bool useStops) (function) of class navigine::navigation_core::RadioMeasurementBuffer is not documented.
+/src/measurements/measurement_preprocessor.h| 30 | warning: Member extractMeasurements(long long lastStepTime) (function) of class navigine::navigation_core::RadioMeasurementBuffer is not documented.
+/src/measurements/measurement_preprocessor.h| 32 | warning: Member addMeasurement(const RadioMeasurement &msr) (function) of class navigine::navigation_core::RadioMeasurementBuffer is not documented.
+/include/navigine/navigation-core/navigation_input.h| 30 | warning: Member Type (enumeration) of struct navigine::navigation_core::RadioMeasurementData is not documented.
+/include/navigine/navigation-core/navigation_input.h| 38 | warning: Member type (variable) of struct navigine::navigation_core::RadioMeasurementData is not documented.
+/include/navigine/navigation-core/navigation_input.h| 39 | warning: Member id (variable) of struct navigine::navigation_core::RadioMeasurementData is not documented.
+/include/navigine/navigation-core/navigation_input.h| 40 | warning: Member rssi (variable) of struct navigine::navigation_core::RadioMeasurementData is not documented.
+/include/navigine/navigation-core/navigation_input.h| 41 | warning: Member power (variable) of struct navigine::navigation_core::RadioMeasurementData is not documented.
+/include/navigine/navigation-core/navigation_input.h| 42 | warning: Member distance (variable) of struct navigine::navigation_core::RadioMeasurementData is not documented.
+/include/navigine/navigation-core/navigation_input.h| 43 | warning: Member stddev (variable) of struct navigine::navigation_core::RadioMeasurementData is not documented.
+/include/navigine/navigation-core/reference_point.h| 33 | warning: Member ReferencePoint(ReferencePointId _id, Point _point, const std::map< TransmitterId, SignalStatistics > &_fingerprints) (function) of struct navigine::navigation_core::ReferencePoint is not documented.
+/include/navigine/navigation-core/reference_point.h| 42 | warning: Member id (variable) of struct navigine::navigation_core::ReferencePoint is not documented.
+/include/navigine/navigation-core/reference_point.h| 43 | warning: Member point (variable) of struct navigine::navigation_core::ReferencePoint is not documented.
+/include/navigine/navigation-core/reference_point.h| 44 | warning: Member fingerprints (variable) of struct navigine::navigation_core::ReferencePoint is not documented.
+/src/knn/knn_utils.h| 24 | warning: Member rp1 (variable) of struct navigine::navigation_core::RefPointsTriangle is not documented.
+/src/knn/knn_utils.h| 25 | warning: Member rp2 (variable) of struct navigine::navigation_core::RefPointsTriangle is not documented.
+/src/knn/knn_utils.h| 26 | warning: Member rp3 (variable) of struct navigine::navigation_core::RefPointsTriangle is not documented.
+/src/sensor_fusion/sensor_fusion.h| 25 | warning: Member SensorFusion(const NavigationSettings &navProps) (function) of class navigine::navigation_core::SensorFusion is not documented.
+/src/sensor_fusion/sensor_fusion.h| 26 | warning: Member calculateDisplacement(const SensorMeasurement &msr, long long tsMs) (function) of class navigine::navigation_core::SensorFusion is not documented.
+/include/navigine/navigation-core/navigation_input.h| 48 | warning: Member Type (enumeration) of struct navigine::navigation_core::SensorMeasurementData is not documented.
+/include/navigine/navigation-core/navigation_input.h| 57 | warning: Member type (variable) of struct navigine::navigation_core::SensorMeasurementData is not documented.
+/include/navigine/navigation-core/navigation_input.h| 58 | warning: Member values (variable) of struct navigine::navigation_core::SensorMeasurementData is not documented.
+/src/position_estimator/position_estimator_outdoor.h| 49 | warning: Member SigmaFilter(const unsigned int &sigmaWindow, const double &sigmaDelta) (function) of class navigine::navigation_core::SigmaFilter is not documented.
+/src/position_estimator/position_estimator_outdoor.h| 56 | warning: Member add(const XYPoint &point) (function) of class navigine::navigation_core::SigmaFilter is not documented.
+/src/position_estimator/position_estimator_outdoor.h| 57 | warning: Member clear() (function) of class navigine::navigation_core::SigmaFilter is not documented.
+/include/navigine/navigation-core/reference_point.h| 25 | warning: Member addMeasurement(double meas) (function) of struct navigine::navigation_core::SignalStatistics is not documented.
+/include/navigine/navigation-core/reference_point.h| 20 | warning: Member type (variable) of struct navigine::navigation_core::SignalStatistics is not documented.
+/include/navigine/navigation-core/reference_point.h| 21 | warning: Member mean (variable) of struct navigine::navigation_core::SignalStatistics is not documented.
+/include/navigine/navigation-core/reference_point.h| 22 | warning: Member variance (variable) of struct navigine::navigation_core::SignalStatistics is not documented.
+/include/navigine/navigation-core/reference_point.h| 23 | warning: Member nMeasurements (variable) of struct navigine::navigation_core::SignalStatistics is not documented.
+/src/sensor_fusion/pedometer.h| 24 | warning: Member Step(long long stepTs, double stepLength) (function) of struct navigine::navigation_core::Step is not documented.
+/src/sensor_fusion/pedometer.h| 21 | warning: Member ts (variable) of struct navigine::navigation_core::Step is not documented.
+/src/sensor_fusion/pedometer.h| 22 | warning: Member len (variable) of struct navigine::navigation_core::Step is not documented.
+/include/navigine/navigation-core/transmitter.h| 33 | warning: Member Transmitter(TransmitterId _id, Point _p, PathlossModel _model, TransmitterType _type) (function) of struct navigine::navigation_core::Transmitter is not documented.
+/include/navigine/navigation-core/transmitter.h| 45 | warning: Member operator==(const Transmitter &tx) const (function) of struct navigine::navigation_core::Transmitter is not documented.
+/include/navigine/navigation-core/transmitter.h| 46 | warning: Member operator<(const Transmitter &tx) const (function) of struct navigine::navigation_core::Transmitter is not documented.
+/include/navigine/navigation-core/transmitter.h| 40 | warning: Member id (variable) of struct navigine::navigation_core::Transmitter is not documented.
+/include/navigine/navigation-core/transmitter.h| 41 | warning: Member point (variable) of struct navigine::navigation_core::Transmitter is not documented.
+/include/navigine/navigation-core/transmitter.h| 42 | warning: Member pathlossModel (variable) of struct navigine::navigation_core::Transmitter is not documented.
+/include/navigine/navigation-core/transmitter.h| 43 | warning: Member type (variable) of struct navigine::navigation_core::Transmitter is not documented.
+/src/triangulation.h| 59 | warning: Member Triangle(const TriangleVertex &a, const TriangleVertex &b, const TriangleVertex &c) (function) of class navigine::navigation_core::Triangle is not documented.
+/src/triangulation.h| 65 | warning: Member getA() const (function) of class navigine::navigation_core::Triangle is not documented.
+/src/triangulation.h| 66 | warning: Member getB() const (function) of class navigine::navigation_core::Triangle is not documented.
+/src/triangulation.h| 67 | warning: Member getC() const (function) of class navigine::navigation_core::Triangle is not documented.
+/src/triangulation.h| 69 | warning: Member getAB() const (function) of class navigine::navigation_core::Triangle is not documented.
+/src/triangulation.h| 70 | warning: Member getBA() const (function) of class navigine::navigation_core::Triangle is not documented.
+/src/triangulation.h| 72 | warning: Member getBC() const (function) of class navigine::navigation_core::Triangle is not documented.
+/src/triangulation.h| 73 | warning: Member getCB() const (function) of class navigine::navigation_core::Triangle is not documented.
+/src/triangulation.h| 75 | warning: Member getAC() const (function) of class navigine::navigation_core::Triangle is not documented.
+/src/triangulation.h| 76 | warning: Member getCA() const (function) of class navigine::navigation_core::Triangle is not documented.
+/src/triangulation.h| 78 | warning: Member operator==(const Triangle &t) const (function) of class navigine::navigation_core::Triangle is not documented.
+/src/triangulation.h| 79 | warning: Member operator!=(const Triangle &t) const (function) of class navigine::navigation_core::Triangle is not documented.
+/src/triangulation.h| 80 | warning: Member operator<(const Triangle &t) const (function) of class navigine::navigation_core::Triangle is not documented.
+/src/triangulation.h| 81 | warning: Member operator>(const Triangle &t) const (function) of class navigine::navigation_core::Triangle is not documented.
+/src/triangulation.h| 82 | warning: Member operator<=(const Triangle &t) const (function) of class navigine::navigation_core::Triangle is not documented.
+/src/triangulation.h| 83 | warning: Member operator>=(const Triangle &t) const (function) of class navigine::navigation_core::Triangle is not documented.
+/src/triangulation.h| 85 | warning: Member square() const (function) of class navigine::navigation_core::Triangle is not documented.
+/src/triangulation.h| 90 | warning: Member sinA() const (function) of class navigine::navigation_core::Triangle is not documented.
+/src/triangulation.h| 95 | warning: Member sinB() const (function) of class navigine::navigation_core::Triangle is not documented.
+/src/triangulation.h| 100 | warning: Member sinC() const (function) of class navigine::navigation_core::Triangle is not documented.
+/src/triangulation.h| 105 | warning: Member circumcircle_contains(const TriangleVertex &X) const (function) of class navigine::navigation_core::Triangle is not documented.
+/src/triangulation.h| 34 | warning: Member TriangleEdge(const TriangleVertex &a, const TriangleVertex &b) (function) of class navigine::navigation_core::TriangleEdge is not documented.
+/src/triangulation.h| 38 | warning: Member begin() const (function) of class navigine::navigation_core::TriangleEdge is not documented.
+/src/triangulation.h| 39 | warning: Member end() const (function) of class navigine::navigation_core::TriangleEdge is not documented.
+/src/triangulation.h| 41 | warning: Member length() const (function) of class navigine::navigation_core::TriangleEdge is not documented.
+/src/triangulation.h| 44 | warning: Member operator==(const TriangleEdge &e) const (function) of class navigine::navigation_core::TriangleEdge is not documented.
+/src/triangulation.h| 45 | warning: Member operator!=(const TriangleEdge &e) const (function) of class navigine::navigation_core::TriangleEdge is not documented.
+/src/triangulation.h| 46 | warning: Member operator<(const TriangleEdge &e) const (function) of class navigine::navigation_core::TriangleEdge is not documented.
+/src/triangulation.h| 47 | warning: Member operator>(const TriangleEdge &e) const (function) of class navigine::navigation_core::TriangleEdge is not documented.
+/src/triangulation.h| 48 | warning: Member operator<=(const TriangleEdge &e) const (function) of class navigine::navigation_core::TriangleEdge is not documented.
+/src/triangulation.h| 49 | warning: Member operator>=(const TriangleEdge &e) const (function) of class navigine::navigation_core::TriangleEdge is not documented.
+/src/triangulation.h| 16 | warning: Member TriangleVertex(double x_, double y_, ReferencePointId id_) (function) of struct navigine::navigation_core::TriangleVertex is not documented.
+/src/triangulation.h| 19 | warning: Member operator==(const TriangleVertex &v) const (function) of struct navigine::navigation_core::TriangleVertex is not documented.
+/src/triangulation.h| 20 | warning: Member operator!=(const TriangleVertex &v) const (function) of struct navigine::navigation_core::TriangleVertex is not documented.
+/src/triangulation.h| 21 | warning: Member operator<(const TriangleVertex &v) const (function) of struct navigine::navigation_core::TriangleVertex is not documented.
+/src/triangulation.h| 22 | warning: Member operator>(const TriangleVertex &v) const (function) of struct navigine::navigation_core::TriangleVertex is not documented.
+/src/triangulation.h| 23 | warning: Member operator<=(const TriangleVertex &v) const (function) of struct navigine::navigation_core::TriangleVertex is not documented.
+/src/triangulation.h| 24 | warning: Member operator>=(const TriangleVertex &v) const (function) of struct navigine::navigation_core::TriangleVertex is not documented.
+/src/triangulation.h| 26 | warning: Member x (variable) of struct navigine::navigation_core::TriangleVertex is not documented.
+/src/triangulation.h| 27 | warning: Member y (variable) of struct navigine::navigation_core::TriangleVertex is not documented.
+/src/triangulation.h| 28 | warning: Member id (variable) of struct navigine::navigation_core::TriangleVertex is not documented.
+/src/knn/knn_utils.h| 31 | warning: Member w1 (variable) of struct navigine::navigation_core::TriangleVerticesWeights is not documented.
+/src/knn/knn_utils.h| 32 | warning: Member w2 (variable) of struct navigine::navigation_core::TriangleVerticesWeights is not documented.
+/src/knn/knn_utils.h| 33 | warning: Member w3 (variable) of struct navigine::navigation_core::TriangleVerticesWeights is not documented.
+/src/trilateration.h| 11 | warning: Member calculateAltitude(const Level &level, const RadioMeasurementsData &radioMeasurements) (function) of class navigine::navigation_core::Trilateration is not documented.
+/include/navigine/navigation-core/vector3d.h| 22 | warning: Member Vector3d(double _x, double _y, double _z) (function) of struct navigine::navigation_core::Vector3d is not documented.
+/include/navigine/navigation-core/vector3d.h| 24 | warning: Member magnitude() const (function) of struct navigine::navigation_core::Vector3d is not documented.
+/include/navigine/navigation-core/vector3d.h| 25 | warning: Member normalized() const (function) of struct navigine::navigation_core::Vector3d is not documented.
+/include/navigine/navigation-core/vector3d.h| 26 | warning: Member normalize() (function) of struct navigine::navigation_core::Vector3d is not documented.
+/include/navigine/navigation-core/vector3d.h| 27 | warning: Member isNull() const (function) of struct navigine::navigation_core::Vector3d is not documented.
+/include/navigine/navigation-core/vector3d.h| 32 | warning: Member operator==(const Vector3d &v2) (function) of struct navigine::navigation_core::Vector3d is not documented.
+/include/navigine/navigation-core/vector3d.h| 33 | warning: Member operator!=(const Vector3d &v2) (function) of struct navigine::navigation_core::Vector3d is not documented.
+/include/navigine/navigation-core/vector3d.h| 35 | warning: Member operator+=(const Vector3d &v2) (function) of struct navigine::navigation_core::Vector3d is not documented.
+/include/navigine/navigation-core/vector3d.h| 36 | warning: Member operator-=(const Vector3d &v2) (function) of struct navigine::navigation_core::Vector3d is not documented.
+/include/navigine/navigation-core/vector3d.h| 38 | warning: Member operator*=(double multiplier) (function) of struct navigine::navigation_core::Vector3d is not documented.
+/include/navigine/navigation-core/vector3d.h| 39 | warning: Member operator/=(double divisor) (function) of struct navigine::navigation_core::Vector3d is not documented.
+/include/navigine/navigation-core/vector3d.h| 29 | warning: Member crossProduct(const Vector3d &v1, const Vector3d &v2) (function) of struct navigine::navigation_core::Vector3d is not documented.
+/include/navigine/navigation-core/vector3d.h| 30 | warning: Member dotProduct(const Vector3d &v1, const Vector3d &v2) (function) of struct navigine::navigation_core::Vector3d is not documented.
+/include/navigine/navigation-core/vector3d.h| 17 | warning: Member x (variable) of struct navigine::navigation_core::Vector3d is not documented.
+/include/navigine/navigation-core/vector3d.h| 18 | warning: Member y (variable) of struct navigine::navigation_core::Vector3d is not documented.
+/include/navigine/navigation-core/vector3d.h| 19 | warning: Member z (variable) of struct navigine::navigation_core::Vector3d is not documented.
+/include/navigine/navigation-core/xy_particle.h| 22 | warning: Member XYParticle(double _x, double _y, double _angle) (function) of struct navigine::navigation_core::XYParticle is not documented.
+/include/navigine/navigation-core/xy_particle.h| 27 | warning: Member angle (variable) of struct navigine::navigation_core::XYParticle is not documented.
+/include/navigine/navigation-core/point.h| 60 | warning: Member x (variable) of struct navigine::navigation_core::XYPoint is not documented.
+/include/navigine/navigation-core/point.h| 61 | warning: Member y (variable) of struct navigine::navigation_core::XYPoint is not documented.
+/include/navigine/navigation-core/point.h| 55 | warning: Member XYPoint(double _x, double _y) (function) of struct navigine::navigation_core::XYPoint is not documented.
+/include/navigine/navigation-core/point.h| 60 | warning: Member x (variable) of struct navigine::navigation_core::XYPoint is not documented.
+/include/navigine/navigation-core/point.h| 61 | warning: Member y (variable) of struct navigine::navigation_core::XYPoint is not documented.
+/include/navigine/navigation-core/point.h| 72 | warning: Member XYZPoint(double _x, double _y, double _z) (function) of struct navigine::navigation_core::XYZPoint is not documented.
+/include/navigine/navigation-core/point.h| 78 | warning: Member x (variable) of struct navigine::navigation_core::XYZPoint is not documented.
+/include/navigine/navigation-core/point.h| 79 | warning: Member y (variable) of struct navigine::navigation_core::XYZPoint is not documented.
+/include/navigine/navigation-core/point.h| 80 | warning: Member z (variable) of struct navigine::navigation_core::XYZPoint is not documented.
