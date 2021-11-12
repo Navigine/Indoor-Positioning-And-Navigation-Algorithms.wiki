@@ -1,0 +1,599 @@
+<html><head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8"><style type="text/css">.MathJax_Hover_Frame {border-radius: .25em; -webkit-border-radius: .25em; -moz-border-radius: .25em; -khtml-border-radius: .25em; box-shadow: 0px 0px 15px #83A; -webkit-box-shadow: 0px 0px 15px #83A; -moz-box-shadow: 0px 0px 15px #83A; -khtml-box-shadow: 0px 0px 15px #83A; border: 1px solid #A6D ! important; display: inline-block; position: absolute}
+.MathJax_Menu_Button .MathJax_Hover_Arrow {position: absolute; cursor: pointer; display: inline-block; border: 2px solid #AAA; border-radius: 4px; -webkit-border-radius: 4px; -moz-border-radius: 4px; -khtml-border-radius: 4px; font-family: 'Courier New',Courier; font-size: 9px; color: #F0F0F0}
+.MathJax_Menu_Button .MathJax_Hover_Arrow span {display: block; background-color: #AAA; border: 1px solid; border-radius: 3px; line-height: 0; padding: 4px}
+.MathJax_Hover_Arrow:hover {color: white!important; border: 2px solid #CCC!important}
+.MathJax_Hover_Arrow:hover span {background-color: #CCC!important}
+</style><style type="text/css">#MathJax_About {position: fixed; left: 50%; width: auto; text-align: center; border: 3px outset; padding: 1em 2em; background-color: #DDDDDD; color: black; cursor: default; font-family: message-box; font-size: 120%; font-style: normal; text-indent: 0; text-transform: none; line-height: normal; letter-spacing: normal; word-spacing: normal; word-wrap: normal; white-space: nowrap; float: none; z-index: 201; border-radius: 15px; -webkit-border-radius: 15px; -moz-border-radius: 15px; -khtml-border-radius: 15px; box-shadow: 0px 10px 20px #808080; -webkit-box-shadow: 0px 10px 20px #808080; -moz-box-shadow: 0px 10px 20px #808080; -khtml-box-shadow: 0px 10px 20px #808080; filter: progid:DXImageTransform.Microsoft.dropshadow(OffX=2, OffY=2, Color='gray', Positive='true')}
+#MathJax_About.MathJax_MousePost {outline: none}
+.MathJax_Menu {position: absolute; background-color: white; color: black; width: auto; padding: 5px 0px; border: 1px solid #CCCCCC; margin: 0; cursor: default; font: menu; text-align: left; text-indent: 0; text-transform: none; line-height: normal; letter-spacing: normal; word-spacing: normal; word-wrap: normal; white-space: nowrap; float: none; z-index: 201; border-radius: 5px; -webkit-border-radius: 5px; -moz-border-radius: 5px; -khtml-border-radius: 5px; box-shadow: 0px 10px 20px #808080; -webkit-box-shadow: 0px 10px 20px #808080; -moz-box-shadow: 0px 10px 20px #808080; -khtml-box-shadow: 0px 10px 20px #808080; filter: progid:DXImageTransform.Microsoft.dropshadow(OffX=2, OffY=2, Color='gray', Positive='true')}
+.MathJax_MenuItem {padding: 1px 2em; background: transparent}
+.MathJax_MenuArrow {position: absolute; right: .5em; padding-top: .25em; color: #666666; font-size: .75em}
+.MathJax_MenuActive .MathJax_MenuArrow {color: white}
+.MathJax_MenuArrow.RTL {left: .5em; right: auto}
+.MathJax_MenuCheck {position: absolute; left: .7em}
+.MathJax_MenuCheck.RTL {right: .7em; left: auto}
+.MathJax_MenuRadioCheck {position: absolute; left: .7em}
+.MathJax_MenuRadioCheck.RTL {right: .7em; left: auto}
+.MathJax_MenuLabel {padding: 1px 2em 3px 1.33em; font-style: italic}
+.MathJax_MenuRule {border-top: 1px solid #DDDDDD; margin: 4px 3px}
+.MathJax_MenuDisabled {color: GrayText}
+.MathJax_MenuActive {background-color: #606872; color: white}
+.MathJax_MenuDisabled:focus, .MathJax_MenuLabel:focus {background-color: #E8E8E8}
+.MathJax_ContextMenu:focus {outline: none}
+.MathJax_ContextMenu .MathJax_MenuItem:focus {outline: none}
+#MathJax_AboutClose {top: .2em; right: .2em}
+.MathJax_Menu .MathJax_MenuClose {top: -10px; left: -10px}
+.MathJax_MenuClose {position: absolute; cursor: pointer; display: inline-block; border: 2px solid #AAA; border-radius: 18px; -webkit-border-radius: 18px; -moz-border-radius: 18px; -khtml-border-radius: 18px; font-family: 'Courier New',Courier; font-size: 24px; color: #F0F0F0}
+.MathJax_MenuClose span {display: block; background-color: #AAA; border: 1.5px solid; border-radius: 18px; -webkit-border-radius: 18px; -moz-border-radius: 18px; -khtml-border-radius: 18px; line-height: 0; padding: 8px 0 6px}
+.MathJax_MenuClose:hover {color: white!important; border: 2px solid #CCC!important}
+.MathJax_MenuClose:hover span {background-color: #CCC!important}
+.MathJax_MenuClose:hover:focus {outline: none}
+</style><style type="text/css">.MathJax_Preview .MJXf-math {color: inherit!important}
+</style><style type="text/css">.MJX_Assistive_MathML {position: absolute!important; top: 0; left: 0; clip: rect(1px, 1px, 1px, 1px); padding: 1px 0 0 0!important; border: 0!important; height: 1px!important; width: 1px!important; overflow: hidden!important; display: block!important; -webkit-touch-callout: none; -webkit-user-select: none; -khtml-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none}
+.MJX_Assistive_MathML.MJX_Assistive_MathML_Block {width: 100%!important}
+</style><style type="text/css">#MathJax_Zoom {position: absolute; background-color: #F0F0F0; overflow: auto; display: block; z-index: 301; padding: .5em; border: 1px solid black; margin: 0; font-weight: normal; font-style: normal; text-align: left; text-indent: 0; text-transform: none; line-height: normal; letter-spacing: normal; word-spacing: normal; word-wrap: normal; white-space: nowrap; float: none; -webkit-box-sizing: content-box; -moz-box-sizing: content-box; box-sizing: content-box; box-shadow: 5px 5px 15px #AAAAAA; -webkit-box-shadow: 5px 5px 15px #AAAAAA; -moz-box-shadow: 5px 5px 15px #AAAAAA; -khtml-box-shadow: 5px 5px 15px #AAAAAA; filter: progid:DXImageTransform.Microsoft.dropshadow(OffX=2, OffY=2, Color='gray', Positive='true')}
+#MathJax_ZoomOverlay {position: absolute; left: 0; top: 0; z-index: 300; display: inline-block; width: 100%; height: 100%; border: 0; padding: 0; margin: 0; background-color: white; opacity: 0; filter: alpha(opacity=0)}
+#MathJax_ZoomFrame {position: relative; display: inline-block; height: 0; width: 0}
+#MathJax_ZoomEventTrap {position: absolute; left: 0; top: 0; z-index: 302; display: inline-block; border: 0; padding: 0; margin: 0; background-color: white; opacity: 0; filter: alpha(opacity=0)}
+</style><style type="text/css">.MathJax_Preview {color: #888}
+#MathJax_Message {position: fixed; left: 1px; bottom: 2px; background-color: #E6E6E6; border: 1px solid #959595; margin: 0px; padding: 2px 8px; z-index: 102; color: black; font-size: 80%; width: auto; white-space: nowrap}
+#MathJax_MSIE_Frame {position: absolute; top: 0; left: 0; width: 0px; z-index: 101; border: 0px; margin: 0px; padding: 0px}
+.MathJax_Error {color: #CC0000; font-style: italic}
+</style><style type="text/css">.MJXp-script {font-size: .8em}
+.MJXp-right {-webkit-transform-origin: right; -moz-transform-origin: right; -ms-transform-origin: right; -o-transform-origin: right; transform-origin: right}
+.MJXp-bold {font-weight: bold}
+.MJXp-italic {font-style: italic}
+.MJXp-scr {font-family: MathJax_Script,'Times New Roman',Times,STIXGeneral,serif}
+.MJXp-frak {font-family: MathJax_Fraktur,'Times New Roman',Times,STIXGeneral,serif}
+.MJXp-sf {font-family: MathJax_SansSerif,'Times New Roman',Times,STIXGeneral,serif}
+.MJXp-cal {font-family: MathJax_Caligraphic,'Times New Roman',Times,STIXGeneral,serif}
+.MJXp-mono {font-family: MathJax_Typewriter,'Times New Roman',Times,STIXGeneral,serif}
+.MJXp-largeop {font-size: 150%}
+.MJXp-largeop.MJXp-int {vertical-align: -.2em}
+.MJXp-math {display: inline-block; line-height: 1.2; text-indent: 0; font-family: 'Times New Roman',Times,STIXGeneral,serif; white-space: nowrap; border-collapse: collapse}
+.MJXp-display {display: block; text-align: center; margin: 1em 0}
+.MJXp-math span {display: inline-block}
+.MJXp-box {display: block!important; text-align: center}
+.MJXp-box:after {content: " "}
+.MJXp-rule {display: block!important; margin-top: .1em}
+.MJXp-char {display: block!important}
+.MJXp-mo {margin: 0 .15em}
+.MJXp-mfrac {margin: 0 .125em; vertical-align: .25em}
+.MJXp-denom {display: inline-table!important; width: 100%}
+.MJXp-denom > * {display: table-row!important}
+.MJXp-surd {vertical-align: top}
+.MJXp-surd > * {display: block!important}
+.MJXp-script-box > *  {display: table!important; height: 50%}
+.MJXp-script-box > * > * {display: table-cell!important; vertical-align: top}
+.MJXp-script-box > *:last-child > * {vertical-align: bottom}
+.MJXp-script-box > * > * > * {display: block!important}
+.MJXp-mphantom {visibility: hidden}
+.MJXp-munderover {display: inline-table!important}
+.MJXp-over {display: inline-block!important; text-align: center}
+.MJXp-over > * {display: block!important}
+.MJXp-munderover > * {display: table-row!important}
+.MJXp-mtable {vertical-align: .25em; margin: 0 .125em}
+.MJXp-mtable > * {display: inline-table!important; vertical-align: middle}
+.MJXp-mtr {display: table-row!important}
+.MJXp-mtd {display: table-cell!important; text-align: center; padding: .5em 0 0 .5em}
+.MJXp-mtr > .MJXp-mtd:first-child {padding-left: 0}
+.MJXp-mtr:first-child > .MJXp-mtd {padding-top: 0}
+.MJXp-mlabeledtr {display: table-row!important}
+.MJXp-mlabeledtr > .MJXp-mtd:first-child {padding-left: 0}
+.MJXp-mlabeledtr:first-child > .MJXp-mtd {padding-top: 0}
+.MJXp-merror {background-color: #FFFF88; color: #CC0000; border: 1px solid #CC0000; padding: 1px 3px; font-style: normal; font-size: 90%}
+.MJXp-scale0 {-webkit-transform: scaleX(.0); -moz-transform: scaleX(.0); -ms-transform: scaleX(.0); -o-transform: scaleX(.0); transform: scaleX(.0)}
+.MJXp-scale1 {-webkit-transform: scaleX(.1); -moz-transform: scaleX(.1); -ms-transform: scaleX(.1); -o-transform: scaleX(.1); transform: scaleX(.1)}
+.MJXp-scale2 {-webkit-transform: scaleX(.2); -moz-transform: scaleX(.2); -ms-transform: scaleX(.2); -o-transform: scaleX(.2); transform: scaleX(.2)}
+.MJXp-scale3 {-webkit-transform: scaleX(.3); -moz-transform: scaleX(.3); -ms-transform: scaleX(.3); -o-transform: scaleX(.3); transform: scaleX(.3)}
+.MJXp-scale4 {-webkit-transform: scaleX(.4); -moz-transform: scaleX(.4); -ms-transform: scaleX(.4); -o-transform: scaleX(.4); transform: scaleX(.4)}
+.MJXp-scale5 {-webkit-transform: scaleX(.5); -moz-transform: scaleX(.5); -ms-transform: scaleX(.5); -o-transform: scaleX(.5); transform: scaleX(.5)}
+.MJXp-scale6 {-webkit-transform: scaleX(.6); -moz-transform: scaleX(.6); -ms-transform: scaleX(.6); -o-transform: scaleX(.6); transform: scaleX(.6)}
+.MJXp-scale7 {-webkit-transform: scaleX(.7); -moz-transform: scaleX(.7); -ms-transform: scaleX(.7); -o-transform: scaleX(.7); transform: scaleX(.7)}
+.MJXp-scale8 {-webkit-transform: scaleX(.8); -moz-transform: scaleX(.8); -ms-transform: scaleX(.8); -o-transform: scaleX(.8); transform: scaleX(.8)}
+.MJXp-scale9 {-webkit-transform: scaleX(.9); -moz-transform: scaleX(.9); -ms-transform: scaleX(.9); -o-transform: scaleX(.9); transform: scaleX(.9)}
+.MathJax_PHTML .noError {vertical-align: ; font-size: 90%; text-align: left; color: black; padding: 1px 3px; border: 1px solid}
+</style></head><body><div id="MathJax_Message" style="display: none;"></div><h1 id="tool-to-sample-uniform-random-particles-in-polygon-from-the-1st-try">tool to sample uniform random particles in polygon from the 1st try</h1>
+<ul>
+<li><a href="#tool-to-sample-uniform-random-particles-in-polygon-from-the-1st-try">tool to sample uniform random particles in polygon from the 1st try</a>
+<ul>
+<li><a href="#overview">Overview</a>
+<ul>
+<li><a href="#algorithm-key-concept">Algorithm key concept</a></li>
+</ul></li>
+<li><a href="#usage">usage</a>
+<ul>
+<li><a href="#build-procedure">Build procedure</a></li>
+<li><a href="#visualization">Visualization</a></li>
+</ul></li>
+<li><a href="#tests">tests</a>
+<ul>
+<li><a href="#sampling-fit">Sampling fit</a></li>
+<li><a href="#uniformness-pearsons-chi-squared-test">Uniformness (Pearson’s chi-squared test)</a>
+<ul>
+<li><a href="#pearsons-chi-squared-test">Pearson’s chi-squared test</a></li>
+<li><a href="#optimal-number-of-groups-for-the-peason-test">Optimal number of groups for the Peason test</a></li>
+<li><a href="#test-performance">Test performance</a></li>
+</ul></li>
+</ul></li>
+</ul></li>
+</ul>
+<h2 id="overview">Overview</h2>
+<!-- project structure:
+bash
+$ cd navigation-core/tools/mesh_sampling/
+$ tree
+.
+.
+├── docs
+│   ├── ...v
+│   └── mesh.sampling.md
+├── helpers
+│   ├── BUILD.gn
+│   ├── example.cpp
+│   └── plot.py
+├── lib
+│   ├── BUILD.gn
+│   ├── include
+│   │   ├── mesh_sampling.h
+│   │   └── triangle_sampling.h
+│   ├── out
+│   │   ├── ...
+│   ├── src
+│   │   ├── mesh_sampling.cpp
+│   │   └── triangle_sampling.cpp
+│   ├── test_mesh_sampling_lib -> out/linux_lib/test_mesh_sampling_lib
+│   └── tests
+│       └── mesh_sample_test.cpp
+├── readme.md
+└── tool
+    ├── BUILD.gn
+    └── mesh_sampling_tool.cpp
+
+ -->
+<p>The input for algorithm is the boost polygone and number of samples <span class="math inline"><em>N</em></span> and output is the vector of near-uniform sampled coordinates <span class="math inline">[<em>x</em><sub><em>i</em></sub>, <em>y</em><sub><em>i</em></sub>]<sub><em>N</em></sub></span></p>
+<p><span class="math inline">[<em>x</em><sub><em>i</em></sub>, <em>y</em><sub><em>i</em></sub>]<sub><em>N</em></sub> = <em>m</em><em>e</em><em>s</em><em>h</em>_<em>s</em><em>a</em><em>m</em><em>p</em><em>l</em><em>i</em><em>n</em><em>g</em>(<em>p</em><em>o</em><em>l</em><em>y</em>, <em>N</em>)</span></p>
+<h3 id="algorithm-key-concept">Algorithm key concept</h3>
+<ul>
+<li>Triangulate polygone (earcut) <span class="math inline">[<em>t</em><sub><em>i</em></sub>]<sub><em>m</em></sub> = <em>e</em><em>a</em><em>r</em><em>c</em><em>u</em><em>t</em>(<em>p</em><em>o</em><em>l</em><em>y</em>)</span></li>
+<li>Sample points distributed according to triangle sizes to each triangle
+<ul>
+<li>Estimate sizes of triangles <span class="math inline">[<em>w</em><sub><em>i</em></sub>]<sub><em>m</em></sub> = [<em>a</em><em>r</em><em>e</em><em>a</em>(<em>t</em><sub><em>i</em></sub>)]<sub><em>m</em></sub></span></li>
+<li>Construct weighted distribution from triangle weights</li>
+<li>Sample <span class="math inline"><em>N</em></span> times from distribution of triangles size &gt;&gt; <span class="math inline">[<em>n</em><sub>0</sub>, ..., <em>n</em><sub><em>i</em></sub>, ...]<sub><em>m</em></sub> = <em>d</em><em>i</em><em>s</em><em>c</em><em>r</em><em>e</em><em>t</em><em>e</em>_<em>d</em><em>i</em><em>s</em><em>t</em>([<em>w</em><sub><em>i</em></sub>]<sub><em>m</em></sub>, <em>N</em>)</span></li>
+<li>Sample <span class="math inline"><em>n</em><sub><em>i</em></sub></span> points in triangle <span class="math inline"><em>i</em></span> for each triangle from polygone decomposition <span class="math inline">[<em>x</em><sub><em>i</em></sub>, <em>y</em><sub><em>i</em></sub>]<sub><em>n</em><em>i</em></sub> = [<em>t</em><em>r</em><em>i</em><em>a</em><em>n</em><em>g</em><em>l</em><em>e</em>_<em>s</em><em>a</em><em>m</em><em>p</em><em>l</em><em>e</em>(<em>x</em><sub><em>i</em></sub>|<em>t</em><sub><em>i</em></sub><sup><em>a</em></sup>, <em>t</em><sub><em>i</em></sub><sup><em>b</em></sup>, <em>t</em><sub><em>i</em></sub><sup><em>c</em></sup>)]<sub><em>n</em><em>i</em></sub></span></li>
+</ul></li>
+</ul>
+<p>Uniform sampling for triangle is a known algorithm:</p>
+<p>Generate 2 variables from uniform distribution: <span class="math inline"><em>u</em>0, <em>u</em>1</span>, <span class="math inline"><em>u</em><sub><em>i</em></sub> ∈ [0..1]</span></p>
+<p><span class="math inline">(<em>x</em><sub><em>i</em></sub>|<em>a</em>, <em>b</em>, <em>c</em>) = <em>a</em> + <em>u</em><sub>0</sub> ⋅ <em>a</em><em>b</em> +  + <em>u</em><sub>1</sub> ⋅ <em>a</em><em>c</em></span></p>
+<!-- $$(x_i| a, b, c) = a + u_0 \overline{ab} +  + u_1 \overline{ac}$$ -->
+<p>Where <span class="math inline"><em>u</em><sub>0</sub> + <em>u</em><sub>1</sub> ≤ 1</span>. Sampling procedure select random point with DOF 2 and map point from this probability space to triangle.</p>
+<!-- <img src="img/demo.jpg" alt="demo" width="400"> visualization demo -->
+<p><img src="mesh-sampling-pandoc_files/demo.jpg" alt="demo" width="260"> example: uniform samples in polygone</p>
+<p>Proof of concept:</p>
+<p>It is not obvious, how we can get uniform distribution by sampling 
+from single triangle or from the set of them. Mathematically, it is 
+proven that sampling from single triangle is uniform. However, if two 
+random variables <span class="math inline"><em>u</em>0, <em>u</em>1</span>
+ are dependent, we may obtain degraded solution. And for the complex 
+case of many triangles in polygone decomposition, we have no prior 
+belief in sampling uniformness, because of many computational involved.</p>
+<p>To confirm our algorithm gives correct results, we have tests for uniformness and samples geometrical fit to desired area.</p>
+<h2 id="usage">usage</h2>
+<p>There are two optional ways to use this sampling tool: as the 
+dedicated tool with console input and output, or as a part of navigation
+ library.</p>
+<h3 id="build-procedure">Build procedure</h3>
+<p><strong>test_mesh_sampling_lib -&gt; out/…</strong> is our executable, after running <strong>build.py</strong> from <strong>navigation-core/tools/mesh_sampling/</strong>, we have this simlink.</p>
+<p>To build tests which are located in <strong>navigation-core/tools/mesh_sampling/lib/tests/mesh_sample_test</strong> we use <strong>build.py –tests</strong> from <strong>…/lib</strong> directory.</p>
+<p>Dependencies:</p>
+<ul>
+<li>Boost::geometry - most geometric operations</li>
+<li>earcut.hpp - triangulation library</li>
+</ul>
+<h3 id="visualization">Visualization</h3>
+<p>For testing purpose, we added a visualization python script:</p>
+<p>shell cd navigation-core/tools/mesh_sampling/helpers mesh_sampling_ex 1000 | python3 plot.py</p>
+<p>Command above shedules the example of tool usage in <em>helpers</em> directory <strong>mesh_sampling_ex</strong> &gt;&gt; pass to the visualizer</p>
+<!-- ![img](img/demo.jpg) visualization of sampling to selected polygone -->
+<p><img src="mesh-sampling-pandoc_files/demo.jpg" alt="demo" width="300"> visualization of sampling to selected polygone</p>
+<p>On figure above we see the debug visualization for sampling tool. We 
+sample 1000 samples and see they all fit in region and are distributed 
+near uniformly. Nodes are numbered.</p>
+<h2 id="tests">tests</h2>
+<p>We test the sampling tool for:</p>
+<ul>
+<li>sampling fit (number of outliers == 0)</li>
+<li>uniformness (xi2 statistical test for uniformness)</li>
+</ul>
+<p>shell cd navigation-core/tools/mesh_sampling/lib build.py –test test_mesh_sampling_lib</p>
+<h3 id="sampling-fit">Sampling fit</h3>
+<ul>
+<li>create base polygone as in visualization demo</li>
+<li>sample 1000 points in polygone</li>
+<li>check if all points are in allowed area by boost::geometry::covered_by(Point(pt.x, pt.y), poly)</li>
+</ul>
+<h3 id="uniformness-pearsons-chi-squared-test">Uniformness (Pearson’s chi-squared test)</h3>
+<p>We test that samples distribution in polygone is uniform.</p>
+<p>We use Pearson test and Xi2 criteria to prove that samples are distributed uniformly.</p>
+<p>Pearson test works with groups, we group samples to discrete 
+categories and analyze similarity between obtained and expected 
+distributions.</p>
+<h4 id="pearsons-chi-squared-test">Pearson’s chi-squared test</h4>
+<p>We use the Pearson’s chi-squared test in a form of test of goodness 
+of fit. We calculate the similarity between samples distribution and 
+expected distribution (more explanation below).</p>
+<p>The similarity criteria and test statistic <span class="math inline"><em>χ</em><sup>2</sup></span> is the sum of normalized squared differences between the observed values and the expected value.</p>
+<p><span class="math display"><em>χ</em><sup>2</sup> = ∑<sub><em>i</em></sub>(<em>O</em><sub><em>i</em></sub> − <em>E</em><sub><em>i</em></sub>)/<em>E</em><sub><em>i</em></sub></span></p>
+<p>What is the expected and observed values in our context?</p>
+<p>We have 1000 samples in 2d area of polygon. We group them by discrete coordinates along x axis. Number of groups (<span class="math inline">′<em>K</em>′</span>) if the input parameter for the algorithm, we select (8, 18, 31) groups respectively.</p>
+<p>We test for 1 dimensional case(only along x axis), because the 
+sampling procedure is identical for both axes x and y. The groups can be
+ of any shape, just rectangular shape is easier for test implementation,
+ so we chose it.</p>
+<p>We classify samples geometrically to groups:</p>
+<ul>
+<li>Each group is represented with rectangle and covers some part of base polygone.</li>
+<li>To estimate the area it covers, we calculate the intersection area. 
+The area of intersection divided by total area is the weight of given 
+group. The number of points sampled inside the area should be 
+proportional to this number.</li>
+<li>We calculate the number of samples inside the intersection area.</li>
+</ul>
+<p><img src="mesh-sampling-pandoc_files/rolling_window.png" alt="rolling-window"> sliding window</p>
+<p>We estimate the number of samples using sliding window procedure. 
+Each segment is a rectangle that covers some part of base polygone, we 
+count the samples inside and move the polygone. This is how we sure to 
+count all samples and cover all polygone area.</p>
+<p>Our result is the discrete distribution <span class="math inline">{<em>n</em><sub><em>i</em></sub>, <em>p</em><sub><em>i</em></sub>}<sub><em>K</em></sub></span>.</p>
+<p><span class="math inline"><em>K</em></span> segments; <span class="math inline"><em>p</em><sub><em>i</em></sub></span> can be considered as probability for sample to fall inn this group; <span class="math inline"><em>n</em><sub><em>i</em></sub></span> point inside segment.</p>
+<p>As we have <span class="math inline"><em>N</em></span> samples, the expectation for the group size is <span class="math inline"><em>E</em><sub><em>i</em></sub> = <em>N</em> ⋅ <em>p</em><sub><em>i</em></sub></span>.</p>
+<p>Xi2 test uses degrees of freedom (DOF, DoF, nDof) as the parameter. Because one of our parameter <span class="math inline"><em>N</em></span> is the constraint to the group sizes (<span class="math inline"><em>n</em><sub>0</sub> + <em>n</em><sub>1</sub> + ... = <em>N</em></span>), we have the reduction in the degrees of freedom <span class="math inline"><em>n</em><em>D</em><em>o</em><em>F</em> = <em>K</em> − 1</span>.</p>
+<p>The test steps are the following:</p>
+<ul>
+<li>calculate test statistic <span class="math inline"><em>χ</em><sub><em>c</em><em>r</em><em>i</em><em>t</em><em>i</em><em>c</em><em>a</em><em>l</em></sub><sup>2</sup></span></li>
+<li>determine degres of freedom</li>
+<li>select desired <a href="https://en.wikipedia.org/wiki/Statistical_significance">significance level</a> <span class="math inline"><em>α</em></span></li>
+<li>Estimate xi2 critical value, in our case it is only an upper critical value (ucv) <span class="math inline"><em>u</em><em>c</em><em>v</em> = <em>f</em>(<em>α</em>, <em>K</em>)</span></li>
+<li>Compare <span class="math inline"><em>χ</em><sup>2</sup></span> to the critical value from the chi-squared distribution
+<ul>
+<li>if <span class="math inline"><em>χ</em><sup>2</sup> &lt; <em>u</em><em>c</em><em>v</em></span>, the test is satisfied and the distribution is uniform</li>
+<li>else test conditions are not satisfied, distribution grouped by <span class="math inline"><em>K</em></span> categories is not uniform to <span class="math inline"><em>α</em></span> level of significance</li>
+</ul></li>
+</ul>
+<p>Why we use the significance level: The level of confidence <span class="math inline"><em>γ</em> = (1 − <em>α</em>)</span> or the probability of not rejecting the null hypothesis given that it is true is not clearly the point of this test.</p>
+<p>We are only searching for situation, where the probavility of null 
+hypothesis given that it is false will be accepted is low. For this 
+reason we use a <em>single side test</em>, where all 0.05 (5% of the sampling distribution) are allocated to the right side of xi2 test distribution.</p>
+<p><img src="mesh-sampling-pandoc_files/Screenshot%2520from%25202021-11-12%252018-15-02.png" alt="Basic Business Statistics"> <em>Basic Business Statistics, 10e © 2006 Prentice-Hall, Inc.</em></p>
+<p>We take <span class="math inline"><em>χ</em><sup>2</sup></span> data from <a href="http://statsoft.ru/home/textbook/modules/sttable.html">tables</a> with distribution constants</p>
+<!-- 
+As we expect uniform distribution, by means of equal dencity between all segments:
+math
+\rho_i = \frac{n_i}{s_i}  = \sum \frac{n_i}{s_i} + N(0, \sigma_{\rho})
+ -->
+<!-- Where  $N(0, {\sigma}_{\rho})$
+ is a zero mean gaussian noise because we take a sample statistics, and sample mean will not be exactly equal to true mean.
+From a sample statistics of $\{{\rho}_i\}_m$
+we want to understand, if  $\{{\rho}_i\}_m \approx \frac{N}{S} + N(0, {\sigma}_{\rho})$
+
+For the simplicity we consider a normalized distribution $\rho_i / \rho^* = 1 + N(0, \sigma_{\rho})$
+
+We also want to have $\sigma_{\rho}$ to be comparable in magnitude order to our standard deviation.
+
+We have in mind a Chebyshev's inequality with 3 sigma interval. We choose standard deviation to be 0.2 = 20% and say that the significanse is 99.7\% (3 sigma) that gives us alpha = 0.03.
+
+nSegs = 5 is our number of segments. -->
+<h4 id="optimal-number-of-groups-for-the-peason-test">Optimal number of groups for the Peason test</h4>
+<p>The Pearson test work with statistics, and approximations requires 
+some minimal number of data for good approximation. For a reasonable 
+approximation, the rule is to have at least 5-10 values in each group. 
+If we have <span class="math inline"><em>n</em><sub><em>i</em></sub> &lt; 5</span>
+ for some of groups, the Xi2 test is not valid anymore and can may have 
+unpredictable behaviour. The requirement is to have at least 4-5 samples
+ in each group. The problem here is not with the test, but because 
+sample mean and deviation are not accurate enough on a small groups.</p>
+<p>We can either increase number of samples or decrease number of groups to fit this reqirement.</p>
+<p>Our common application is to sample 1000 points at a single time, we want to check the algorithm performance for this scenario.</p>
+<p>To estimate the maximum allowed number of segments we can use 
+equality nSegs = std::round(1 + 3.2 * std::log(nSamples)); This is just 
+the approximation that can be used:</p>
+<p>python &gt;&gt;&gt; [int(1 + 3.2 * numpy.log(i)) for i in [100, 1000, 2000, 5000, 10000, 1000000]] [15, 23, 25, 28, 30, 45]</p>
+<p>Lets say we have 1000 samples, distributed around polygone in 30 
+groups. The average group size will be around 33, but if the shape of 
+polygone is not uniform we can have 5-6-10 samples in minimal 
+intersection. We just consider the possible problems here and choose 
+number of samples to be 1000+ for the test. The reasonable number of 
+groups will be about 15.</p>
+<!-- The Xi2 test with all predefined parameters is straightforward: -->
+<h4 id="test-performance">Test performance</h4>
+<p>The Pearson test is statistical, so for random input data, it may 
+result in several false results. To avoid frequent test failures because
+ of its random behaviour, we collect the cumulative statistics:</p>
+<ul>
+<li>for 90%+ from 40 test runs, the distribution is uniform
+<ul>
+<li>Pearson test is true for the samples discrete distribution with <span class="math inline"><em>K</em></span> categories and significance level <em>alpha</em>
+<ul>
+<li>discrete distribution of samples along x axis in <span class="math inline"><em>K</em></span> categories from <span class="math inline"><em>N</em></span> samples drawn from polygone</li>
+</ul></li>
+</ul></li>
+</ul>
+<p>The numbers above are given for reference.</p>
+<!-- for 8 categories we have the following critical values: -->
+<!-- |  alpha | xi2_7  |
+|---|---|
+| 0.95  | 2.16735     |
+| 0.9   | 2.83311     |
+| 0.75  | 4.25485     |
+| 0.5   | 6.34581     |
+| 0.25  | 9.03715     |
+| 0.1   | 12.01704    |
+| 0.05  | 14.06714    |
+| 0.025 | 16.01276    |
+| 0.01  | 18.47531    |
+| 0.005 | 20.27774    | -->
+<!-- $\chi^2_{critical}(\alpha = 0.05, nDOF = 7) = 14.06714$ -->
+<!-- nDOF = 7; nCategories = 8; nSamples = 15000; alpha = 0.05;
+nTests = 40; successRateLevel = 90%;  -->
+<p>Test statistics for defined input polygons, <span class="math inline"><em>n</em><em>S</em><em>a</em><em>m</em><em>p</em><em>l</em><em>e</em><em>s</em> = 1000</span>, <span class="math inline"><em>α</em> = 0.05</span>:</p>
+<table>
+<thead>
+<tr class="header">
+<th>nDoF</th>
+<th><span class="math inline"><em>χ</em><sub><em>c</em><em>r</em><em>i</em><em>t</em><em>i</em><em>c</em><em>a</em><em>l</em></sub><sup>2</sup></span></th>
+<th><span class="math inline"><em>p</em><sub>1</sub></span> success rate</th>
+<th><span class="math inline"><em>p</em><sub>2</sub></span> success rate</th>
+<th><span class="math inline"><em>p</em><sub>3</sub></span> success rate</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>7</td>
+<td>14.0671</td>
+<td>98.2</td>
+<td>97.9</td>
+<td>92.3</td>
+</tr>
+<tr class="even">
+<td>17</td>
+<td>27.5871</td>
+<td>97.4</td>
+<td>96.3</td>
+<td>94.3</td>
+</tr>
+<tr class="odd">
+<td>30</td>
+<td>43.773</td>
+<td>96.9</td>
+<td>95.8</td>
+<td>93.8</td>
+</tr>
+</tbody>
+</table>
+<p>Table above shows the average success rate for Pearson test. With the
+ significance level 0.05, 982 runs from 1000 were successful. We limit 
+our test to have success rate about this average performance.</p>
+<p><span class="math inline">17/20 &lt; 90% &lt; 177/200</span>. If we limit our success rate to 90%, we can obtain bad results when the number of runs is small.</p>
+<p>We tested performance for 1000 iterations, and we can say that repeatability of 90%+ with <span class="math inline"><em>α</em> = 0.05</span> confidence level is accurate enough for our uniform random sampling.</p>
+<!-- 
+We test 
+whether the sample standard deviation <= expected,
+thus we have uniform distribution with desired features.
+
+We have Pearson statistical test implemented. 
+ -->
+<!-- 
+Idea: 
+Check the samples distribution uniformness in polygone.
+for the set of n samples, splitted in separate categories by axis x, 
+
+Because of random behaviour, we perform our test multiple times and collect cumulative statistics. -->
+<!-- 
+we set expected deviation from Chebyshev's inequality
+we know - 3 sigma - 99.7% are in interval
+currently it is set to be +-20% ${\approx} N(1.0, 0.2^2)$
+we use the $\xi2$ criteria and
+
+we are testing whether the sample standard deviation is 0.1, and the null-hypothesis is rejected, so we conclude that the standard deviation is not 0.1
+
+We operate with the weighted discrete distribution of samples as vector of number of samples for each region and its corresponding weight(region area) nSamples, s_area - $\{{n}_m, {w}_m\}$.
+
+Weighted discrete distribution of samples to regions can be obtained in different ways.
+
+In tool implementation our regions are triangles.
+
+We select a similar approach for testing.
+
+We perform numerical differentiation and integration of points in region:
+
+math
+wSum = \frac{\sum \{n_i \cdot s_i\}}{\sum s_i}  = \sum \{n_i \cdot \rho_i\} \approx \sum n_i \cdot \rho_i^*
+
+
+
+Total weighted sum of all points multiplied by its area must be equal to 
+math
+\sum{n_i}\cdot\rho^*=N\cdot\rho
+
+E.G. if samples distrubution is uniform, we can average out sample dencity 
+math
+\rho_i
+
+The indexes $i$ are for segments.
+
+<img src="img/LeftRiemann.png" alt="Riemann Sum" width="400"> 
+<!-- ![Riemann Sum](img/LeftRiemann.png) -->
+<!-- 
+From the concept of numerical integration, we come to the point where we nned to define segments. For each segment we need to have number of sample points inside and an area.
+
+The simplest approach to this problem we chose, is to split the base polygone in a vertical segments by discretizing a single coordinate with some step.
+
+We define a bounding box for each segment and calculate intersection area with base polygone.
+This way we perform a segment area estimation.
+
+From formulas we obtain segment id for each sample we have:
+
+math  
+id_i = \textit{round} \frac{x_i - x_{min}}{\textit{step}}
+
+
+After that we perform a xi2 test to check the hypotesis that the resulting distribution is uniform.
+
+### Xi2 test of uniformness
+
+cpp
+// single side chi2 test
+bool chi_squared_test(
+       double Sd,     // Sample std deviation
+       double D,      // True std deviation
+       unsigned N,    // Sample size
+       double alpha)  // Significance level
+
+int nSamples = 15000;
+int nSegs = 5;
+// int nSegs = std::round(1 + 3.2 * std::log(nSamples));
+double alpha = 0.03;
+double expStdDev = 0.2 / 3.;
+testUniformSamplingChi2(
+            poly, nSamples, nSegs, expStdDev, alpha);
+
+
+We have a number of segments we cut from base polygon $\{n_i, s_i\}_m$ - m segments of area $s_i$ with $n_i$ point inside.
+
+As we expect uniform distribution, by means of equal dencity between all segments:
+math
+\rho_i = \frac{n_i}{s_i}  = \sum \frac{n_i}{s_i} + N(0, \sigma_{\rho})
+
+
+Where  $N(0, {\sigma}_{\rho})$
+ is a zero mean gaussian noise because we take a sample statistics, and sample mean will not be exactly equal to true mean.
+From a sample statistics of $\{{\rho}_i\}_m$
+we want to understand, if  $\{{\rho}_i\}_m \approx \frac{N}{S} + N(0, {\sigma}_{\rho})$
+
+For the simplicity we consider a normalized distribution $\rho_i / \rho^* = 1 + N(0, \sigma_{\rho})$
+
+We also want to have $\sigma_{\rho}$ to be comparable in magnitude order to our standard deviation.
+
+We have in mind a Chebyshev's inequality with 3 sigma interval. We choose standard deviation to be 0.2 = 20% and say that the significanse is 99.7\% (3 sigma) that gives us alpha = 0.03.
+
+nSegs = 5 is our number of segments.
+
+There's also a maximum allowed number of segments. If we have $n_i<5$ for some of the regions, the Xi2 test is not valid anymore and can will have unpredictable behaviour. The requirement is to have at least 4-5 samples in each group.
+
+For this purpose, equality nSegs = std::round(1 + 3.2 * std::log(nSamples)); can be used to estimate number of segments. We have the following approximation:
+
+python
+>>> [int(1 + 3.2 * numpy.log(i)) for i in [100, 1000, 2000, 5000, 10000, 1000000]]
+[15, 23, 25, 28, 30, 45]
+
+
+For debug printing the number of segments can be reduced.
+
+The Xi2 test with all predefined parameters is straightforward:
+
+cpp
+double getStdDev(std::vector<double> n, std::vector<double> p){
+    double variance(0);
+    double P = std::accumulate(p.begin(), p.end(), 0.);
+    double N = std::accumulate(n.begin(), n.end(), 0.);
+
+    double wMean = std::inner_product(
+        n.begin(), n.end(), p.begin(), 0.0) / P;
+
+    for (auto i = 0; i < n.size(); i++)
+    {
+        variance += (n[i] - wMean) * (n[i] - wMean) * p[i];
+    }
+    return sqrt(variance / (N - 1));
+}
+
+
+math
+ E\{n | \rho\} = \sum{n_i \cdot p_i} \\
+\textit{stddev} = E^2\{n | \rho\} - E\{n | \rho\}^2 = \sum\{(n_i - E\{n | \rho\})^2 \cdot \rho_i\} \\
+\sigma_{\rho} = \sqrt{\textit{stddev} / (m - 1)}
+
+cpp
+bool testUniformSamplingChi2(
+    poly_t basePoly, 
+    int nSamples, int nSegs, 
+    double expStdDev, double alpha){
+
+    double baseArea = bg::area(basePoly);
+    double rhoTotal = nSamples / baseArea;
+
+    std::pair<std::vector<int>, std::vector<double>> realDistr = 
+        getSamplesDistribution(basePoly, nSamples, nSegs);
+
+    std::vector<double>& probs = realDistr.second;
+    std::vector<int>& n = realDistr.first;
+
+    std::vector<int> expNsamples, diff;
+    std::vector<double> rho;
+    // independent sample from distribution with desired parameters
+    for (int i = 0; i < probs.size(); ++i){
+        rho.push_back(n[i] / probs[i] / nSamples);
+    }
+    double sampleStdDev(getStdDev(rho, probs));
+    return chi_squared_test(sampleStdDev, expStdDev, nSegs, alpha);
+}
+
+
+math
+\{n_i, s_i\}_m = \textsf{getSamplesDistribution(basePoly, nSamples, nSegs);} \\
+{\rho_i}_m = \frac{n_i}{s_i} \\
+\textit{rho} = \frac{\rho_i}{\rho^*} = \frac{n_i}{s_i} / \frac{N}{S} =
+\frac{n_i}{(s_i /  \sum s_i) \sum n_i}= \frac{n_i}{p_i \sum n_i}
+
+
+Where $p_i = s_i / \sum{s_i}$ is the probability for point to belong to specific segment, $n_i / s_i$ - true dencity, and $\frac{\rho_i}{\rho^*}$ is normalized dencity.
+
+cpp
+// single side chi2 test
+bool chi_squared_test(
+       double Sd,     // Sample std deviation
+       double D,      // True std deviation
+       unsigned N,    // Sample size
+       double alpha)  // Significance level
+{
+    using boost::math::chi_squared;
+    using boost::math::quantile;
+    using boost::math::complement;
+    using boost::math::cdf;
+    double tStat = (N - 1) * (Sd / D) * (Sd / D);
+    chi_squared dist(N - 1);
+
+    // double lower_limit = sqrt(tStat / quantile(complement(dist, alpha / 2)));
+    double upper_limit = sqrt(tStat / quantile(dist, alpha / 2));
+    double ucv2 = quantile(complement(dist, alpha / 2));
+    // double lcv2 = quantile(dist, alpha / 2);
+    return (tStat < ucv2);
+}
+
+
+Our Xi2 test is based on Xi2 probability dencity function and T statistics.
+
+If our criteria less that of upper limit for corresponding significance level, our hypothesis of normal distribution with variance $3{\sigma}_{\rho} {\le} 0.2$ 
+with the significance level ${\alpha} = 0.03$ is true.
+
+As we tested that normalized distribution $\rho_i / \rho^* = 1 + N(0, \sigma_{\rho})$, we conclude that the distribution of samples in polygone is uniform with given up to chosen significance level and discretization. -->
+<script type="text/javascript" src="mesh-sampling-pandoc_files/MathJax.js"></script>
+<script type="text/x-mathjax-config;executed=true">
+MathJax.Hub.Config({
+tex2jax: {
+inlineMath: [['$','$'], ['\\(','\\)']],
+processEscapes: true},
+jax: ["input/TeX","input/MathML","input/AsciiMath","output/CommonHTML"],
+extensions: ["tex2jax.js","mml2jax.js","asciimath2jax.js","MathMenu.js","MathZoom.js","AssistiveMML.js", "[Contrib]/a11y/accessibility-menu.js"],
+TeX: {
+extensions: ["AMSmath.js","AMSsymbols.js","noErrors.js","noUndefined.js"],
+equationNumbers: {
+autoNumber: "AMS"
+}
+}
+});
+</script>
+</body></html>
