@@ -47,7 +47,7 @@ The "access point" is the landmark, point with known coordinates and a history o
 
 ### KNN logfile and map contents
 
-![radio-map example](img/knn/3-10-2021-21-50-31-PM.png)
+![radio-map example](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/algorithms/img/knn/3-10-2021-21-50-31-PM.png)
 
 On figure above we see GeoJSON visualization containing some access points (circles).
 
@@ -184,7 +184,7 @@ The position is the weighted mean of closest reference points with respect to th
  \hat y = \sum_{i=1}^{n}{y_i \cdot w_i}
 " src="https://render.githubusercontent.com/render/math?math=%5Chat%20x%20%3D%20%5Csum_%7Bi%3D1%7D%5E%7Bn%7D%7Bx_i%20%5Ccdot%20w_i%7D%3B%5C%5C%0A%20%5Chat%20y%20%3D%20%5Csum_%7Bi%3D1%7D%5E%7Bn%7D%7By_i%20%5Ccdot%20w_i%7D%0A"/></p>
 
-Where <img alt="n" src="https://render.githubusercontent.com/render/math?math=n" style="transform: translateY(20%);" /> is the cardinality of closest reference points set.
+Where *n* is the cardinality of closest reference points set.
 
 ##### Triangulation
 * Triangulate our reference points set.
@@ -198,7 +198,7 @@ From 3 closest reference points we select the triangle; Based on our signal mode
 * Cons:: we don't consider information from all other reference points, our solution can be geometrically wrong and we have no options to tune the solution.
 ##### Discussion
 
-The effective number of nearest neighbours needed for lacation estimation can be different. For some cases we want to choose from 3 optimal closest points, for some cases we prefer to have averaging. All logic comes from observations, noise, location properties and optimization procedure.
+The effective number of nearest neighbors needed for location estimation can be different. For some cases we want to choose from 3 optimal closest points, for some cases we prefer to have averaging. All logic comes from observations, noise, location properties and optimization procedure.
 
 If during the measurement procedure, average visible number of beacons for each access points was high, we can possibly improve our accuracy. And if there's multiple signal reflections, we may want to localize only on 3 most strong signals and rejecting all noisy information.
 
@@ -208,3 +208,6 @@ If during the measurement procedure, average visible number of beacons for each 
 Demo video for KNN in triangulation mode:
 
 https://user-images.githubusercontent.com/68880242/139697439-7cffb9a0-e8cf-4f52-8ba3-f40350acbd14.mov
+
+
+

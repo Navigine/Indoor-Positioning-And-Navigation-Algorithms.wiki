@@ -13,16 +13,16 @@
 
 [Structure](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/algorithms/)
 
-<!-- * **[Step detection & length estimation](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/algorithms/pedometer)** -->
-<!-- * **[Complementary filter](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/algorithms/compl-filter)** -->
+<!-- * **[Step detection & length estimation](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/pedometer)** -->
+<!-- * **[Complementary filter](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/compl-filter)** -->
 * Pose estimation
-  * **[Zone positioning](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/algorithms/knn)**
-  * **[KNN positioning](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/algorithms/position_estimator_zone)**
-  <!-- * **[3-sigma filter for outdoor pose estimation](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/algorithms/3sigma)** -->
-<!-- * **[Fuse indoor & outdoor position](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/algorithms/fuse)**
-* **[AB filter in navigation postprocessing](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/algorithms/ab)**
-* **[LSTSQ smoothing in navigation postprocessing](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/algorithms/smoothing)**
-* **[Trilateration](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/algorithms/trilateration)** -->
+  * **[Zone positioning](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/zone)**
+  * **[KNN positioning](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/knn)**
+  <!-- * **[3-sigma filter for outdoor pose estimation](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/3sigma)** -->
+<!-- * **[Fuse indoor & outdoor position](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/fuse)**
+* **[AB filter in navigation postprocessing](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/ab)**
+* **[LSTSQ smoothing in navigation postprocessing](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/smoothing)**
+* **[Trilateration](https://github.com/Navigine/Indoor-Positioning-And-Navigation-Algorithms/wiki/trilateration)** -->
 
 ## **Library**
 
